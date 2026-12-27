@@ -1,0 +1,2050 @@
+{
+  "@@locale": "ar",
+
+  "appTitle": "فوز",
+  "welcomeText": "مورا",
+
+  "changeLanguage": "تغيير اللغة",
+  "changeTheme": "تغيير المظهر",
+
+  "continueText": "متابعة",
+  "onboardingDescription": "مرحبًا بك في فوز",
+
+  "onboardingTitle1": "كل الفعاليات.\nتطبيق واحد.",
+  "onboardingDesc1": "ليالي الرياضات الإلكترونية والمهرجانات والبطولات الاحترافية — كلها على فوز.",
+
+  "onboardingTitle2": "اشترِها.\nاستلمها.",
+  "onboardingDesc2": "احجز تذكرتك في ثوانٍ أو استلمها بكود دعوة، وامسح الـ QR عند البوابة.",
+
+  "onboardingTitle3": "العب.\nوفُز بالكبير.",
+  "onboardingDesc3": "شارك في البطولات والأنشطة والسحوبات — وتصدّر لوحة الصدارة المباشرة.",
+
+  "back": "رجوع",
+  "next": "التالي",
+  "skip": "تخطي",
+
+  "signUpForFree": "إنشاء حساب مجاني",
+  "createAccount": "إنشاء حساب",
+  "welcomeBack": "مرحباً بعودتك",
+  "loginToYourAccount": "تسجيل الدخول إلى حسابك",
+
+  "invalidUserName" :"اسم المستخدم يحتوي على أحرف غير صالحة",
+
+  "userName": "اسم المستخدم",
+  "email": "البريد الإلكتروني",
+  "mobileNumber": "رقم الهاتف",
+  "userNameHint": "ادخل اسمك",
+  "emailHint": "ادخل ايميلك",
+  "loginIdentifier" : "اسم المستخدم / البريد الالكتروني",
+  "loginIdentifierHint" : "ادخل اسم المستخدم او البريد الالكتروني",
+  "password": "كلمة السر",
+  "enterPassword": "ادخل كلمة السر",
+  "rememberMe": "تذكرني",
+  "forgetPassword": "نسيت كلمة السر؟",
+  "invalidPasswordCharacters": "كلمة المرور تحتوي على أحرف غير صالحة",
+
+  "signUp": "تسجيل",
+  "signIn": "تسجيل الدخول",
+  "alreadyHaveAccount": "لديك حساب بالفعل؟",
+  "didntHaveAccount" : "ليس لدي حساب؟",
+  "signUpWithGoogle": "التسجيل باستخدام Google",
+
+  "selectVerificationMethod": "اختر طريقة التحقق",
+  "verification": "التحقق",
+  "verifyCode": "تأكيد الرمز",
+  "copyRight": "حقوق النشر 2026 FWZ ©",
+  "help": "المساعدة",
+  "privacy": "الخصوصية",
+  "terms": "الشروط",
+  "requiredField": "مطلوب",
+
+  "verificationCode": "رمز التحقق",
+  "verificationSubtitle": "اختر الطريقة التي ترغب في استلام رمز التحقق من خلالها",
+  "send": "إرسال رمز التحقق",
+  "needHelp": "هل تحتاج مساعدة؟",
+  "contactSupport": "تواصل مع الدعم",
+
+  "insertUserName": "ادخل اسم المستخدم",
+  "nameMinLength": "يجب أن يكون الاسم 4 أحرف على الأقل",
+  "nameStartsWithNumber": "لا يمكن أن يبدأ اسم المستخدم برقم",
+  "insertEmail": "ادخل البريد الإلكتروني",
+  "invalidEmail": "بريد إلكتروني غير صالح",
+  "insertOtp": "ادخل رمز التحقق",
+  "invalidOtp": "تنسيق رمز التحقق غير صحيح",
+  "insertMobile": "ادخل رقم الهاتف",
+  "invalidMobile": "رقم هاتف غير صالح",
+  "passwordMinLength": "يجب أن تكون كلمة المرور 8 أحرف على الأقل",
+  "passwordsDoNotMatch": "كلمتا المرور غير متطابقتين",
+  "insertDiscordUsername": "ادخل اسم ديسكورد",
+  "invalidDiscordUsername": "اسم ديسكورد غير صالح",
+  "insertInGameUid": "ادخل رقم اللاعب",
+  "invalidUid": "رقم غير صالح (يجب أن يكون 6–12 رقم)",
+  "fieldCannotBeEmpty": "لا يمكن أن يكون {fieldName} فارغًا",
+  "@fieldCannotBeEmpty": {
+    "placeholders": {
+      "fieldName": {}
+    }
+  },
+
+  "enterCodeTitle": "أدخل الرمز",
+  "verificationSent": "أرسلنا رمز التحقق إلى",
+  "timer": "00:00",
+  "verifyButton": "تحقق",
+  "didntReceiveCode": "لم تستلم الرمز؟",
+  "resend": "إعادة الإرسال",
+
+  "createPasswordTitle": "أنشئ كلمة المرور",
+  "securePassword": "قم بإعداد كلمة مرور آمنة ل",
+  "newPassword": "كلمة المرور الجديدة",
+  "confirmPassword": "تأكيد كلمة المرور",
+  "enterNewPassword": "أدخل كلمة المرور",
+  "confirmNewPassword": "أكد كلمة المرور",
+  "passwordStrength": "قوة كلمة المرور",
+  "minCharacters": "8 أحرف على الأقل",
+  "oneUppercase": "حرف كبير واحد",
+  "oneLowercase": "حرف صغير واحد",
+  "oneNumber": "رقم واحد",
+  "passwordsMatch": "كلمتا المرور متطابقتان",
+
+  "passwordStrengthNone": "عادي",
+  "passwordStrengthEasy": "سهل",
+  "passwordStrengthWeak": "ضعيف",
+  "passwordStrengthMedium": "متوسط",
+  "passwordStrengthStrong": "قوي",
+  "passwordStrengthVeryStrong": "قوي جدًا",
+
+  "refundPolicyTitle": "سياسة الاسترداد",
+
+  "ticketConfirmationTitle": "1. تأكيد التذكرة",
+  "ticketConfirmationBody": "ستتلقى تأكيد شراء تذكرتك على بريدك الإلكتروني.",
+
+  "ticketRefundTitle": "2. استرداد قيمة التذكرة",
+  "ticketRefundBody": "جميع المبيعات نهائية وغير قابلة للاسترداد.",
+
+  "eventCancellationTitle": "3. إلغاء الفعالية أو تأجيلها",
+  "eventCancellationBody": "في حال إلغاء الفعالية من قِبل المنظم، سيحصل جميع حاملي التذاكر على استرداد كامل تلقائياً. في حال تأجيل الفعالية، ستظل تذكرتك صالحة للتاريخ الجديد. إذا لم تتمكن من حضور الفعالية في موعدها الجديد، يمكنك طلب استرداد كامل خلال 7 أيام من إعلان التأجيل.",
+
+  "refundRequestTitle": "4. كيفية طلب الاسترداد؟",
+  "refundRequestBody": "لتقديم طلب استرداد، توجّه إلى بواباتنا الإلكترونية أو تواصل مع فريق الدعم على info@fwz.gg مع ذكر رقم طلبك. سيتم معالجة الاسترداد عبر وسيلة الدفع الأصلية.",
+
+  "shippingPolicyTitle": "سياسة الشحن",
+
+  "digitalProductsTitle": "1. المنتجات الرقمية",
+  "digitalProductsBody": "جميع التذاكر والمنتجات الرقمية المباعة عبر FWZ تُسلَّم إلكترونياً. لا يوجد شحن مادي.",
+
+  "privacyPolicyTitle": "سياسة الخصوصية",
+
+  "whoWeAreTitle": "1. من نحن",
+
+  "fwzServicesTitle": "1.1 خدمات FWZ",
+  "fwzServicesBody": "FWZ منظمة رياضية إلكترونية أُسست لردم الهوة بين العلامات التجارية والجمهور الأصغر سناً والمتمرس تقنياً والمخلص من عشاق الألعاب والرياضات الإلكترونية، وذلك من خلال تجارب غامرة ومؤثرة.\n\nمنتجات FWZ وميزاتها وعروضها متاحة:\n\n1. عبر الإنترنت من خلال الموقع الرسمي لـ FWZ: fwz.gg\n2. من خلال البوابات الإلكترونية وقنوات التواصل الاجتماعي الرسمية.\n\nيُشار إلى هذه مجتمعةً بـ \"ممتلكات FWZ\" أو \"الخدمات\".",
+
+  "whosWhoTitle": "1.2 التعريفات",
+  "whosWhoBody": "عند استخدام سياسة الخصوصية هذه لمصطلح \"المنظمون\"، فإنها تشير إلى FWZ والشركاء التابعين لها.\n\n\"المستهلكون\" هم الأفراد الذين يستخدمون الخدمات للتسجيل في البطولات، أو حضور الفعاليات المباشرة، أو شراء التذاكر، أو مشاهدة البث.\n\nيُشار إلى المنظمين والمستهلكين وأطراف ثالثة تستخدم خدماتنا مجتمعين في هذه السياسة بـ \"المستخدمون\" أو \"أنت\" أو \"الخاص بك\".\n\nFWZ، التي يقع مقرها الرئيسي في القاهرة، مصر، هي المتحكم الأساسي في البيانات المُجمَّعة من خلال البوابات الإلكترونية لـ FWZ.\n\nإذا كانت لديك أسئلة أو استفسارات، يرجى التواصل معنا على: info@fwz.gg",
+
+  "privacyStatementTitle": "2. بيان الخصوصية",
+
+  "fwzPortalsTitle": "2.1 البوابات الإلكترونية لـ FWZ",
+  "fwzPortalsBody": "تحدد سياسة الخصوصية هذه ممارساتنا فيما يتعلق بالمعلومات الشخصية (\"البيانات الشخصية\") التي تُعرِّفك أو يمكن استخدامها لتعريفك، والتي نجمعها عند استخدامك لخدماتنا.\n\nعلاوة على ذلك، نجمع بيانات غير شخصية لا يمكن استخدامها لتعريفك. نأخذ خصوصيتك على محمل الجد ونشجعك على قراءة هذه السياسة بعناية.",
+
+  "personalDataTitle": "3. البيانات الشخصية التي نجمعها",
+
+  "allUsersDataTitle": "3.1 المعلومات المُجمَّعة من جميع المستخدمين",
+  "allUsersDataBody": "• المعلومات التي تقدمها مباشرةً: الاسم، البريد الإلكتروني، رقم الهاتف، كلمة المرور، الاسم المستعار في الألعاب، الانتماء للفريق، العمر، التفضيلات، ردود الاستطلاعات، أو الاستفسارات.\n• البيانات التلقائية: عنوان IP، نوع المتصفح، تقارير الأعطال، سجل التصفح على مواقعنا، والبيانات المُجمَّعة عبر ملفات تعريف الارتباط أو وحدات البكسل أو تقنيات التتبع الأخرى.",
+
+  "consumersDataTitle": "3.2 المعلومات المُجمَّعة من المستهلكين",
+  "consumersDataBody": "إذا كنت مشاركاً أو حاضراً:\n\n• بيانات التذاكر والتسجيل: نماذج تسجيل الفعاليات، تفاصيل شراء التذاكر، تخصيصات المقاعد، أو تأكيدات الحضور.\n• البيانات المالية: تفاصيل بطاقة الدفع التي تتم معالجتها بأمان عبر مزودين خارجيين.\n• بيانات خاصة بالبطولات: تأكيدات الأهلية، نتائج المباريات، معرّفات اللاعبين.",
+
+  "thirdPartyDataTitle": "3.3 المعلومات من أطراف ثالثة",
+  "thirdPartyDataBody": "قد نجمع بيانات أو نتلقاها من:\n\n• تسجيلات الدخول عبر وسائل التواصل الاجتماعي (فيسبوك، جوجل، آبل، وغيرها).\n• معالجي المدفوعات وشركاء التذاكر.\n• شركاء البطولات وأماكن إقامة الفعاليات.",
+
+  "howWeUseTitle": "4. كيف نستخدم بياناتك الشخصية",
+  "howWeUseBody": "نستخدم بياناتك الشخصية بالطرق التالية:\n\n1. لتقديم الخدمات: معالجة التسجيلات، التحقق من صحة التذاكر، تأكيد أهلية المشاركة في البطولات.\n2. للتواصل معك: إرسال الجداول الزمنية والتحديثات والنتائج ورسائل دعم العملاء.\n3. للعمليات الداخلية: تحسين الأداء، ومنع الاحتيال، وتطبيق شروط الخدمة.\n4. للتسويق (بموافقتك): مشاركة أخبار FWZ والبطولات القادمة والعروض الترويجية ذات الصلة بالرياضات الإلكترونية.\n5. للتواصل مع المنظمين: السماح للمنظمين بالتواصل مع اللاعبين المسجلين أو الحاضرين.\n6. للامتثال: استيفاء الالتزامات القانونية والضريبية والأمنية.",
+
+  "howWeShareTitle": "5. كيف نشارك بياناتك الشخصية ونُفصح عنها",
+  "howWeShareBody": "لا نبيع بياناتك الشخصية. قد نشاركها مع:\n\n• شركاء البطولات والمنظمين: للتحقق من الأهلية، أو تسليم الجوائز، أو إدارة التسجيلات.\n• أماكن الفعاليات ومزودي الأمن: لإدارة الوصول إلى الفعاليات والسلامة.\n• السلطات القانونية: إذا كان ذلك مطلوباً للامتثال للقانون أو اللوائح أو الطلبات المشروعة.",
+
+
+  "privacyLastUpdated": "آخر تحديث",
+  "privacyLastUpdatedDate": "الخميس، 19 فبراير 2026",
+
+  "privacySection1Title": "1. تعريف البيانات الشخصية",
+  "privacySection1Body": "\"البيانات الشخصية\" تعني أي معلومات تحدد هوية فرد بشكل مباشر أو غير مباشر، بما في ذلك على سبيل المثال لا الحصر:\n\n• الاسم القانوني الكامل\n• اسم اللاعب (Gamer Alias)\n• البريد الإلكتروني\n• رقم الهاتف (بما في ذلك واتساب)\n• معرّفات المعاملات المالية\n• عنوان IP ومعرّفات الجهاز\n• سجلات المنافسات والترتيب\n• أي بيانات أخرى قادرة على تحديد هوية الفرد",
+
+  "privacySection2Title": "2. البيانات الشخصية التي نجمعها",
+  "privacySection2Body": "وفقًا لمبدأ تقليل البيانات، تجمع FWZ فقط البيانات الضرورية لتشغيل فعاليات الرياضات الإلكترونية والمنصة.\n\n2.1 بيانات الهوية والحساب\n• الاسم القانوني الكامل\n• اسم اللاعب\n• البريد الإلكتروني\n• رقم واتساب\n• بيانات التحقق من تسجيل الدخول (رمز التحقق OTP)\n\n2.2 بيانات الفعاليات والمنافسات\n• التسجيل في البطولات\n• نتائج المباريات والدرجات والترتيب\n• سجل المشاركة\n• مشتريات التذاكر وسجلات الحضور\n\n2.3 بيانات الدفع\n• مراجع وتأكيدات المعاملات\n*لا تحتفظ FWZ ببيانات بطاقة الدفع الكاملة. تتم معالجة المدفوعات عبر مزودي خدمات دفع آمنين من جهات خارجية.\n\n2.4 البيانات التقنية وبيانات الاستخدام\n• عنوان IP، نوع الجهاز، ونوع المتصفح\n• نظام التشغيل وسجلات الجلسات\n• المنطقة الزمنية وبيانات التفاعل داخل المنصة\n\n2.5 بيانات التواصل\n• الرسائل المرسلة إلى الدعم\n• التواصل المتعلق بالفعاليات\n• تفضيلات الإشعارات",
+
+  "privacySection3Title": "3. كيف نجمع بياناتك الشخصية",
+  "privacySection3Body": "نجمع البيانات الشخصية:\n\n• مباشرة منك (عند التسجيل، شراء التذاكر، أو الدخول في البطولات).\n• تلقائيًا عبر التقنية (ملفات تعريف الارتباط، سجلات الجلسات، تتبع عنوان IP).\n• من مزودي خدمات الدفع (تأكيدات المعاملات).\n• من منظمي الفعاليات، عند الاقتضاء.",
+
+  "privacySection4Title": "4. الأساس القانوني للمعالجة",
+  "privacySection4Body": "نعالج البيانات الشخصية بناءً على:\n\n• تنفيذ عقد (المشاركة في الفعاليات، إصدار التذاكر، توزيع الجوائز).\n• المصالح المشروعة (تحسين المنصة، منع الاحتيال).\n• الالتزامات القانونية (الامتثال الضريبي والتنظيمي).\n• موافقتك (حيث يُطلب ذلك صريحًا).\n\nلن نعالج البيانات الشخصية بما يتجاوز الغرض الذي جُمعت من أجله، إلا إذا كان ذلك مسموحًا به قانونًا.",
+
+  "privacySection5Title": "5. لماذا نستخدم بياناتك الشخصية",
+  "privacySection5Body": "نستخدم البيانات الشخصية لـ:\n\n• إنشاء وإدارة حسابات المستخدمين\n• تشغيل البطولات وأنظمة التسجيل\n• عرض لوحات الصدارة والترتيب\n• معالجة التذاكر والمدفوعات\n• توزيع الجوائز والتحقق من الفائزين\n• منع الاحتيال وإنشاء تحليلات مجهولة الهوية\n• الامتثال للالتزامات القانونية",
+
+  "privacySection6Title": "6. سياسة استرداد المبالغ",
+  "privacySection6Body": "تأجيل الفعالية\n\n• في حال تأجيل الفعالية، ستظل التذكرة (أو التذاكر) صالحة لحضور الموعد الجديد.\n• إذا لم تتمكن من حضور الموعد الجديد، يمكنك طلب استرداد المبلغ خلال مدة تتراوح بين 3 و5 أيام من تاريخ إعلان التأجيل.\n• بعد انتهاء فترة طلب الاسترداد المحددة، لن تكون FWZ ملزمة بإصدار أي استرداد.\n\nإلغاء الفعالية\n\n• في حال إلغاء الفعالية، سيتم استرداد قيمة جميع التذاكر.",
+
+  "privacySection7Title": "7. مشاركة البيانات مع الرعاة والجهات الخارجية",
+  "privacySection7Body": "يجوز لـ FWZ مشاركة تحليلات مجمعة ومجهولة الهوية وتقارير أداء الفعاليات.\n\nلن تتم مشاركة البيانات القابلة لتحديد الهوية مع الرعاة إلا بموافقتك الصريحة، أو إذا كانت ضرورية لتسليم الجوائز، أو مطلوبة قانونًا.\n\nنشارك البيانات مع:\n• مزودي خدمات الدفع\n• مزودي الاستضافة السحابية وخدمات تكنولوجيا المعلومات\n• مزودي خدمات الإشعارات\n• منظمي الفعاليات\n\nيلتزم جميع الأطراف الثالثة تعاقديًا بتطبيق ضمانات أمان. لا تبيع FWZ البيانات الشخصية.",
+
+  "privacySection8Title": "8. الإفشاء للسلطات",
+  "privacySection8Body": "يجوز لنا الإفشاء عن البيانات الشخصية دون موافقة عند الاقتضاء القانوني، بما في ذلك:\n\n• الأوامر القضائية أو طلبات جهات تطبيق القانون\n• الامتثال التنظيمي\n• حماية الحياة أو الصحة أو الأمن القومي\n\nيتم أي إفشاء بشكل صارم وفقًا للقانون المصري.",
+
+  "privacySection9Title": "9. الاحتفاظ بالبيانات",
+  "privacySection9Body": "نحتفظ بالبيانات الشخصية طالما بقي الحساب نشطًا، أو لأغراض:\n\n• الامتثال القانوني أو الضريبي أو التنظيمي\n• منع الاحتيال وأغراض التدقيق\n• حل نزاعات الجوائز\n\nيتم حذف البيانات عندما لا تكون ضرورية بعد الآن، إلا إذا كانت مرتبطة بمطالبة قانونية جارية.",
+
+  "privacySection10Title": "10. تدابير أمان البيانات",
+  "privacySection10Body": "تطبق FWZ ضمانات، تشمل:\n\n• مصادقة مشفرة وسجلات تدقيق\n• ضوابط وصول قائمة على الأدوار\n• استضافة آمنة وقيود داخلية على البيانات\n• تدريب الموظفين على السرية\n\nمع اتخاذنا تدابير معقولة، لا يمكن لأي نظام ضمان أمان مطلق.",
+
+  "privacySection11Title": "11. المشاركة في الفعاليات العامة",
+  "privacySection11Body": "بدخولك البطولات أو التفعيلات، فإنك تقر وتوافق على أن ما يلي قد يُعرض علنًا داخل المنصة وبيئات الفعاليات:\n\n• اسم اللاعب الخاص بك\n• الترتيب والدرجات\n• الإنجازات",
+
+  "privacySection12Title": "12. حقوقك",
+  "privacySection12Body": "وفقًا للوائح حماية البيانات المصرية المعمول بها، قد يكون لك الحق في:\n\n• الحق في العلم: لفهم كيفية ولماذا تتم معالجة بياناتك الشخصية.\n• الحق في الوصول: لطلب الوصول إلى بياناتك الشخصية والحصول على نسخة منها.\n• الحق في التصحيح: لطلب تصحيح بيانات شخصية غير دقيقة أو ناقصة.\n• الحق في الحذف: لطلب حذف بياناتك الشخصية في حالات معينة.\n• الحق في سحب الموافقة: عندما تكون المعالجة قائمة فقط على الموافقة، يمكنك سحب موافقتك في أي وقت.\n\nيمكن تقديم الطلبات إلى: info@fwz.gg\n\nقد نطلب التحقق من الهوية قبل تنفيذ الطلبات.",
+
+  "privacySection13Title": "13. ملفات تعريف الارتباط وتقنيات التتبع",
+  "privacySection13Body": "تستخدم FWZ ملفات تعريف الارتباط والتقنيات المماثلة لـ:\n\n• الحفاظ على جلسات آمنة\n• تحسين أداء المنصة\n• تحليل أنماط الاستخدام\n\nيمكنك تعطيل ملفات تعريف الارتباط من إعدادات متصفحك، لكن بعض ميزات المنصة قد لا تعمل بشكل صحيح.",
+
+  "privacySection14Title": "14. روابط الجهات الخارجية",
+  "privacySection14Body": "قد تتضمن المنصة روابط لمواقع تابعة لجهات خارجية (مثل منصات البث المباشر).\n\nلا تتحمل FWZ مسؤولية ممارسات الخصوصية لهذه المواقع الخارجية.\n\nيجب على المستخدمين مراجعة سياسات الخصوصية الخاصة بالجهات الخارجية بشكل مستقل.",
+
+  "privacySection15Title": "15. تحديثات سياسة الخصوصية هذه",
+  "privacySection15Body": "نحتفظ بالحق في تحديث سياسة الخصوصية هذه في أي وقت لتعكس التغييرات في:\n\n• القانون\n• المتطلبات التنظيمية\n• وظائف المنصة\n• العمليات التجارية\n\nتصبح التحديثات سارية فور نشرها. يُعد استمرارك في استخدام المنصة موافقة عليها.",
+
+  "privacySection16Title": "16. معلومات التواصل",
+  "privacySection16Body": "للاستفسارات المتعلقة بالخصوصية، يرجى التواصل معنا عبر:\n\ninfo@fwz.gg",
+
+
+  "helpCenter": "مركز المساعدة",
+  "searchHelpHint": "ابحث عن مساعدة...",
+  "quickActions": "إجراءات سريعة",
+  "liveChat": "الدردشة المباشرة",
+  "chatWithSupport": "تحدث مع فريق الدعم",
+  "emailSupport": "الدعم عبر البريد",
+  "emailSupportDesc": "أرسل لنا استفساراتك عبر البريد الإلكتروني",
+  "callSupport": "الدعم عبر الهاتف",
+  "callSupportDesc": "تحدث مباشرة مع فريقنا",
+  "faqTitle": "الأسئلة الشائعة",
+  "faqCreateAccountQ": "كيف يمكنني إنشاء حساب؟",
+  "faqCreateAccountA": "اضغط على زر التسجيل وأدخل بياناتك. ستحتاج إلى التحقق من بريدك الإلكتروني أو رقم هاتفك.",
+  "faqVerifyAccountQ": "كيف يمكنني توثيق حسابي؟",
+  "faqVerifyAccountA": "بعد التسجيل، أدخل رمز التحقق المرسل إلى بريدك الإلكتروني أو هاتفك.",
+
+  "termsTitle": "الشروط والأحكام",
+  "termsLastUpdated": "آخر تحديث",
+  "termsLastUpdatedDate": "الخميس، 19 فبراير 2026",
+  "termsSection1Title": "1. غرض المنصة",
+  "termsSection1Body": "تشكل شروط الاستخدام هذه (\"الاتفاقية\") اتفاقًا قانونيًا ملزمًا بينك (\"المستخدم\") وبين FWZ (\"نحن\") وتنظم وصولك واستخدامك لتطبيق FWZ والموقع ولوحات الإدارة والخدمات المرتبطة بها (\"المنصة\").\n\nباستخدامك للمنصة فإنك تقر بأنك قرأت وفهمت ووافقت على الالتزام بهذه الاتفاقية. إذا لم توافق، يجب عليك عدم استخدام المنصة.\n\nFWZ هي منصة موحدة لإدارة عمليات الرياضات الإلكترونية والفعاليات وتتيح:\n\n• تسجيل المستخدمين والمصادقة\n• المشاركة في البطولات والفعاليات\n• عرض النتائج ولوحات الصدارة\n• إدارة التذاكر والمدفوعات\n• بطولات الجوائز المالية\n• إدارة الطوابير والتفعيلات\n• تحليلات وإدارة الفعاليات\n\nFWZ ليست:\n• لعبة مستقلة\n• منصة بث مباشر\n• أداة تسويق فقط\n\nFWZ منصة تشغيلية مصممة لإدارة فعاليات حقيقية على نطاق واسع.",
+  "termsSection2Title": "2. الاستخدام القانوني للمنصة",
+  "termsSection2Body": "توافق على استخدام FWZ لأغراض قانونية فقط ووفقًا لقوانين جمهورية مصر العربية واللوائح المعمول بها.\n\nوتتعهد بعدم:\n\n• انتهاك أي قانون محلي أو دولي\n• انتحال صفة FWZ أو أحد موظفيها أو مستخدم آخر\n• استخدام حسابات متعددة للتلاعب بالبطولات\n• الغش أو التواطؤ أو التلاعب بالنتائج\n• إدخال فيروسات أو برمجيات خبيثة أو أدوات آلية\n• محاولة تجاوز أنظمة الأمان\n• استخراج البيانات أو جمعها بشكل آلي\n• تعطيل أداء المنصة\n• إرسال رسائل مزعجة أو إعلانات غير مصرح بها\n• إجراء هندسة عكسية أو نسخ أنظمة المنصة\n\nتحتفظ FWZ بالحق المطلق في تحديد المخالفات.",
+  "termsSection3Title": "3. تسجيل الحساب والتحقق من الهوية",
+  "termsSection3Body": "يجب تقديم اسم قانوني صحيح ومعلومات اتصال دقيقة والحفاظ على سرية بيانات الحساب.\n\nقد تطلب FWZ التحقق من الهوية في بطولات الجوائز المالية بما في ذلك بطاقة هوية رسمية.\n\nقد يؤدي عدم الامتثال إلى:\n\n• إيقاف الحساب\n• الاستبعاد من البطولة\n• مصادرة الجوائز",
+  "termsSection4Title": "4. البطولات والجوائز",
+  "termsSection4Body": "قد تنظم FWZ بطولات تعتمد على المهارة وتتضمن جوائز مالية.\n\nجميع المنافسات تعتمد على المهارة فقط.\n\nتخضع الجوائز إلى:\n\n• الالتزام بقواعد البطولة\n• التحقق من الهوية\n• فحص مكافحة الاحتيال\n• الالتزام بالضرائب إن وجدت\n\nيجوز لـ FWZ تأخير أو حجب الجوائز أثناء التحقيقات أو إلغاء البطولات عند وجود مشاكل تقنية أو تتعلق بالنزاهة.\n\nالقرارات الإدارية نهائية.",
+  "termsSection5Title": "5. التذاكر والمدفوعات",
+  "termsSection5Body": "تدعم FWZ التذاكر المجانية والمدفوعة.\n\nتتم معالجة المدفوعات عبر مزودي خدمات دفع آمنين.\n\nلا تتحمل FWZ مسؤولية:\n\n• أعطال بوابات الدفع\n• الأخطاء البنكية\n• إساءة استخدام الاسترجاع البنكي\n\nجميع عمليات الشراء نهائية. التذاكر غير قابلة للاسترداد أو التحويل، ولا يجوز إعادة بيعها أو استخدامها من قبل أي حساب سوى حساب المشتري الأصلي.",
+  "termsSection6Title": "6. لوحات الصدارة والعرض العام",
+  "termsSection6Body": "بمشاركتك في الفعاليات، فإنك توافق على إمكانية عرض ما يلي بشكل عام:\n\n• اسم اللاعب\n• النتائج\n• الترتيب\n• الإنجازات\n\nلا تتحمل FWZ مسؤولية مشاركة هذه البيانات من قبل أطراف ثالثة.",
+  "termsSection7Title": "7. الملكية الفكرية",
+  "termsSection7Body": "جميع أنظمة المنصة بما في ذلك البنية البرمجية وخوارزميات التسجيل وهياكل البطولات والعلامات التجارية ولوحات التحليل هي ملك حصري لـ FWZ أو المرخصين لها.\n\nيُحظر النسخ أو الاستخدام التجاري دون تصريح.",
+  "termsSection8Title": "8. الرعاة والمحتوى الإعلاني",
+  "termsSection8Body": "قد تتضمن الفعاليات رعاة وإعلانات.\n\nيجوز لـ FWZ مشاركة بيانات تحليلية مجمعة وغير قابلة لتحديد الهوية.\n\nلن يتم مشاركة البيانات الشخصية دون موافقة صريحة إلا إذا تطلب القانون ذلك.\n\nلا تتحمل FWZ مسؤولية دقة محتوى الرعاة.",
+  "termsSection9Title": "9. إخلاء المسؤولية",
+  "termsSection9Body": "يتم تقديم المنصة \"كما هي\" و\"حسب التوفر\" دون أي ضمانات صريحة أو ضمنية، بما في ذلك الاستمرارية أو خلو الخدمة من الأخطاء.\n\nاستخدامك للمنصة على مسؤوليتك الخاصة.",
+  "termsSection10Title": "10. تحديد المسؤولية",
+  "termsSection10Body": "إلى أقصى حد يسمح به القانون المصري، لا تتحمل FWZ أو الشركات التابعة لها مسؤولية:\n\n• الأضرار غير المباشرة\n• فقدان الأرباح\n• فقدان البيانات\n• إلغاء الفعاليات\n• نزاعات الجوائز الناتجة عن أطراف ثالثة\n• الأعطال التقنية\n• أعطال أجهزة المستخدم",
+  "termsSection11Title": "11. التعويض",
+  "termsSection11Body": "توافق على تعويض FWZ وموظفيها وشركائها عن أي مطالبات تنشأ عن:\n\n• إساءة استخدام المنصة\n• مخالفة هذه الشروط\n• الاحتيال أو الغش\n• انتهاك حقوق الملكية الفكرية",
+  "termsSection12Title": "12. الإنهاء والإيقاف",
+  "termsSection12Body": "يجوز لـ FWZ إيقاف أو إنهاء الوصول دون إشعار مسبق في حال:\n\n• مخالفة هذه الشروط\n• الاشتباه في الاحتيال\n• وجود مخاطر أمنية\n• طلب قانوني\n\nقرار FWZ نهائي.",
+  "termsSection13Title": "13. التعديلات على الشروط",
+  "termsSection13Body": "يجوز لـ FWZ تحديث هذه الشروط في أي وقت ويصبح التحديث ساريًا عند نشره.\n\nيُعد استمرارك في استخدام المنصة موافقة على الشروط المعدلة.",
+  "termsSection14Title": "14. القانون والاختصاص القضائي",
+  "termsSection14Body": "تخضع هذه الاتفاقية وتفسر وفقًا لقوانين جمهورية مصر العربية.\n\nتختص المحاكم المصرية حصريًا بالفصل في أي نزاع.",
+  "termsSection15Title": "15. معلومات التواصل",
+  "termsSection15Body": "للاستفسارات المتعلقة بهذه الشروط، يرجى التواصل عبر info@fwz.gg.",
+
+  "profileTitle": "الملف الشخصي",
+  "profileSectionAccount": "الحساب",
+  "profileSectionPreferences": "التفضيلات",
+  "profileSectionSupport": "الدعم",
+  "profilePersonalInfo": "المعلومات الشخصية",
+  "profileCompleted": "مكتمل",
+  "profileChangePassword": "تغيير كلمة المرور",
+  "profileChangeEmailOrPhone": "تغيير الأيميل / رقم الموبايل",
+  "profileNotifications": "الإشعارات",
+  "profileTickets": "التذاكر",
+  "profileOrders": "طلباتي",
+  "orderDetails": "تفاصيل الطلب",
+  "profileYourRank": "ترتيبك",
+  "profileAppUpdates": "تحديثات التطبيق",
+  "profileLanguage": "اللغة",
+  "profileDarkMode": "الوضع المظلم",
+  "profileDevices": "الأجهزة",
+  "profileHelp": "المساعدة والأسئلة الشائعة",
+  "profilePrivacy": "الخصوصية",
+  "profileTerms": "الشروط والأحكام",
+  "profileContactUs": "تواصل معنا",
+  "profileSignOut": "تسجيل الخروج",
+  "profileSignOutConfirm": "هل أنت متأكد من تسجيل الخروج؟",
+  "profileSignOutCancel": "إلغاء",
+  "contactUsTitle": "تواصل معنا",
+  "contactUsSubtitle": "يسعدنا سماع رأيك",
+  "contactUsEmail": "info@fwz.gg",
+  "langEnglish": "English",
+  "langArabic": "عربي",
+
+  "navHome": "الرئيسية",
+  "navQueue": "الدور",
+  "navPrizes": "الجوائز",
+  "navProfile": "الحساب",
+  "navMore": "المزيد",
+  "welcomeGreeting": "مرحباً،",
+  "globalRank": "الترتيب",
+  "comingSoon": "قريباً",
+  "yourQrCode": "رمز QR الخاص بك",
+  "close": "إغلاق",
+
+  "otpVerifyEmailTitle": "تحقق من بريدك الإلكتروني",
+  "otpVerifyPhoneTitle": "تحقق من رقم هاتفك",
+  "otpSubtitleEmail": "لقد أرسلنا رمز التحقق إلى بريدك الإلكتروني",
+  "otpSubtitlePhone": "لقد أرسلنا رمز التحقق إلى هاتفك",
+
+  "username_exists" : "اسم المستخدم هذا مستخدم بالفعل",
+  "email_exists" : "يوجد حساب بالفعل بهذا البريد الإلكتروني",
+  "phone_exists" : "رقم الهاتف مسجل بالفعل",
+
+  "invalid_credentials": "اسم المستخدم أو كلمة المرور غير صحيحة.",
+  "login_locked": "تم قفل الحساب مؤقتًا. حاول لاحقًا.",
+
+  "appName": "FWZ",
+  "resetPassword": "إعادة تعيين كلمة المرور",
+  "resetPasswordDescription": "أدخل بريدك الإلكتروني وسنرسل لك رمز التحقق",
+  "mobileNo": "رقم الهاتف",
+  "enterYourEmail": "أدخل بريدك الإلكتروني",
+  "enterYourMobileNumber": "أدخل رقم الهاتف",
+  "sendCode": "إرسال الرمز",
+  "rememberYourPassword": "تتذكر كلمة المرور؟",
+  "backToLogin": "العودة لتسجيل الدخول",
+  "resetAccountNotFound": "لا يوجد حساب مرتبط بهذا البريد الإلكتروني أو رقم الهاتف.",
+
+  "resetYourPass" : "أعادة ظبط كلمة المرور",
+
+  "changePasswordTitle": "تغيير كلمة المرور",
+  "changePasswordSubtitle": "قم بتحديث كلمة المرور للحفاظ على أمان حسابك.",
+  "changePasswordCurrent": "كلمة المرور الحالية",
+  "changePasswordEnterCurrent": "أدخل كلمة المرور الحالية",
+  "changePasswordButton": "تغيير كلمة المرور",
+  "changePasswordErrorInvalidCurrent": "كلمة المرور الحالية غير صحيحة.",
+  "changePasswordErrorSamePassword": "يجب أن تكون كلمة المرور الجديدة مختلفة عن الحالية.",
+  "changePasswordSuccessTitle": "تم تغيير كلمة المرور بنجاح",
+  "changePasswordSuccessSubtitle": "تم تغيير كلمة المرور بنجاح. يرجى المتابعة لتسجيل الدخول.",
+  "changePasswordGoToSignIn": "الذهاب لتسجيل الدخول",
+
+  "devicesSecurityTitle": "الأجهزة والأمان",
+  "devicesSecurityDesc": "جلساتك مشفرة ومحمية. كل جلسة مرتبطة بجهازك وعنوان IP الخاص بك لتعزيز الأمان.",
+  "devicesActiveNow": "نشط الآن",
+  "devicesMinutesAgo": "دقيقة مضت",
+  "devicesHoursAgo": "ساعة مضت",
+  "devicesDaysAgo": "يوم مضى",
+  "devicesTitle": "أجهزتك",
+  "devicesSubtitle": "الجلسات المسجلة حالياً في حسابك.",
+  "devicesLoadError": "فشل تحميل الأجهزة.",
+  "devicesRetry": "إعادة المحاولة",
+  "devicesRevokeAll": "تسجيل الخروج من الجميع",
+  "devicesRevokeAllConfirm": "هل أنت متأكد أنك تريد تسجيل الخروج من جميع الجلسات؟",
+  "devicesCancel": "إلغاء",
+
+  "editPersonalInfoTitle": "تعديل المعلومات الشخصية",
+  "personalInfoTitle": "المعلومات الشخصية",
+  "personalInfoUsername": "اسم المستخدم",
+  "personalInfoNickname": "الاسم المعروض",
+  "personalInfoEmail": "البريد الإلكتروني",
+  "personalInfoPhone": "رقم الهاتف",
+  "personalInfoFirstName": "الاسم الأول",
+  "personalInfoLastName": "اسم العائلة",
+  "personalInfoGender": "النوع",
+  "personalInfoDateOfBirth": "تاريخ الميلاد",
+  "personalInfoAddress": "العنوان",
+  "personalInfoCountry": "الدولة/المنطقة",
+  "personalInfoLocation": "العنوان",
+  "personalInfoCity": "المدينة",
+
+  "birthdayDay": "اليوم",
+  "birthdayMonth": "الشهر",
+  "birthdayYear": "السنة",
+
+  "genderMale": "ذكر",
+  "genderFemale": "أنثى",
+  "genderOther": "أفضّل عدم الإفصاح",
+
+  "save": "حفظ",
+
+  "selectCountry": "اختر الدولة/المنطقة",
+  "searchCountryRegion": "بحث عن الدولة/المنطقة",
+  "selectCity": "اختر المدينة",
+  "selectCountryFirst": "اختر الدولة أولاً",
+  "nowSelectCity": "اختر مدينة من {country}",
+  "noCityAvailable": "لا توجد مدينه لهذه الدولة — يمكنك الحفظ مباشرة",
+
+  "failedToSave": "فشل الحفظ. يرجى المحاولة مرة أخرى.",
+
+  "contactUsSendEmail": "إرسال بريد إلكتروني",
+  "contactUsSendEmailDesc": "أرسل بريدًا إلكترونيًا لفريق الدعم",
+  "contactUsMobileNo": "رقم الهاتف",
+  "contactUsMobileNoDesc": "اتصل بنا على 0100 0000 000",
+  "contactUsDiscord": "دردشة ديسكورد",
+  "contactUsDiscordDesc": "تحدث مع فريق الدعم",
+
+  "changeEmail": "تغيير البريد الإلكتروني",
+  "changeMobileNo": "تغيير رقم الهاتف",
+  "reauthTitle": "تأكيد هويتك",
+  "reauthSubtitle": "لحمايتك، أدخل كلمة المرور للمتابعة.",
+  "resendLimitMessage": "تم الوصول للحد الأقصى لإعادة الإرسال. حاول مرة أخرى خلال ساعة.",
+
+  "sendVerificationCode": "إرسال رمز التحقق",
+  "currentEmail": "البريد الإلكتروني الحالي",
+  "currentMobileNo": "رقم الهاتف الحالي",
+  "verified": "موثق",
+  "changeContactBanner": "قم بتحديث بريدك الإلكتروني أو رقم هاتفك. التغييرات تتطلب التحقق عبر OTP.",
+
+  "errorSignupExpired": "انتهت جلسة التسجيل. يرجى البدء من جديد.",
+  "errorTransactionalTokenInvalid": "انتهت جلسة التحقق. يرجى التسجيل مجدداً.",
+  "errorInvalidCredentials": "البريد الإلكتروني أو كلمة المرور غير صحيحة.",
+  "errorAccountNotFound": "لا يوجد حساب مرتبط بهذا البريد الإلكتروني أو رقم الهاتف.",
+  "errorResourceNotFound": "العنصر غير موجود.",
+  "errorTokenInvalid": "انتهت الجلسة. يرجى تسجيل الدخول مجدداً.",
+  "errorOtpInvalid": "رمز التحقق غير صحيح. يرجى المحاولة مجدداً.",
+  "errorLoginLockedWithTime": "محاولات كثيرة. حاول مرة أخرى بعد {seconds} ثانية.",
+  "@errorLoginLockedWithTime": {
+    "placeholders": {
+      "seconds": {}
+    }
+  },
+  "errorLoginLocked": "تم تجاوز عدد المحاولات. يرجى المحاولة لاحقاً.",
+  "errorAccountLocked": "تم إيقاف الحساب. يرجى التواصل مع الدعم.",
+  "errorValidation": "بيانات غير صالحة. يرجى مراجعة المدخلات.",
+  "errorPasswordRequirements": "يجب أن تحتوي كلمة المرور على 8 أحرف على الأقل وحرف كبير وحرف صغير ورقم.",
+  "errorEmailAlreadyExists": "يوجد حساب بالفعل بهذا البريد الإلكتروني.",
+  "errorPhoneAlreadyExists": "يوجد حساب بالفعل بهذا الرقم.",
+  "errorResourceAlreadyExists": "العنصر موجود بالفعل.",
+  "errorPasswordUnchanged": "يجب أن تكون كلمة المرور الجديدة مختلفة عن الحالية.",
+  "errorSameEmail": "هذا هو بريدك الإلكتروني الحالي بالفعل.",
+  "errorSamePhone": "هذا هو رقم هاتفك الحالي بالفعل.",
+  "errorIncorrectPassword": "كلمة المرور غير صحيحة. يرجى المحاولة مجدداً.",
+  "errorGeneral": "إذا استمرت المشكلة، يرجى الاتصال بالدعم الفني.",
+
+  "qrSheetTitle": "مسح رمز QR",
+  "qrSheetPoints": "النقاط",
+  "qrSheetGlobalRank": "الترتيب",
+  "qrSheetGetTicketNow": "احجز تذكرتك",
+  "qrSheetScanQuest": "مسح المهمة",
+
+  "noInternetTitle": "لا يوجد اتصال بالإنترنت",
+  "noInternetSubtitle": "يبدو أنك غير متصل بالإنترنت. تحقق من شبكة Wi-Fi أو بيانات الهاتف وحاول مجددًا.",
+  "noInternetRetry": "حاول مجددًا",
+  "noInternetSwitchAnimation": "تبديل الحركة",
+
+  "serverDownTitle": "الخادم غير متاح",
+  "serverDownSubtitle": "خوادمنا معطلة مؤقتاً. يرجى المحاولة مرة أخرى بعد قليل.",
+  "serverDownRetry": "حاول مجددًا",
+
+  "homeEventTag": "الحدث الرئيسي",
+  "homeEventTitle": "المسرح الكبير ينتظرك",
+  "homeEventSubtitle": "شاهد النهائيات العالمية مباشرةً من ستوكهولم.",
+  "homeEventCta": "اشتري\nالتذاكر",
+  "homeActionMap": "الخريطة",
+  "venueMapTitle": "خريطة الموقع",
+  "liveEventBadge": "مباشر",
+  "homeActionAgenda": "الجدول",
+  "homeActionShop": "المتجر",
+  "homeActivationTitle": "اكتشاف التفعيلات",
+  "homeActivationDesc": "اختبر مهاراتك في تحدي Valorant وفُز بجوائز...",
+  "homeSeeAll": "عرض الكل",
+  "homeActiveQuest": "المهمة الحالية",
+  "homeQuestTitle": "الكنز",
+  "homeQuestProgress": "التقدم",
+  "homeQuestProgressLabel": "المهام التي تم اكتشافها",
+  "homeQuestDescription": "أكمل المهمة التالية عند الكشك Booth B لفتح جائزة سرية!",
+  "homeQuestHighlight": "Booth B",
+  "homeOpenMapQuests": "افتح المهام",
+  "homeLeaderboardTitle": "المتصدرون عالمياً",
+  "leaderboardTitle": "المتصدرون",
+  "homeLeaderboardUpdated": "تحديث منذ دقيقتين",
+  "homeSponsorsTitle": "الرعاة",
+  "errorRateOtpLimitExceeded": "طلبات كثيرة جداً. حاول مرة أخرى لاحقاً.",
+  "errorRateOtpLimitExceededWithTime": "طلبات كثيرة جداً. حاول مرة أخرى بعد {seconds} ثانية.",
+  "@errorRateOtpLimitExceededWithTime": {
+    "placeholders": {
+      "seconds": {}
+    }
+  },
+
+  "deleteAccountTitle": "حذف الحساب",
+  "deleteAccountConfirm": "سيتم تقديم طلب حذف حسابك. سيتم حذف حسابك وجميع بياناتك بشكل نهائي بعد 30 يومًا. لا يمكن التراجع عن هذا الإجراء.",
+  "deleteAccountButton": "حذف الحساب",
+  "deleteAccountCancel": "إلغاء",
+
+  "ticketsHeroSubtitle": "تصفح فئات التذاكر واختر يومك.\nتذكرة واحدة فقط في اليوم — يمكنك المزج بين الفئات.",
+  "ticketsChooseTitle": "اختر تذكرتك",
+  "ticketsChooseSubtitle": "اختر تذكرة واحدة يومياً — يمكنك المزج بين الفئات.",
+  "ticketsTabAll": "الكل",
+  "ticketsTabGold": "ذهبي",
+  "ticketsTabPlatinum": "بلاتيني",
+  "ticketsTabPremium": "بريميوم",
+  "ticketsTabVip": "VIP",
+  "ticketsIncluded": "يشمل:",
+  "ticketsSoldOut": "نفذت التذاكر",
+  "ticketsInactive": "غير متاح",
+  "ticketsAddItem": "إضافة عنصر",
+  "ticketsEarlyBird": "عرض مبكر",
+  "ticketsViewDetails": "التفاصيل",
+  "ticketsAddToCart": "أضف للسلة",
+  "ticketsAddedToCart": "تمت الإضافة ✓",
+  "ticketsSwap": "تبديل",
+  "ticketsOwned": "تم الشراء",
+  "ticketsIncluded": "مشمولة",
+  "ticketsUpgrade": "رفع الفئة",
+  "ticketsDayBookedTier": "اليوم محجوز · {tier} في السلة",
+  "@ticketsDayBookedTier": {
+    "placeholders": {
+      "tier": {
+        "type": "String"
+      }
+    }
+  },
+  "ticketsDetailSponsors": "الرعاة",
+  "ticketsDetailPerks": "ما يشمله",
+  "ticketsDetailAgenda": "جدول اليوم",
+  "ticketsDetailFeatures": "المميزات",
+  "ticketsDetailSaveWith": "وفّر {amount} مع {banner}",
+"@ticketsDetailSaveWith": {
+"placeholders": {
+"amount": {
+"type": "String"
+},
+"banner": {
+"type": "String"
+}
+}
+},
+  "ticketsDetailStart": "يبدأ:",
+  "ticketsViewCart": "{count} في السلة",
+  "@ticketsViewCart": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ticketsEmptyTitle": "لا توجد تذاكر بعد",
+  "ticketsEmptyBody": "تظهر التذاكر هنا فور فتح باب البيع.",
+  "ticketsEmptyFiltered": "لا توجد تذاكر تطابق الفلاتر",
+  "ticketsEmptyFilteredBody": "لا شيء يطابق الفلاتر. جرّب يوماً آخر أو امسح الفلاتر لعرض كل الفئات.",
+  "ticketsClearFilters": "مسح الفلاتر",
+
+  "cartTitle": "السلة",
+  "cartEmptyLabel": "لا توجد عناصر بعد",
+  "cartItemsLabel": "{count} تذاكر",
+  "@cartItemsLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cartRedemptionCodeLabel": "كود الاسترداد",
+  "cartRedemptionHint": "أدخل كود الخصم",
+  "cartRedeemButton": "استرداد",
+  "cartRedemptionDisclaimer": "كود واحد لكل تذكرة - لا يمكن دمجه مع خصومات أخرى",
+  "cartOrderSummaryTitle": "ملخص الطلب",
+  "cartSubtotalLabel": "المجموع ({count} تذاكر)",
+  "@cartSubtotalLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cartTotalAmount": "المبلغ الإجمالي",
+  "cartDiscountLabel": "خصم تراكمي",
+  "cartDiscountProgressLabel": "تقدم الخصم",
+  "cartTicketDiscountLabel": "خصم التذاكر",
+  "cartProceedToCheckout": "المتابعة للدفع",
+  "cartContinueShopping": "مواصلة التسوق",
+  "cartPayWithValuLabel": "ادفع بـ",
+  "cartPayWithValuCardLabel": "بطاقة مسبقة الدفع",
+  "cartPayWithValuMoneyback": "استرداد نقدي 20% عند الدفع ببطاقة فالو مسبقة الدفع",
+  "cartDiscountBadge": "خصم {percent}%",
+  "@cartDiscountBadge": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "cartDiscountProgressTitle": "تقدم الخصم",
+  "cartDiscountProgressUnlockMore": "أضف تذكرة واحدة أخرى ← افتح {percent}%",
+  "@cartDiscountProgressUnlockMore": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "cartDiscountProgressMaxUnlocked": "تم فتح أقصى خصم!",
+
+  "accountRestoredTitle": "تم استعادة الحساب بنجاح",
+  "accountRestoredDescription": "مرحباً بك في مجتمعنا للرياضات الإلكترونية! تم استعادة حسابك بنجاح.",
+  "accountRestoredButton": "ابدأ الآن",
+
+  "paymentSecurePayment": "دفع آمن",
+  "paymentPreparingCheckout": "جاري تجهيز الدفع...",
+  "paymentPreparingCheckoutSub": "جاري إنشاء جلسة آمنة. يستغرق هذا لحظة.",
+  "paymentOpeningCheckout": "فتح الدفع الآمن",
+  "paymentOpeningCheckoutSub": "سيتم توجيهك إلى شاشة الدفع الآن.",
+  "paymentBackToCart": "العودة للسلة",
+  "paymentSessionError": "تعذّر بدء جلسة الدفع",
+  "paymentSuccessTitle": "تم الدفع بنجاح",
+  "paymentSuccessSubtitle": "تم تأكيد تذكرتك",
+  "paymentFailTitle": "فشل الدفع",
+  "paymentFailSubtitle": "تعذّر معالجة دفعتك.\nلم يتم إنشاء أي إيصال.",
+  "paymentFailError": "تعذّر إنشاء الإيصال،\nلم يتم خصم أي مبلغ.",
+  "paymentFailErrorTitle": "تعذّر إنشاء الإيصال،",
+  "paymentFailErrorSubtitle": "لم يتم خصم أي مبلغ.",
+  "paymentPaidUnconfirmedTitle": "تمت عملية الدفع بنجاح، لكن لم يتم تأكيد طلبك تلقائيًا",
+  "paymentPaidUnconfirmedSubtitleLine1": "من فضلك لا تدفع مرة أخرى",
+  "paymentPaidUnconfirmedSubtitleLine2": "تواصل مع فريق الدعم لإتمام طلبك",
+  "paymentPaidUnconfirmedButton": "الذهاب إلى مركز المساعدة",
+  "paymentTransactionReceipt": "إيصال المعاملة",
+  "paymentEventName": "اسم الحدث:",
+  "paymentTicketType": "نوع التذكرة:",
+  "paymentTicketTitle": "عنوان التذكرة:",
+  "paymentEventDay": "يوم الحدث:",
+  "paymentTransactionDate": "تاريخ المعاملة:",
+  "paymentStatus": "حالة الدفع:",
+  "paymentTotalAmount": "المبلغ الإجمالي",
+  "paymentViewMyTickets": "عرض تذاكري",
+  "paymentTryAgain": "حاول مجدداً",
+  "paymentBackToTickets": "العودة للتذاكر",
+  "paymentReceiptGeneratedTitle": "تم إنشاء الإيصال بنجاح",
+  "paymentReceiptGeneratedSubtitle": "تم حفظ إيصالك في سجل المشتريات",
+
+  "avatarSheetTitle": "صورة الملف الشخصي",
+  "avatarSheetSubtitle": "اختر طريقة تحديث صورتك",
+  "avatarTakePhoto": "التقاط صورة",
+  "avatarChooseFromLibrary": "اختيار من المكتبة",
+  "avatarRemovePhoto": "حذف الصورة الحالية",
+  "avatarCancel": "إلغاء",
+
+  "avatarCropRotate": "تدوير",
+  "avatarCropFlip": "قلب",
+  "avatarCropReset": "إعادة تعيين",
+  "avatarCropSave": "حفظ",
+
+  "myTicketsTitle": "تذاكري",
+  "availableTicketsTitle": "التذاكر المتاحة",
+  "myTicketsActiveTab": "التذاكر النشطة",
+  "myTicketsHistoryTab": "سجل التذاكر",
+  "myTicketsSearchHint": "ابحث في تذاكرك...",
+  "myTicketsEmptySearch": "لا توجد تذاكر تطابق بحثك.",
+  "myTicketsEmptyActive": "لا توجد تذاكر نشطة.\nاشترِ تذكرة للبدء!",
+  "myTicketsEmptyHistory": "لا يوجد سجل تذاكر حتى الآن.",
+  "myTicketsStatusActive": "نشطة",
+  "myTicketsStatusUsed": "مستخدمة",
+  "myTicketsStatusExpired": "منتهية الصلاحية",
+  "myTicketsStatusCancelled": "ملغاة",
+  "myTicketsStatusRefunded": "مستردة",
+  "myTicketsStatusTransferred": "تم إرسالها كهدية",
+  "myTicketsStatusSwitchedOut": "تمت ترقيتها",
+  "myTicketsStatusUnknown": "غير معروف",
+  "myTicketsAgendaLabel": "الأجندة",
+  "myTicketsFailedToLoadDetails": "فشل تحميل تفاصيل التذكرة",
+
+  "ticketsHubMyTickets": "تذاكري",
+  "ticketsHubTransaction": "معاملات التذاكر",
+  "ticketsHubCancelRefund": "إلغاء واسترداد التذاكر",
+
+  "errorUploadSizeExceeded": "حجم الصورة كبير جداً. يرجى اختيار ملف أصغر.",
+
+  "errorCartLimitReached": "تم بلوغ حد السلة",
+  "errorParticipationNotEnteredToday": "يرجى تسجيل حضورك في الفعالية أولاً، ثم انضم إلى الأنشطة.",
+  "errorScoreNotEnteredToday": "يجب عليك تسجيل حضورك في الفعالية أولاً قبل تعديل نقاطك.",
+  "errorEventNotActive": "لا يوجد يوم فعالية نشط حالياً للمسح مقابله.",
+  "errorCartLimitReachedBody": "لقد وصلت إلى الحد الأقصى لهذه التذكرة. أتمم الطلب الآن أو احذف تذكرة لإضافة أخرى.",
+  "cartLimitCheckOut": "إتمام الدفع",
+  "cartLimitManageTickets": "إدارة التذاكر",
+
+  "errorTicketNoLongerAvailable": "هذه التذكرة غير متاحة حالياً",
+  "cartUnavailableTicketTitle": "تذكرة غير متاحة",
+
+  "errorCouldNotOpen": "تعذّر الفتح. يرجى المحاولة مجدداً.",
+
+  "notificationsTitle": "الإشعارات",
+  "notificationsMarkAllRead": "تحديد الكل كمقروء",
+  "notificationsEmpty": "أنت على اطلاع بكل شيء!",
+  "notificationsEmptySubtitle": "لا توجد إشعارات جديدة الآن.",
+  "notificationsToday": "اليوم",
+  "notificationsEarlier": "سابقاً",
+  "orderDiscountsTitle": "الخصومات والاسترداد",
+  "notifJustNow": "الآن",
+  "notifYesterday": "أمس",
+  "notifViewOrder": "عرض تفاصيل الطلب",
+  "notifViewTicket": "عرض تذكرتي",
+
+  "venueDetailsTitle": "تفاصيل المكان",
+  "venueDetailsDescription": "وصف المكان",
+  "venueDetailsRules": "قواعد المكان",
+  "venueFacilities": "المرافق",
+  "eventRulesTitle": "قواعد ولوائح الفعالية",
+
+  "ticketsTabByType": "حسب النوع",
+  "ticketsTabByDay": "حسب اليوم",
+
+  "cartRedemptionCodeDiscountLabel": "استرداد",
+  "cartOwnedTicketLabel": "تذكرة مملوكة",
+  "cartRedemptionApplied": "تم تطبيق الكود!",
+  "cartRedemptionRemoveButton": "إزالة",
+  "cartRedemptionRemoveCode": "إزالة الكود",
+  "cartUpgradeFromLabel": "رفع فئة من {ticket} ({type})",
+  "@cartUpgradeFromLabel": {
+    "placeholders": {
+      "ticket": {"type": "String"},
+      "type": {"type": "String"}
+    }
+  },
+  "cartRedeemedSectionLabel": "{count} مُسترد",
+  "@cartRedeemedSectionLabel": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "dismiss": "إغلاق",
+  "cartRedemptionCodeBadge": "خصم {percent}% بالكود",
+  "@cartRedemptionCodeBadge": {
+    "placeholders": {
+      "percent": {"type": "String"}
+    }
+  },
+  "cartRedemptionTicketNotInCart": "التذكرة غير موجودة في السلة",
+  "cartRedemptionTicketNotInCartBody": "هذا الكود مخصص لـ \"{title}\". أضفها إلى سلتك أولا\u064b ثم طبّق الكود.",
+  "@cartRedemptionTicketNotInCartBody": {
+    "placeholders": {
+      "title": {"type": "String"}
+    }
+  },
+  "cartRedemptionGoToTickets": "تصفح التذاكر",
+  "cartRedemptionAddToApply": "أضف التذكرة أدناه وسيتم تطبيق الكود تلقائيًا.",
+  "cartRedemptionValidationError": "يجب أن يكون الكود من 7-8 أحرف أو أرقام",
+  "cartRedemptionInactive": "هذا الكود لم يعد نشطًا",
+  "cartRedemptionExpired": "انتهت صلاحية هذا الكود",
+  "cartRedemptionAlreadyUsed": "تم استخدام هذا الكود مسبقًا",
+  "cartRedemptionNotStarted": "هذا الكود لم يبدأ بعد",
+  "cartRedemptionUserAlreadyUsed": "لقد استخدمت هذا الكود مسبقًا",
+  "cartRedemptionUserUsage": "لقد وصل هذا الرمز إلى الحد الأقصى للاستخدام",
+  "cartRedemptionAlreadyApplied": "هذا الكود مُطبَّق بالفعل على تذكرة في سلتك",
+  "cartRedemptionAlreadyOwned": "أنت تمتلك هذه التذكرة بالفعل",
+  "cartRedemptionEventDayPassed": "لقد مر يوم الفعالية الخاص بهذه التذكرة بالفعل",
+  "cartRedemptionInvalidCode": "كود استرداد غير صالح",
+  "cartRedemptionCannotReplace": "لا يمكن تطبيق هذا الكود على سلتك",
+  "cartRedemptionCannotReplaceTitle": "لا يمكن تطبيق الكود",
+  "cartRedemptionCannotReplaceReasonTitle": "لا يمكن استبدال هذه التذكرة",
+  "cartRedemptionCannotReplaceReasonBody": "أنت تمتلك بالفعل تذكرة من نفس الفئة أو أعلى لهذا اليوم. لا يمكن استخدام أكواد الاسترداد لتخفيض أو استبدال تذكرة تمتلكها بالفعل، لذلك لم يتم تطبيق هذا الكود.",
+  "cartRedemptionCannotReplaceGotIt": "حسنًا",
+  "cartRedemptionConfirmAddTitle": "إضافة التذكرة وتطبيق الكود",
+  "cartRedemptionConfirmAddBody": "سيقوم هذا الكود بإضافة \"{ticket}\" إلى سلتك وتطبيق الخصم عليها.",
+  "@cartRedemptionConfirmAddBody": {
+    "placeholders": {
+      "ticket": {"type": "String"}
+    }
+  },
+  "cartRedemptionConfirmReplaceCartTitle": "استبدال التذكرة وتطبيق الكود",
+  "cartRedemptionConfirmReplaceCartBody": "سيقوم هذا الكود باستبدال \"{current}\" في سلتك بـ \"{ticket}\" وتطبيق الخصم.",
+  "@cartRedemptionConfirmReplaceCartBody": {
+    "placeholders": {
+      "current": {"type": "String"},
+      "ticket": {"type": "String"}
+    }
+  },
+  "cartRedemptionSwitchTitle": "تغيير التذكرة وتأكيد الاسترداد",
+  "cartRedemptionSwitchHigherBody": "{target} فئة أعلى\nلديك بالفعل في سلتك تذكرة {current} ذات فئة أقل. سيتم تطبيق كود الاسترداد على التذكرة الجديدة",
+  "@cartRedemptionSwitchHigherBody": {
+    "placeholders": {
+      "target": {"type": "String"},
+      "current": {"type": "String"}
+    }
+  },
+  "cartRedemptionSwitchLowerBody": "{target} فئة أقل\nلديك بالفعل في سلتك تذكرة {current} ذات فئة أعلى. سيتم تطبيق كود الاسترداد على التذكرة الجديدة",
+  "@cartRedemptionSwitchLowerBody": {
+    "placeholders": {
+      "target": {"type": "String"},
+      "current": {"type": "String"}
+    }
+  },
+  "cartRedemptionSwitchConfirmButton": "نعم، أضف وطبق",
+  "cartRedemptionSwitchCancelButton": "إلغاء",
+  "cartRedemptionConfirmReplaceOwnedTitle": "تأكيد رفع الفئة",
+  "cartRedemptionConfirmReplaceOwnedBody": "سيقوم هذا الكود باستبدال تذكرتك المملوكة \"{current}\" بـ \"{ticket}\" وتطبيق الخصم.",
+  "@cartRedemptionConfirmReplaceOwnedBody": {
+    "placeholders": {
+      "current": {"type": "String"},
+      "ticket": {"type": "String"}
+    }
+  },
+  "cartRedemptionConfirmButton": "تأكيد وتطبيق",
+
+  "cartCompleteProfileTitle": "أكمل ملفك الشخصي",
+  "cartCompleteProfileBody": "أضف اسمك الأول واسم العائلة إلى ملفك الشخصي قبل إتمام الشراء.",
+  "cartCompleteProfileButton": "تعديل الملف الشخصي",
+
+  "errorNotAuthorized": "لا تملك صلاحية الوصول إلى هذه الصفحة",
+
+  "qrFabSheetTitle": "اختر إجراءً",
+  "qrFabMyCodeTitle": "رمزي الخاص",
+  "qrFabMyCodeSubtitle": "إظهار رمزك الشخصي",
+  "qrFabScanTitle": "مسح التذكرة",
+  "qrFabScanSubtitle": "تسجيل دخول الحضور عند البوابة",
+
+  "ticketScanTitle": "\u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644 \u00b7 \u0645\u0633\u062d \u0645\u0628\u0627\u0634\u0631",
+  "ticketScanHint": "وجّه الكاميرا نحو كود QR الخاص بالحاضر",
+  "ticketScanLiveStatus": "\u062c\u0627\u0631\u064d \u0627\u0644\u0645\u0633\u062d",
+  "scanResultSuccessTitle": "تم تسجيل الدخول",
+  "scanResultSuccessMessage": "تم التحقق من التذكرة بنجاح",
+  "scanResultFailureTitle": "فشل المسح",
+  "scanResultNextButton": "مسح التالي",
+  "scanReasonNoUser": "كود QR هذا ليس مرتبطًا بأي حساب",
+  "scanReasonNoTicket": "لم يُعثر على تذكرة لهذا الحاضر",
+  "scanReasonWrongEvent": "هذه التذكرة غير صالحة لهذه الفعالية",
+  "scanReasonWrongDay": "هذه التذكرة غير صالحة لهذا اليوم",
+  "scanReasonOutsideWindow": "المسح لم يُفتح بعد لهذا اليوم",
+  "scanReasonAlreadyUsed": "تم تسجيل دخول هذه التذكرة مسبقًا",
+  "scanReasonTicketInvalidated": "هذه التذكرة تخص يومًا آخر",
+  "scanReasonDuplicateScan": "تم مسح هذه التذكرة للتو",
+  "scanReasonUnknown": "لم يتمكن من التحقق من هذه التذكرة",
+  "scanReasonRequestError": "تعذّر الوصول للخادم. يُرجى المحاولة مرة أخرى.",
+  "scanPreviousScanAt": "تم مسحه مسبقًا في {time}",
+  "@scanPreviousScanAt": {
+    "placeholders": {
+      "time": {"type": "String"}
+    }
+  },
+  "ticketScanNoActiveDay": "لا يوجد يوم فعالية نشط حاليًا للمسح مقابله.",
+  "scanTitleNotFound": "\u0627\u0644\u062a\u0630\u0643\u0631\u0629 \u063a\u064a\u0631 \u0645\u0648\u062c\u0648\u062f\u0629",
+  "scanTitleWrongEvent": "\u0641\u0639\u0627\u0644\u064a\u0629 \u063a\u064a\u0631 \u0635\u062d\u064a\u062d\u0629",
+  "scanTitleWrongDay": "\u064a\u0648\u0645 \u063a\u064a\u0631 \u0635\u062d\u064a\u062d",
+  "scanTitleOutsideWindow": "\u0627\u0644\u0645\u0633\u062d \u063a\u064a\u0631 \u0645\u062a\u0627\u062d \u0627\u0644\u0622\u0646",
+  "scanTitleAlreadyUsed": "\u0645\u0633\u062a\u062e\u062f\u0645\u0629 \u0645\u0633\u0628\u0642\u064b\u0627",
+  "scanTitleInvalidated": "\u062a\u0630\u0643\u0631\u0629 \u063a\u064a\u0631 \u0635\u0627\u0644\u062d\u0629",
+  "scanTitleDuplicate": "\u0645\u0633\u062d \u0645\u0643\u0631\u0631",
+  "scanTitleUnknown": "\u0641\u0634\u0644 \u0627\u0644\u0645\u0633\u062d",
+  "scanAccessGranted": "\u062a\u0645 \u0645\u0646\u062d \u0627\u0644\u062f\u062e\u0648\u0644",
+  "scanCardTicketLabel": "\u0631\u0642\u0645 \u0627\u0644\u062a\u0630\u0643\u0631\u0629",
+  "scanCardHolderLabel": "\u0627\u0644\u062d\u0627\u0645\u0644",
+  "scanCardPurchasedLabel": "\u062a\u0627\u0631\u064a\u062e \u0627\u0644\u0634\u0631\u0627\u0621",
+  "scanCardFirstEntryLabel": "\u062f\u062e\u0648\u0644 \u0623\u0648\u0644 \u00b7 \u0644\u0627 \u064a\u0648\u062c\u062f \u0645\u0633\u062d \u0633\u0627\u0628\u0642",
+  "scanCardReasonLabel": "\u0627\u0644\u0633\u0628\u0628",
+  "scanCardPossibleReasonsLabel": "\u0627\u0644\u0623\u0633\u0628\u0627\u0628 \u0627\u0644\u0645\u062d\u062a\u0645\u0644\u0629",
+  "scanPossibleReasonNotIssued": "\u0644\u0645 \u062a\u064f\u0635\u062f\u0631 \u0644\u0647\u0630\u0647 \u0627\u0644\u0641\u0639\u0627\u0644\u064a\u0629",
+  "scanPossibleReasonDamaged": "\u0631\u0645\u0632 \u0627\u0644\u0627\u0633\u062a\u062c\u0627\u0628\u0629 \u0627\u0644\u0633\u0631\u064a\u0639\u0629 \u062a\u0627\u0644\u0641 \u0623\u0648 \u063a\u064a\u0631 \u0642\u0627\u0628\u0644 \u0644\u0644\u0642\u0631\u0627\u0621\u0629",
+  "scanPossibleReasonCounterfeit": "\u064a\u064f\u0634\u062a\u0628\u0647 \u0628\u0623\u0646 \u0627\u0644\u062a\u0630\u0643\u0631\u0629 \u0645\u0632\u0648\u0651\u0631\u0629",
+
+  "staffHomeModeLabel": "وضع الموظف",
+  "staffHomeJobsLabel": "اختر ما تريد القيام به",
+  "staffHomeNoJobsAssigned": "لا توجد صلاحيات معينة لحسابك حتى الآن. تواصل مع الإدارة إذا كان هذا غير صحيح.",
+  "staffRoleTicketScan": "موظف فحص الدخول",
+  "staffRoleFeatureScan": "موظف فحص الميزات",
+
+  "staffFeatureScanTitle": "فحص الميزات",
+  "staffFeatureScanSubtitle": "امسح ميزات التذاكر عند جناحك",
+
+  "featureScanTitle": "فحص الميزة · مسح مباشر",
+  "featureScanHint": "وجّه الكاميرا نحو رمز QR الخاص بالحاضر",
+  "featureScanNoFeatures": "لا توجد ميزات تذاكر قابلة للمسح معدة لهذا الحدث حتى الآن.",
+  "featureScanLoadError": "تعذر تحميل ميزات التذاكر. حاول مرة أخرى.",
+  "featureScanSuccessTitle": "تم منح الميزة",
+  "featureScanAccessGranted": "تم التحقق من المسح بنجاح",
+  "featureScanTitleUnknown": "فشل المسح",
+  "featureScanReasonUnknown": "تعذر التحقق من صحة المسح",
+  "featureScanTitleNotEntered": "لم يدخل بعد",
+  "featureScanReasonNotEntered": "هذا الحاضر لم يسجّل دخوله للحدث بعد",
+  "featureScanTitleNotEntitled": "غير مؤهل",
+  "featureScanReasonNotEntitled": "تذكرة هذا الحاضر لا تشمل هذه الميزة",
+  "featureScanTitleAlreadyFullyUsed": "تم الاستخدام بالكامل",
+  "featureScanReasonAlreadyFullyUsed": "تم استرداد هذه الميزة بالكامل مسبقًا",
+  "featureScanTitleWrongDay": "يوم غير صحيح",
+  "featureScanReasonWrongDay": "هذه الميزة غير صالحة لهذا اليوم من الفعالية",
+  "featureScanTitleDuplicateScan": "تم المسح مسبقًا",
+  "featureScanReasonDuplicateScan": "قام هذا الحاضر بمسح هذه الميزة مسبقًا",
+  "featureScanCardFeatureLabel": "الميزة",
+  "featureScanCardRemainingLabel": "المتبقي",
+
+  "forceUpdateTitle": "التحديث مطلوب",
+  "forceUpdateMessage": "يلزم تحديث التطبيق للمتابعة. يرجى التحديث لمواصلة استخدام تطبيق FWZ.",
+  "forceUpdateButton": "تحديث الآن",
+  "softUpdateTitle": "يتوفر تحديث",
+  "softUpdateMessage": "يتوفر إصدار جديد من FWZ يتضمن تحسينات وإصلاحات.",
+  "softUpdateButtonUpdate": "تحديث الآن",
+  "softUpdateButtonLater": "لاحقاً",
+
+  "giftTicketButton": "إهداء هذه التذكرة",
+  "giftMethodTitle": "إهداء هذه التذكرة",
+  "giftMethodQuestion": "كيف تريد إرسالها؟",
+  "giftMethodSubtitle": "اختر إحدى الطريقتين لتحديد المستلم.",
+  "giftMethodQrTitle": "مسح رمز QR الخاص بالمستلم",
+  "giftMethodQrSubtitle": "استخدم رمز QR الشخصي الخاص به على FWZ للعثور عليه فورًا.",
+  "giftMethodQrBadge": "موصى به",
+  "giftMethodUsernameTitle": "إدخال اسم المستخدم",
+  "giftMethodUsernameSubtitle": "اكتب اسم مستخدم المستلم على FWZ. سيصله إشعار بذلك.",
+  "giftOrDivider": "أو",
+  "giftWarningTitle": "بمجرد الإهداء، ستفقد الوصول إليها",
+  "giftWarningBody": "ستنتقل التذكرة إلى حساب المستلم.",
+  "giftYoureGiftingLabel": "أنت تُهدي",
+  "giftUsernameLabel": "اسم مستخدم المستلم",
+  "giftUsernameHint": "أدخل اسم مستخدم المستلم",
+  "giftUsernameCaseInsensitive": "أسماء المستخدمين غير حساسة لحالة الأحرف.",
+  "giftContinueButton": "متابعة",
+  "giftScanTitle": "مسح للإهداء",
+  "giftScanInstruction": "ضع رمز QR داخل الإطار",
+  "giftScanLooking": "جارٍ البحث عن رمز QR…",
+  "giftScanFound": "تم العثور على رمز QR — جارٍ المعالجة…",
+  "giftScanSwitchToUsername": "التبديل إلى اسم المستخدم بدلاً من ذلك",
+  "giftConfirmTitle": "تأكيد الإهداء",
+  "giftFromLabel": "من",
+  "giftToLabel": "إلى",
+  "giftTheTicketLabel": "التذكرة",
+  "giftToUsernamePending": "لم يتم التحقق بعد — سيتأكد بعد الإرسال",
+  "giftConfirmUsernameMethodLabel": "الإرسال إلى @{username}",
+  "@giftConfirmUsernameMethodLabel": {
+    "placeholders": {
+      "username": {"type": "String"}
+    }
+  },
+  "giftConfirmQrMethodLabel": "تم تحديد المستلم عبر رمز QR",
+  "giftConfirmPermanentTitle": "هذا النقل نهائي",
+  "giftConfirmPermanentBody": "ستفقد الوصول إلى هذه التذكرة فورًا، ولا يمكن التراجع عن ذلك.",
+  "giftSendButton": "إرسال الهدية",
+  "giftSuccessTitle": "تم إرسال الهدية!",
+  "giftSuccessMessage": "تم إرسال تذكرتك إلى {name}.",
+  "@giftSuccessMessage": {
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "giftViewMyTickets": "العودة إلى تذاكري",
+  "giftManageSectionLabel": "إدارة هذه التذكرة",
+  "giftRowSubtitle": "أرسلها إلى مستخدم آخر — سيستلمها فورًا",
+  "errorTicketAlreadyTransferred": "تم نقل هذه التذكرة بالفعل.",
+  "errorRecipientNotFound": "لم يتم العثور على مستخدم بهذا الاسم أو رمز QR.",
+  "giftScanAgainButton": "مسح مرة أخرى",
+  "giftRecipientNotFoundTitle": "لم يتم العثور على المستلم",
+  "giftVerifyingRecipient": "جارٍ التحقق من المستلم…",
+
+  "switchTicketButton": "تغيير / رفع الفئة التذكرة",
+  "switchRowSubtitle": "التغيير إلى تذكرة أخرى متاحة",
+  "myTicketsUpgradedBadge": "تم رفع الفئة",
+  "myTicketsSwitchedBadge": "تم التغيير",
+  "switchPageTitle": "تغيير / رفع فئة التذكرة",
+  "switchCurrentlyHoldingLabel": "التذكرة الحالية",
+  "switchAvailableTicketsLabel": "التذاكر المتاحة",
+  "switchAvailableTicketsSubtitle": "نفس السعر أو أعلى فقط",
+  "switchPillSamePrice": "نفس السعر",
+  "switchPillUpgrade": "رفع الفئة",
+  "switchPillPlusAmount": "+ {currency} {amount}",
+  "@switchPillPlusAmount": {
+    "placeholders": {
+      "currency": {"type": "String"},
+      "amount": {"type": "String"}
+    }
+  },
+  "switchIneligibleLowerPrice": "غير متاح — سعر أقل",
+  "switchNoChargeLabel": "≈ بدون رسوم إضافية",
+  "switchPayDiffLabel": "ادفع فرق {currency} {amount}",
+  "@switchPayDiffLabel": {
+    "placeholders": {
+      "currency": {"type": "String"},
+      "amount": {"type": "String"}
+    }
+  },
+  "switchContinueButton": "متابعة",
+  "switchEmptyTitle": "لا توجد تذاكر أخرى متاحة",
+  "switchEmptySubtitle": "لا توجد تذاكر مؤهلة للتغيير إليها لهذا اليوم حالياً.",
+
+  "confirmSwitchTitle": "تأكيد التغيير",
+  "confirmSwitchReviewLabel": "راجع التغيير",
+  "confirmSwitchFromLabel": "من",
+  "confirmSwitchToLabel": "إلى",
+  "confirmSwitchWillBeInvalid": "ستصبح غير صالحة",
+  "confirmSwitchNewTicketBadge": "تذكرة جديدة",
+  "confirmSwitchPaymentSummaryTitle": "ملخص الدفع",
+  "confirmSwitchOriginalPrice": "سعر التذكرة الأصلية",
+  "confirmSwitchNewPrice": "سعر التذكرة الجديدة",
+  "confirmSwitchOwnedTicketPriceLabel": "سعر التذكرة المملوكة",
+  "confirmSwitchRedeemCodeLabel": "كود الاسترداد",
+  "confirmSwitchDifferenceToPay": "الفرق المطلوب دفعه",
+  "confirmSwitchOnlyPayDifference": "تدفع الفرق فقط",
+  "confirmSwitchWhatsNextTitle": "ماذا يحدث بعد ذلك",
+  "confirmSwitchWhatsNextOld": "ستصبح تذكرتك القديمة غير صالحة",
+  "confirmSwitchWhatsNextNew": "ستصدر تذكرتك الجديدة فوراً",
+  "confirmSwitchWhatsNextPaymentFail": "إذا فشل الدفع، سيتم إلغاء التغيير",
+  "confirmSwitchNoPaymentTitle": "لا حاجة للدفع",
+  "confirmSwitchNoPaymentBody": "نفس السعر — التغيير يتم فوراً",
+  "confirmSwitchButtonPay": "تأكيد ودفع {currency} {amount}",
+  "@confirmSwitchButtonPay": {
+    "placeholders": {
+      "currency": {"type": "String"},
+      "amount": {"type": "String"}
+    }
+  },
+  "confirmSwitchButtonFree": "تأكيد التغيير",
+
+  "switchResultSuccessTitle": "تم تغيير التذكرة!",
+  "switchResultSuccessSubtitle": "تذكرتك الجديدة جاهزة.",
+  "switchResultFailTitle": "فشل التغيير",
+  "switchResultFailSubtitle": "تعذّر إتمام تغيير تذكرتك.\nلم يتم خصم أي مبلغ إذا كان الدفع مطلوباً.",
+  "switchResultViewTicket": "عرض تذاكري",
+  "switchResultTryAgain": "حاول مجدداً",
+  "switchResultVerifying": "جارٍ تأكيد التغيير…",
+
+  "errorTicketSwitchConflict": "تم تغيير هذه التذكرة بالفعل أو لم تعد مؤهلة.",
+  "errorTicketSwitchTargetUnavailable": "هذه التذكرة غير متاحة بعد الآن.",
+
+  "prizesLeftToSpend": "المتبقي للإنفاق",
+  "prizesPtsUnit": "نقطة",
+  "prizesAccountBalance": "رصيد الحساب · {points} نقطة",
+  "@prizesAccountBalance": {
+    "placeholders": {
+      "points": {"type": "String"}
+    }
+  },
+  "prizesDeductedAtDesk": "تسلم فقط عند المكتب",
+  "prizesPickTitle": "اختر جوائزك",
+  "prizesAvailableSubtitle": "{count} جائزة متاحة",
+  "@prizesAvailableSubtitle": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "prizesNeedPoints": "يتطلب {points} نقطة",
+  "@prizesNeedPoints": {
+    "placeholders": {
+      "points": {"type": "String"}
+    }
+  },
+  "prizesAddButton": "إضافة",
+  "prizesEligibleFor": "متاح لـ: {tiers}",
+  "@prizesEligibleFor": {
+    "placeholders": {
+      "tiers": {"type": "String"}
+    }
+  },
+  "prizesMaxPerUser": "الحد الأقصى {count} لكل مستخدم",
+  "@prizesMaxPerUser": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "prizesEmptyTitle": "لا توجد جوائز بعد",
+  "prizesEmptyBody": "تظهر الجوائز هنا بمجرد أن يضيفها المنظم. واصل جمع النقاط في هذه الأثناء.",
+  "prizesLoadError": "تعذّر تحميل الجوائز. حاول مرة أخرى.",
+  "prizesRetry": "إعادة المحاولة",
+  "prizesRequiredLabel": "المطلوب",
+  "prizesYourBalanceLabel": "رصيدك",
+  "prizesRemoveFromSelection": "إزالة من الاختيار",
+  "homeTickerPlatform": "منصة FWZ",
+  "homeTickerHosting": "يستضيف الآن: {event}",
+  "@homeTickerHosting": {
+    "placeholders": {
+      "event": {"type": "String"}
+    }
+  },
+  "homeTicketTiers": "فئات التذاكر",
+  "homeTiersHeadline": "اختر عتادك.",
+  "homeBuyTickets": "اشترِ التذاكر",
+  "homeTierCurrency": "ج.م",
+  "priceFree": "مجانًا",
+  "homeTierPerDay": "لليوم",
+  "homeTierPer2Days": "ليومين",
+  "homeTierPopular": "الأكثر طلباً",
+  "homeFeaturedGames": "أبرز الألعاب",
+  "homeLevelBadge": "مستوى {level}",
+  "@homeLevelBadge": {
+    "placeholders": {
+      "level": {"type": "int"}
+    }
+  },
+  "homeRafflesTitle": "سحوبات",
+  "homeRaffleEntries": "{count} مشاركة",
+  "@homeRaffleEntries": {
+    "placeholders": {
+      "count": {"type": "String"}
+    }
+  },
+  "homeRaffleEnter": "شارك · {xp} XP",
+  "@homeRaffleEnter": {
+    "placeholders": {
+      "xp": {"type": "String"}
+    }
+  },
+  "homeRaffleTimeLeft": "متبقي {time}",
+  "@homeRaffleTimeLeft": {
+    "placeholders": {
+      "time": {"type": "String"}
+    }
+  },
+  "homeRaffleBadgeHot": "مميز",
+  "homeRaffleBadgeNew": "جديد",
+  "homeRaffleBadgeVip": "VIP",
+  "homeTournamentsTitle": "البطولات",
+  "homeTournamentsRegistration": "يبدأ التسجيل في سبتمبر 2026",
+  "homeHighlightsBadge": "أبرز اللقطات",
+  "homeHighlightsTitle": "خمس نسخ\nمن الذكريات",
+  "homeHighlightsMainArena": "المسرح الرئيسي",
+  "homeSponsorsMadeBy": "برعاية",
+  "homeLeaderboardYou": "(أنت)",
+  "homeBannerPrizesWorth": "جوائز بقيمة",
+  "homeGetTicketNow": "احجز تذكرتك الآن",
+  "homeTimerDays": "يوم",
+  "homeTimerHrs": "ساعة",
+  "homeTimerMin": "دقيقة",
+  "homeTimerSec": "ثانية",
+  "homeFooterNote": "ESS هو أول حدث على FWZ — والمزيد قادم قريباً.",
+  "homeFooterCopyright": "© 2026 FWZ. جميع الحقوق محفوظة.",
+
+  "homeActivationViewAll": "عرض الكل",
+
+  "activationsPageTitle": "الأنشطة",
+  "activationsDetailTitle": "النشاط",
+  "activationsSectionFeatured": "مميزة",
+  "activationsSectionAll": "كل الأنشطة",
+  "activationsFilterAllGames": "كل الألعاب",
+  "activationsFilterFeatured": "مميزة",
+  "activationsFilterShortestWait": "أقصر انتظار",
+  "activationsFilterMostPlayed": "الأكثر لعبا",
+  "activationsSortByTitle": "الترتيب حسب",
+  "activationsSortWinPoints": "نقاط الفوز",
+  "activationsSortWaitQueue": "دور الانتظار القصير",
+  "activationsSortHighToLow": "من الأعلى للأقل",
+  "activationsSortLowToHigh": "من الأقل للأعلى",
+  "activationsSearchHint": "ابحث عن الأنشطة...",
+  "activationsFeaturedBadge": "مميزة",
+  "activationsBonusBadge": "مكافأة",
+  "activationsInactiveBadge": "غير نشط",
+  "activationsJoinButton": "انضم",
+  "activationsJoinComingSoon": "الانضمام سيكون متاحاً قريباً.",
+  "activationsLeaveButton": "مغادرة",
+  "activationsInQueuePosition": "أنت في الدور  — رقم {number}",
+  "@activationsInQueuePosition": {
+    "placeholders": { "number": { "type": "String" } }
+  },
+  "activationsJoinFailed": "تعذّر الانضمام إلى الدور. حاول مرة أخرى.",
+  "activationsLeaveFailed": "تعذّرت مغادرة الدور. حاول مرة أخرى.",
+  "activationsActionErrorTitle": "تعذّر تنفيذ الإجراء",
+  "activationsMaxQueuesTitle": "تم الوصول إلى الحد الأقصى لعدد الادوار",
+  "activationsMaxQueuesMessage": "يمكنك الانضمام إلى {max} طوابير في نفس الوقت كحد أقصى. غادر أحدها للانضمام إلى دور آخر.",
+  "activationsQueueCalled": "حان دورك — توجّه إلى المنصة!",
+  "activationsQueueWaitingArea": "أنت التالي — توجّه إلى منطقة الانتظار",
+  "activationsQueuePlaying": "أنت تلعب الآن",
+  "activationsResultWin": "لقد فزت! 🏆",
+  "activationsResultLose": "حظّا أوفر في المرة القادمة",
+  "activationsResultDraw": "النتيجة تعادل",
+  "activationsCooldownActive": "يجب الانتظار قبل الانضمام إلى هذا النشاط مرة أخرى.",
+  "activationsCooldownCountdown": "يمكنك الانضمام مجدداً خلال {time}",
+  "@activationsCooldownCountdown": {
+    "placeholders": { "time": { "type": "String" } }
+  },
+  "activationsCannotLeavePlaying": "لا يمكنك المغادرة أثناء اللعب.",
+  "activationsStatusInQueue": "في الدور",
+  "activationsStatusPlaying": "تلعب الآن",
+  "activationsCapacity": "{count} في الانتظار",
+  "@activationsCapacity": {
+    "placeholders": { "count": { "type": "String" } }
+  },
+  "activationsEmptyTitle": "لا توجد أنشطة بعد",
+  "activationsEmptyBody": "تُفتح الأنشطة خلال الفعالية — تابعنا قريباً.",
+  "activationsErrorTitle": "تعذر تحميل الأنشطة",
+  "activationsRetry": "إعادة المحاولة",
+  "activationsDetailPlatformLabel": "المنصة",
+  "activationsDetailScoreLabel": "النقاط",
+  "activationsScoreWin": "فوز",
+  "activationsScoreLose": "خسارة",
+  "activationsScoreDraw": "تعادل",
+  "activationsMaxScoreNote": "بحد أقصى {max} نقطة لكل لاعب",
+  "@activationsMaxScoreNote": {
+    "placeholders": { "max": { "type": "String" } }
+  },
+  "activationsWaitingCapacity": "{count} في الانتظار",
+  "@activationsWaitingCapacity": {
+    "placeholders": { "count": { "type": "String" } }
+  },
+  "activationsPlayingCapacity": "سعة لعب {count}",
+  "@activationsPlayingCapacity": {
+    "placeholders": { "count": { "type": "String" } }
+  },
+  "activationsJoinRequirementsTitle": "شروط الانضمام",
+  "activationsReqTicketEligible": "يتطلب فئة تذكرة مؤهلة",
+  "activationsReqCooldown": "يخضع لفترة انتظار بين الجولات",
+  "activationsReqQueueLimit": "محدود بسعة دور الانتظار بالجناح",
+  "activationsInfoNote": "سيتم إشعارك عند حلول دورك. يرجى الحضور في الوقت المحدد وإلا قد تفقد دورك في دورك.",
+
+  "onboardingExploreEvents": "استكشف الفعاليات",
+
+  "ticketFeatureScanned": "تم المسح",
+  "ticketFeatureScan": "مسح",
+  "ticketFeatureViewCode": "عرض الكود",
+  "ticketFeatureComingSoon": "قريباً",
+  "ticketFeatureCodeSheetTitle": "الكود الخاص بك",
+  "ticketFeatureCodeSheetTitleFor": "كود {name}",
+  "@ticketFeatureCodeSheetTitleFor": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "ticketFeatureCodeCopyButton": "نسخ الكود",
+  "ticketFeatureCodeCopied": "تم نسخ الكود",
+  "ticketFeatureRevealError": "تعذر عرض الكود. حاول مرة أخرى.",
+  "ticketFeatureViewMore": "عرض المزيد",
+  "ticketFeatureHideCode": "إخفاء",
+  "ticketFeatureCodeLabel": "الكود",
+  "ticketFeatureCodeHint": "استخدم هذا الكود لاسترداد مكافأتك.",
+  "qrSheetViewTicketFeature": "عرض ميزة التذكرة",
+
+  "staffRoleActivationAdmin": "مسؤول الأنشطة",
+  "staffOperateTitle": "إدارة الدور",
+  "staffOperateSubtitle": "استدعِ اللاعبين وسجّل النتائج",
+
+  "operateTabWaiting": "منطقة الانتظار",
+  "operateTabPlaying": "منطقة اللعب",
+  "operateStatusActive": "نشط",
+  "operateCallNextButton": "استدعِ اللاعب التالي",
+  "operateWaitingCount": "{count} في الانتظار",
+  "operatePlayingCount": "{count} يلعبون",
+  "operateQueueNumber": "#Q{number}",
+  "operatePlayButton": "ابدأ",
+  "operateCancelButton": "إلغاء",
+  "operateReportButton": "إبلاغ",
+  "operateWinButton": "فوز",
+  "operateLoseButton": "خسارة",
+  "operateDrawButton": "تعادل",
+  "operateDeleteButton": "حذف",
+  "operateComingSoonMessage": "هذا الإجراء متاح قريبا",
+  "operateEmptyWaiting": "لا يوجد أحد في الانتظار — اضغط استدعِ اللاعب التالي لإحضار شخص",
+  "operateEmptyPlaying": "لا يوجد أحد يلعب حالياً",
+  "operateNoAssignedActivations": "لم يتم تعيين أي أنشطة لحسابك بعد",
+  "operateSelectActivation": "اختر نشاطًا",
+  "operateCallNextFailed": "تعذّر استدعاء اللاعب التالي. حاول مرة أخرى.",
+  "operatePlayFailed": "تعذّر بدء اللعبة. حاول مرة أخرى.",
+  "operateResultFailed": "تعذّر تسجيل النتيجة. حاول مرة أخرى.",
+  "operateLoadAssignedFailed": "تعذّر تحميل الأنشطة المعيّنة لك.",
+  "operateWaitingAreaFullTitle": "منطقة الانتظار ممتلئة",
+  "operateWaitingAreaFullMessage": "{occupancy}/{capacity} أماكن مشغولة — انقل لاعبًا إلى اللعب قبل استدعاء التالي.",
+  "operateQueueEmptyTitle": "لا يوجد لاعبون في الدور",
+  "operateQueueEmptyMessage": "لا يوجد حاليًا أحد بانتظار الاستدعاء.",
+  "operateSheetCloseButton": "إغلاق",
+  "operateReportSheetTitle": "الإبلاغ عن مشارك",
+  "operateReportReasonNoShow": "لم يحضر",
+  "operateReportReasonRuleViolation": "مخالفة للقواعد",
+  "operateReportReasonTechnicalIssue": "مشكلة تقنية",
+  "operateReportReasonDisruptiveBehavior": "سلوك مزعج",
+  "operateReportReasonOther": "أخرى",
+  "operateReportDetailsLabel": "تفاصيل إضافية",
+  "operateReportDetailsHint": "أضف تفاصيل عن الحادثة...",
+  "operateReportSubmitButton": "إرسال البلاغ",
+  "operateRemoveConfirmTitle": "حذف اللاعب من الدور؟",
+  "operateRemoveConfirmMessage": "هل أنت متأكد من رغبتك في حذف هذا اللاعب؟",
+  "operateRemoveConfirmYes": "نعم",
+  "operateRemoveConfirmNo": "لا",
+  "operateWinConfirmTitle": "تسجيل فوز؟",
+  "operateLoseConfirmTitle": "تسجيل خسارة؟",
+  "operateDrawConfirmTitle": "تسجيل تعادل؟",
+  "operateCancelConfirmTitle": "إلغاء دور اللاعب؟",
+  "operateResultConfirmMessage": "هل أنت متأكد من تسجيل هذه النتيجة لـ {player}؟",
+  "@operateResultConfirmMessage": {
+    "placeholders": { "player": { "type": "String" } }
+  },
+  "operateCancelConfirmMessage": "هل أنت متأكد من إلغاء دور {player}؟",
+  "@operateCancelConfirmMessage": {
+    "placeholders": { "player": { "type": "String" } }
+  },
+  "operateCancelFailed": "تعذّر إلغاء هذا اللاعب. حاول مرة أخرى.",
+  "operateReportFailed": "تعذّر إرسال البلاغ. حاول مرة أخرى.",
+  "operateRemoveFailed": "تعذّر حذف هذا اللاعب. حاول مرة أخرى.",
+  "operateStaleParticipationMessage": "تغيّرت حالة هذا اللاعب بالفعل — تم تحديث القائمة.",
+  "operateLoadRosterFailed": "تعذّر تحميل الدور الحالي. حاول مرة أخرى.",
+
+  "staffRedemptionReviewTitle": "استلام الجوائز",
+  "staffRedemptionReviewSubtitle": "امسح وأكّد طلبات استلام الجوائز",
+  "redemptionReviewScanTitle": "استلام",
+  "redemptionReviewHint": "وجّه الكاميرا نحو رمز QR الخاص بالحاضر",
+  "redemptionReviewNoActiveEvent": "لا يوجد حدث نشط حاليًا لمراجعة طلبات الاستلام مقابله الآن.",
+  "redemptionReviewNoPendingTitle": "لا يوجد طلب معلّق",
+  "redemptionReviewNoPendingMessage": "لا يملك هذا الحاضر طلب استلام مؤكّدًا لتنفيذه بعد.",
+  "redemptionReviewIneligibleTitle": "غير مؤهّل",
+  "redemptionConfirmSheetTitle": "تأكيد الاستلام",
+  "redemptionConfirmBalanceLabel": "{balance} نقطة متاحة",
+  "@redemptionConfirmBalanceLabel": {
+    "placeholders": { "balance": {} }
+  },
+  "redemptionConfirmQtyLine": "الكمية {quantity} \u00b7 {points} نقطة",
+  "@redemptionConfirmQtyLine": {
+    "placeholders": { "quantity": {}, "points": {} }
+  },
+  "redemptionConfirmAvailableBadge": "متاح",
+  "redemptionConfirmUnavailableBadge": "غير متاح",
+  "redemptionConfirmTotalLabel": "إجمالي النقاط",
+  "redemptionConfirmTotalValue": "{points} نقطة",
+  "@redemptionConfirmTotalValue": {
+    "placeholders": { "points": {} }
+  },
+  "redemptionConfirmRedeemButton": "استلام",
+  "redemptionConfirmCancelButton": "إلغاء",
+  "redemptionConfirmCloseButton": "إغلاق",
+  "redemptionConfirmNoItemsMessage": "لا توجد عناصر لاستلامها لهذا الحاضر بعد.",
+  "redemptionConfirmInsufficientPoints": "النقاط غير كافية لإتمام هذا الطلب.",
+  "redemptionConfirmSuccessTitle": "تم تأكيد الاستلام",
+  "redemptionConfirmSuccessMessage": "تم استلام الجوائز بنجاح.",
+  "redemptionSuccessRedeemedBadge": "تم الاستلام",
+  "redemptionConfirmErrorNoLongerOpen": "هذا الطلب لم يعد مفتوحًا. ربما تم استلامه أو إلغاؤه أو انتهاء صلاحيته.",
+  "redemptionConfirmErrorGenericTitle": "الطلب لم يعد مفتوحًا",
+  "redemptionConfirmErrorCancelledTitle": "تم إلغاء الطلب",
+  "redemptionConfirmErrorCancelledMessage": "تم إلغاء هذا الطلب ولا يمكن استلامه بعد الآن.",
+  "redemptionConfirmErrorFulfilledTitle": "تم الاستلام بالفعل",
+  "redemptionConfirmErrorFulfilledMessage": "تم استلام هذا الطلب بالفعل — ربما من مكتب آخر.",
+  "redemptionConfirmErrorExpiredTitle": "انتهت صلاحية الطلب",
+  "redemptionConfirmErrorExpiredMessage": "انتهت صلاحية هذا الطلب ولا يمكن استلامه بعد الآن.",
+  "redemptionConfirmDialogTitle": "تأكيد طلب الاستلام",
+  "redemptionConfirmDialogMessage": "هل أنت متأكد من أنك تريد تأكيد طلب الاستلام لـ {name}",
+  "@redemptionConfirmDialogMessage": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+
+  "myQueuesTitle": "دوري",
+  "myQueuesGuestTitle": "الطوابير",
+  "myQueuesGuestMessage": "سجّل الدخول أو أنشئ حساباً لتبدأ الانضمام إلى طوابير الأنشطة، وتتابع مكانك في الطابور، وتصلك إشعارات عندما يحين دورك.",
+  "myQueuesSectionActive": "نشط",
+  "myQueuesSectionInQueue": "في الدور لـ",
+  "myQueuesSectionCompleted": "مكتملة",
+  "myQueuesStatusQueued": "في الانتظار",
+  "myQueuesStatusCompleted": "مكتمل",
+  "myQueuesStatusCalled": "تم الاستدعاء",
+  "myQueuesStatusReported": "تم الإبلاغ",
+  "myQueuesStatusCancelled": "ملغاة",
+  "myQueuesStatusLeft": "غادر",
+  "myQueuesStatusRemoved": "تمت إزالته",
+  "myQueuesQueueNumber": "#Q{number}",
+  "myQueuesEmptyTitle": "لا يوجد دور بعد",
+  "myQueuesEmptyBody": "انضم إلى نشاط لترى ترتيبك في الدور ونتائجك هنا.",
+  "emptyActionBrowseActivations": "تصفّح الأنشطة",
+  "myQueuesLoadFailed": "تعذّر تحميل دورك. حاول مرة أخرى.",
+  "myQueuesResultsNote": "يقوم مشرف اللعبة بالإبلاغ عن النتيجة عند انتهاء المباراة — ستظهر هنا تلقائيًا.",
+
+  "activationsToggleAllActivations": "كل الأنشطة",
+  "leaderboardInfoBanner": "جميع المستخدمين المؤهلين مرتبون حسب إجمالي النقاط. يتم تحديث الترتيب تلقائيًا.",
+  "leaderboardEmptyTitle": "لا توجد نقاط بعد — كن الأول!",
+
+  "prizesPageTitle": "الجوائز",
+  "prizesSearchHint": "ابحث عن جائزة...",
+  "prizesAvailablePoints": "النقاط المتاحة",
+  "prizesPointsResetNotice": "سيتم تصفير جميع النقاط بعد انتهاء يوم الفعالية",
+  "prizesNotEnoughPoints": "النقاط غير كافية",
+  "prizesRedemptionBlocked": "استبدال الجوائز غير متاح لحسابك حاليًا.",
+  "prizesAvailableSection": "الجوائز المتاحة",
+  "prizesSearchEmpty": "لا توجد جوائز تطابق بحثك.",
+  "prizesGenericError": "حدث خطأ ما. يرجى المحاولة مرة أخرى.",
+  "prizesSoldOutPill": "نفدت الكمية",
+  "prizesUpgradeToUnlock": "حدث تذكرتك للفتح",
+  "prizesUpgradeButton": "رفع فئة",
+  "prizesUpgradeTicketTitle": "حدث تذكرتك للاستبدال",
+  "prizesUpgradeTicketBody": "تذكرتك الحالية غير مؤهلة لهذه الجائزة.",
+  "prizesRedeemedPill": "{redeemed}/{max} مستبدل",
+  "@prizesRedeemedPill": {
+    "placeholders": {
+      "redeemed": { "type": "int" },
+      "max": { "type": "int" }
+    }
+  },
+  "prizesAddedCount": "تمت إضافة {count}",
+  "@prizesAddedCount": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "prizesLimitPerAttendee": "الحد {count} لكل مشارك",
+  "@prizesLimitPerAttendee": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "prizesPointsWithUnit": "{points} نقطة",
+  "@prizesPointsWithUnit": {
+    "placeholders": { "points": { "type": "int" } }
+  },
+  "prizesRequestTitle": "طلب الجوائز",
+  "prizesItemsCount": "{count} عنصر",
+  "@prizesItemsCount": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "prizesTotalLabel": "الإجمالي",
+  "prizesConfirmRequest": "تأكيد الطلب",
+  "prizesContinueShopping": "متابعة التصفح",
+  "prizesRequestEmpty": "لم تضف أي جوائز بعد.",
+  "prizesRequestDoneTitle": "تم تقديم طلبك بنجاح",
+  "prizesRequestDoneBody": "توجّه إلى مكتب الإدارة في أقرب وقت ممكن\nهذا ليس حجزًا\nالكميات محدودة",
+  "prizesCountdownMinutes": "دقيقة",
+  "prizesCountdownSeconds": "ثانية",
+  "prizesCancelRequest": "إلغاء الطلب",
+  "prizesConfirmYes": "نعم",
+  "prizesConfirmNo": "لا",
+  "prizesConfirmRemovalTitle": "تأكيد الحذف",
+  "prizesConfirmRemovalBody": "سيتم حذف {title} من طلبك. لا يمكن التراجع عن هذا الإجراء.",
+  "@prizesConfirmRemovalBody": {
+    "placeholders": { "title": { "type": "String" } }
+  },
+  "prizesCancelRequestTitle": "إلغاء الطلب",
+  "prizesCancelRequestBody": "سيتم إلغاء طلبك بالكامل وإعادة الجوائز. لا يمكن التراجع عن هذا الإجراء.",
+
+  "prizesSelectionInvalidTitle": "عدل إختيار الجوائز",
+  "prizesSelectionInvalidIntro": "لم نتمكّن من حفظ إختيارك للسبب التالي:",
+  "prizesSelectionInvalidMaxPerUser": "لقد استلمت بالفعل الحد الأقصى ({claimed}/{max}) لـ \"{title}\".",
+  "@prizesSelectionInvalidMaxPerUser": {
+    "placeholders": { "claimed": {}, "max": {}, "title": { "type": "String" } }
+  },
+  "prizesSelectionInvalidGeneric": "\"{title}\" لم يعد متاحًا ضمن تحديدك.",
+  "@prizesSelectionInvalidGeneric": {
+    "placeholders": { "title": { "type": "String" } }
+  },
+  "prizesSelectionInvalidInsufficientStock": "تبقّى {remaining} فقط من \"{title}\".",
+  "@prizesSelectionInvalidInsufficientStock": {
+    "placeholders": { "remaining": { "type": "int" }, "title": { "type": "String" } }
+  },
+  "prizesSelectionInvalidCloseButton": "إغلاق",
+
+  "operatePlayingAreaFullTitle": "منطقة اللعب ممتلئة",
+  "operatePlayingAreaFullMessage": "{occupancy}/{capacity} أماكن مشغولة — أنهِ مباراة قبل نقل لاعب آخر إلى اللعب.",
+  "@operatePlayingAreaFullMessage": {
+    "placeholders": {
+      "occupancy": { "type": "int" },
+      "capacity": { "type": "int" }
+    }
+  },
+  "operateSlotAvailable": "{occupied}/{capacity} مكان متاح",
+  "@operateSlotAvailable": {
+    "placeholders": {
+      "occupied": { "type": "int" },
+      "capacity": { "type": "int" }
+    }
+  },
+  "homeLeaderboardUpdatedJustNow": "تم التحديث الآن",
+  "homeLeaderboardUpdatedAgo": "تم التحديث قبل {time}",
+  "@homeLeaderboardUpdatedAgo": {
+    "placeholders": { "time": { "type": "String" } }
+  },
+  "rafflePrizesCount": "{count} جوائز",
+  "@rafflePrizesCount": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "raffleTimeD": "{count} ي",
+  "@raffleTimeD": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "raffleTimeH": "{count} س",
+  "@raffleTimeH": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "raffleTimeM": "{count} د",
+  "@raffleTimeM": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "raffleOpensIn": "يفتح خلال {time}",
+  "@raffleOpensIn": {
+    "placeholders": { "time": { "type": "String" } }
+  },
+  "raffleClosed": "مغلق",
+  "raffleAttendance": "بالحضور",
+  "raffleDetailsCta": "عرض التفاصيل",
+  "rafflesViewAll": "عرض الكل",
+  "rafflesEmpty": "لا توجد سحوبات بعد",
+  "rafflesEmptyBody": "تظهر السحوبات هنا فور انطلاقها.",
+  "raffleHowToWinTitle": "كيف تفوز",
+  "rafflePrizesTitle": "الجوائز",
+  "raffleRequiredTiers": "يتطلب",
+  "raffleQuantity": "×{count}",
+  "@raffleQuantity": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "raffleEntryUnavailable": "الاشتراك من التطبيق غير متاح حاليًا",
+  "raffleEnterCta": "اشترك",
+  "raffleAppliedCta": "تم الاشتراك",
+  "raffleApplyCta": "اشترك",
+  "rafflesPageTitle": "السحوبات",
+  "rafflesTabAll": "كل السحوبات",
+  "rafflesTabMine": "سحوباتي",
+  "rafflesEmptyMine": "لم تنضم إلى أي سحب بعد",
+  "rafflesEmptyMineBody": "اشترك في سحب لتتابعه هنا.",
+  "rafflesBrowseAction": "تصفّح السحوبات",
+  "raffleOpenToAll": "متاح لكل التذاكر",
+  "raffleActivePill": "متاح",
+  "raffleLockedPill": "مغلق",
+  "raffleDrawnPill": "تم السحب",
+  "raffleWonPill": "فزت",
+  "raffleLostPill": "لم يتم اختيارك",
+  "raffleScanCta": "مسح السحب",
+  "raffleScanTitle": "مسح السحب",
+  "raffleScanHint": "وجّه الكاميرا إلى رمز QR الخاص بالسحب",
+  "raffleScanSubtitle": "المسح يسجّلك في السحب مباشرة.",
+  "raffleHowItWorks": "طريقة المشاركة",
+  "rafflePrizesAvailable": "{count} متاحة",
+  "@rafflePrizesAvailable": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "raffleInactiveBadge": "غير نشط",
+  "raffleEndsIn": "ينتهي خلال {time}",
+  "@raffleEndsIn": {
+    "placeholders": { "time": { "type": "String" } }
+  },
+  "raffleNotStarted": "لم يبدأ",
+  "raffleScanShort": "مسح",
+  "raffleEnded": "انتهى",
+
+  "raffleAppliedSheetTitle": "لقد اشتركت",
+  "raffleAppliedSheetSubtitle": "لقد اشتركت بنجاح في {title}",
+  "@raffleAppliedSheetSubtitle": {
+    "placeholders": { "title": { "type": "String" } }
+  },
+  "raffleAppliedSheetBody": "سيتم الإعلان عن الفائزين عبر إشعار\nتابع هاتفك!",
+  "raffleAppliedSheetViewButton": "عرض تفاصيل السحب",
+  "raffleAlreadyAppliedSheetTitle": "تم التقديم بالفعل",
+  "raffleAlreadyAppliedSheetBody": "لقد قدمت بالفعل لهذا السحب اليوم. سيتم الإعلان عن الفائزين عبر إشعار!",
+
+  "staffRaffleDrawTitle": "سحب",
+  "staffRaffleDrawSubtitle": "اسحب وتحقق من فائزي السحب",
+  "staffRoleRaffleScan": "مسح السحب",
+
+  "staffRoleScoreAdmin": "مشرف النقاط",
+  "staffScoreAdminTitle": "مشرف النقاط",
+  "staffScoreAdminSubtitle": "امسح الحضور لتعديل نقاطهم",
+  "scoreAdminScanTitle": "مشرف النقاط",
+  "scoreAdminScanHint": "امسح رمز QR الخاص بالحاضر لعرض وتعديل نقاطه",
+  "scoreAdminUserNameLabel": "اسم المستخدم",
+  "scoreAdminTicketTypeLabel": "نوع التذكرة",
+  "scoreAdminScoreLabel": "النقاط",
+  "scoreAdminAddButton": "إضافة",
+  "scoreAdminDeductButton": "خصم",
+  "scoreAdminAddingTitle": "إضافة نقاط؟",
+  "scoreAdminAddingBody": "هل أنت متأكد أنك تريد إضافة {amount} نقطة إلى {name}",
+  "@scoreAdminAddingBody": {
+    "placeholders": {
+      "amount": {"type": "int"},
+      "name": {"type": "String"}
+    }
+  },
+  "scoreAdminDeductingTitle": "خصم نقاط؟",
+  "scoreAdminDeductingBody": "هل أنت متأكد أنك تريد خصم {amount} نقطة من {name}",
+  "@scoreAdminDeductingBody": {
+    "placeholders": {
+      "amount": {"type": "int"},
+      "name": {"type": "String"}
+    }
+  },
+  "scoreAdminScanFailed": "تعذر تحميل نقاط هذا الحاضر. يرجى المحاولة مرة أخرى.",
+  "scoreAdminUsersTitle": "مشرف النقاط",
+  "scoreAdminUsersScanCta": "مسح",
+  "scoreAdminUsersSearchHint": "بحث باسم المستخدم أو البريد الإلكتروني أو الهاتف أو الاسم...",
+  "scoreAdminUsersColumnUsername": "اسم المستخدم",
+  "scoreAdminUsersColumnName": "الاسم",
+  "scoreAdminUsersEmpty": "لا يوجد مستخدمون.",
+  "scoreAdminUsersSearchEmpty": "لا يوجد مستخدمون يطابقون بحثك.",
+  "scoreAdminUsersLoadFailed": "تعذر تحميل المستخدمين. يرجى المحاولة مرة أخرى.",
+  "scoreAdminNoActiveEvent": "لا يوجد حدث نشط حاليًا لتعديل النقاط له.",
+
+  "raffleDrawTitle": "سحب",
+  "raffleDrawFabLabel": "اسحب شخصًا محظوظًا",
+  "raffleDrawTabPool": "المجموعة",
+  "raffleDrawTabCards": "البطاقات",
+  "raffleDrawSelectRaffle": "اختر سحبا",
+  "raffleDrawLoadRafflesFailed": "تعذّر تحميل السحوبات.",
+  "raffleDrawNoRaffles": "لا توجد سحوبات متاحة.",
+  "raffleDrawLoadPoolFailed": "تعذّر تحميل المجموعة.",
+  "raffleDrawEmptyPool": "لا يوجد أحد في المجموعة بعد.",
+  "raffleDrawPoolSize": "{count} في المجموعة",
+  "@raffleDrawPoolSize": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "raffleDrawLoadCardsFailed": "تعذّر تحميل بطاقات السحب.",
+  "raffleDrawEmptyCards": "لم يتم سحب فائزين بعد.",
+  "raffleDrawResolveFailed": "تعذّر تأكيد هذا الإدخال. حاول مجددًا.",
+  "raffleDrawDrawFailed": "تعذّر إتمام السحب. حاول مجددًا.",
+  "raffleDrawRandomOption": "سحب عشوائي",
+  "raffleDrawManualOption": "سحب يدوي",
+  "raffleDrawRandomSheetTitle": "سحب عشوائي",
+  "raffleDrawManualSheetTitle": "سحب يدوي",
+  "raffleDrawPrizeLabel": "الجائزة",
+  "raffleDrawNoPrizes": "لا يوجد جوائز في هذا السحب.",
+  "raffleDrawCountLabel": "عدد الفائزين",
+  "raffleDrawDrawButton": "اسحب",
+  "raffleDrawSelectMember": "اختر عضوًا من المجموعة",
+  "raffleDrawResultTitle": "تم سحب {count} فائزين",
+  "@raffleDrawResultTitle": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "raffleDrawResultPartial": "طلبت {requested}، وتم سحب {drawn} فقط.",
+  "@raffleDrawResultPartial": {
+    "placeholders": { "requested": { "type": "int" }, "drawn": { "type": "int" } }
+  },
+  "raffleDrawStatusDrawn": "مسحوب",
+  "raffleDrawVerified": "تم التحقق",
+  "raffleDrawUnverified": "لم يتم التحقق",
+  "raffleDrawNotWinnable": "غير قابل للفوز",
+  "raffleDrawResolveWon": "فاز",
+  "raffleDrawResolveLost": "خسر",
+  "raffleDrawScanTitle": "التحقق من الفائز",
+  "raffleDrawScanHint": "امسح رمز QR الخاص بتذكرة الفائز",
+  "raffleDrawScanVerifiedGeneric": "تم التحقق من التذكرة.",
+  "raffleDrawScanVerifiedTitle": "تم التحقق من المشارك",
+  "raffleDrawScanHolderLabel": "الحامل",
+  "raffleDrawSearchHint": "ابحث بالاسم",
+  "raffleDrawRafflesSearchHint": "ابحث عن سحب...",
+  "raffleDrawRafflesSearchEmpty": "لا توجد سحوبات تطابق بحثك.",
+  "raffleDrawDrawingFor": "السحب لـ {name}",
+  "@raffleDrawDrawingFor": {
+    "placeholders": { "name": { "type": "String" } }
+  },
+  "raffleDrawReportButton": "إبلاغ",
+  "raffleDrawReportUnavailable": "الإبلاغ غير متاح للسحوبات بعد.",
+  "raffleDrawConfirmWinTitle": "هل أنت متأكد أن هذا هو الفائز؟",
+  "raffleDrawConfirmLoseTitle": "هل أنت متأكد أن هذا الشخص خسر؟",
+  "raffleDrawConfirmReportTitle": "هل تريد الإبلاغ عن هذا المشارك؟",
+  "raffleDrawNoteLabel": "ملاحظة",
+  "raffleDrawNoteHint": "أضف ملاحظة",
+  "raffleDrawSubmitButton": "إرسال",
+  "raffleDrawConfirmNoButton": "لا",
+  "raffleDrawToggleRafflesList": "قائمة الروافل",
+  "raffleDrawToggleWinnersList": "قائمة الفائزين",
+  "raffleDrawQtyLabel": "الكمية : {count}",
+  "@raffleDrawQtyLabel": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "raffleDrawScanInvalidTitle": "رمز QR غير صالح",
+  "raffleDrawScanInvalidSubtitle": "هذا الرمز غير معروف",
+  "raffleDrawScanNoEntryTitle": "اسم المستخدم غير صالح",
+  "raffleDrawScanNoEntrySubtitle": "اسم المستخدم غير صالح أو لم ينضم بعد",
+  "raffleDrawScanAlreadyWonTitle": "فاز بهذا السحب بالفعل",
+  "raffleDrawScanAlreadyWonSubtitle": "فاز هذا الطلب بالفعل بجائزة في هذا السحب. لا يمكن للمشاركة ذاتها الفوز مرتين — اختر فائزًا آخر.",
+  "raffleDrawScanNextButton": "المسح التالي",
+  "raffleDrawStatusReported": "تم الإبلاغ",
+
+  "raffleWinTitle": "لقد فزت!",
+  "raffleWinSubtitle": "تهانينا",
+  "raffleWinHowItWorks": "كيف تعمل",
+  "raffleWinHowItWorksBody": "1. امسح رمز QR الخاص بالسحب للمشاركة.\n2. يتم اختيار الفائز عشوائيًا.\n3. استلم جائزتك من الكشك خلال 30 دقيقة.",
+  "raffleWinClaimMessage": "لقد فزت! توجه إلى الكشك للاستلام.\nأظهر رمز QR الخاص بك لمسؤول السحب.",
+  "raffleWinClaimTitle": "لقد فزت! توجه إلى الكشك للاستلام.",
+  "raffleWinClaimSubtitle": "أظهر رمز QR الخاص بك لمسؤول السحب.",
+  "raffleWinNeedHelp": "تحتاج مساعدة؟",
+  "raffleWinContactSupport": "تواصل مع الدعم",
+  "errorRafflePrizeExhausted": "لم يعد هناك وحدات متبقية من هذه الجائزة",
+  "raffleDrawPrizeExhaustedTitle": "لا توجد جوائز متبقية",
+  "errorRafflePoolEmpty": "لا يوجد أحد متاح للسحب حالياً",
+  "errorRaffleQrInvalid": "هذا الرمز ليس خاصاً بجناح سحب.",
+  "errorRaffleNotApplicable": "هذا السحب يختار من جميع الحضور — لا يوجد شيء للانضمام إليه.",
+  "errorRaffleNotEnteredToday": "يرجى تسجيل حضورك في الفعالية أولاً، ثم انضم إلى السحوبات.",
+  "errorQuestNotVisible": "هذه المهمة لم تعد متاحة.",
+  "errorInvalidQrCode": "رمز QR غير صالح. يرجى المحاولة مرة أخرى.",
+  "errorQuestQrMismatch": "رمز QR هذا خاص بمهمة أخرى.",
+  "raffleDrawPoolEmptyTitle": "لا يوجد أحد لسحبه",
+  "raffleDrawActionErrorTitle": "فشل الإجراء",
+  "raffleDrawOkButton": "الغاء",
+  "rafflesLoadError": "تعذر تحميل السحوبات. يرجى المحاولة مرة أخرى.",
+
+  "questsPageTitle": "المهام",
+  "questsPageSubtitle": "اكسب نقاطًا أثناء إتمام مهامك",
+  "questsSearchHint": "ابحث عن مهمة...",
+  "questsTabAll": "كل المهام",
+  "questsTabFinished": "المهام المكتملة",
+  "questsScanButton": "مسح",
+  "questsClaimButton": "احصل على {score}",
+  "@questsClaimButton": {
+    "placeholders": { "score": { "type": "int" } }
+  },
+  "questsClaimedButton": "تم الاستلام",
+  "questsEmpty": "لا توجد مهام بعد",
+  "questsEmptyBody": "تظهر المهام هنا خلال الفعالية. تابعنا قريباً لتبدأ في جمع النقاط.",
+  "questsEmptyFinished": "لا توجد مهام مكتملة بعد",
+  "questsEmptyFinishedBody": "أكمل مهمة لتراها هنا.",
+  "questsLoadError": "تعذّر تحميل المهام. حاول مرة أخرى.",
+  "questsSearchEmpty": "لا توجد مهام تطابق بحثك.",
+  "questsClaimFailed": "تعذّر استلام هذه المهمة. حاول مرة أخرى.",
+  "questScanTitle": "مسح",
+  "questScanHint": "ضع رمز QR داخل الإطار",
+  "questScanSuccessTitle": "تم المسح بنجاح",
+  "questScanSuccessBody": "{score} نقطة جاهزة الآن للاستلام",
+  "@questScanSuccessBody": {
+    "placeholders": { "score": { "type": "int" } }
+  },
+  "homeOpenQuests": "فتح المهام",
+  "questClaimPausedTitle": "تم إيقاف الاستلام مؤقتاً",
+  "questClaimPausedBody": "الاستلام موقوف حالياً",
+  "questScanAlreadyCompletedTitle": "تم الإكمال مسبقًا",
+  "questScanAlreadyCompletedBody": "لقد أكملت هذه المهمة مسبقًا اليوم. عد في اليوم التالي للمزيد!",
+
+  "receiptOrderNo": "رقم الطلب",
+  "receiptOrderDate": "تاريخ الطلب:",
+  "receiptPaymentMethod": "طريقة الدفع:",
+  "receiptTransactionDetails": "تفاصيل المعاملة",
+  "receiptTicketsCount": "التذاكر ({count})",
+  "@receiptTicketsCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "receiptPaymentBreakdown": "تفاصيل الدفع",
+  "receiptSubtotalTickets": "المجموع ({count} تذاكر)",
+  "@receiptSubtotalTickets": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "receiptServiceFee": "رسوم الخدمة",
+  "receiptProcessingFee": "رسوم المعالجة",
+  "receiptRedeemed": "مسترد",
+  "receiptSavedAmount": "تم توفير {amount}",
+  "@receiptSavedAmount": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "receiptAccumulativeDiscountLabel": "تراكمي {percent}% −{currency} {amount}",
+  "@receiptAccumulativeDiscountLabel": {
+    "placeholders": {
+      "percent": { "type": "String" },
+      "currency": { "type": "String" },
+      "amount": { "type": "String" }
+    }
+  },
+  "receiptRedemptionDiscountLabel": "{code} · {percent}% −{currency} {amount}",
+  "@receiptRedemptionDiscountLabel": {
+    "placeholders": {
+      "code": { "type": "String" },
+      "percent": { "type": "String" },
+      "currency": { "type": "String" },
+      "amount": { "type": "String" }
+    }
+  },
+  "receiptGenericDiscountLabel": "{percent}% −{currency} {amount}",
+  "@receiptGenericDiscountLabel": {
+    "placeholders": {
+      "percent": { "type": "String" },
+      "currency": { "type": "String" },
+      "amount": { "type": "String" }
+    }
+  },
+
+  "orderStatusSuccess": "نجاح",
+  "orderStatusPending": "قيد الانتظار",
+  "orderStatusFailed": "فشل",
+  "orderStatusCancelled": "ملغي",
+  "orderStatusExpired": "منتهي الصلاحية",
+
+  "devicesRevokeSessionFailed": "تعذّر إزالة الجهاز. حاول مرة أخرى.",
+  "devicesRevokeAllFailed": "تعذّر تسجيل الخروج من جميع الأجهزة. حاول مرة أخرى.",
+  "devicesLastActiveLabel": "آخر نشاط:",
+  "devicesActiveLabel": "نشط",
+  "devicesRevokeButton": "إزالة",
+  "devicesIpAddressLabel": "عنوان IP",
+  "devicesLastActivityLabel": "آخر نشاط",
+  "devicesSessionStartedLabel": "بدأت الجلسة",
+  "devicesActiveSessionsLabel": "الجلسات النشطة",
+
+  "notifViewActivation": "عرض النشاط",
+  "notifViewRaffle": "عرض السحب",
+
+  "codePushReadyTitle": "التحديث جاهز",
+  "codePushReadyBodyRestart": "حمّلنا تحسينات جديدة لتطبيق FWZ. أعد تشغيل التطبيق لتبدأ في استخدامها.",
+  "codePushReadyBodyReopen": "حمّلنا تحسينات جديدة لتطبيق FWZ. أغلق التطبيق تماماً ثم افتحه مرة أخرى لتبدأ في استخدامها.",
+  "codePushRequiredTitle": "إعادة التشغيل مطلوبة",
+  "codePushRequiredBodyRestart": "إصلاح مهم أصبح جاهزاً. أعد تشغيل FWZ لمتابعة استخدام التطبيق.",
+  "codePushRequiredBodyReopen": "إصلاح مهم أصبح جاهزاً. أغلق FWZ تماماً ثم افتحه مرة أخرى لمتابعة استخدام التطبيق.",
+  "codePushRestartNow": "أعد التشغيل الآن",
+  "codePushLater": "لاحقاً",
+  "codePushGotIt": "حسناً",
+
+  "authGateTitle": "سجّل الدخول للمتابعة",
+  "authGateMessage": "أنشئ حساباً مجانياً أو سجّل الدخول لشراء التذاكر والمشاركة في الأنشطة والفوز بالجوائز.",
+  "authGateLogin": "تسجيل الدخول",
+  "authGateSignup": "إنشاء حساب",
+  "authGateNotNow": "ليس الآن",
+  "guestUnlockTitle": "افتح التجربة الكاملة",
+  "guestUnlockMessage": "سجّل الدخول للمشاركة في الأنشطة وإكمال المهام والتقدّم في لوحة الصدارة والدخول في السحوبات.",
+  "eventsHomeLogin": "دخول",
+  "eventsHomeMenu": "القائمة",
+  "eventsHomeLanguage": "اللغة",
+  "eventsHomeDisplayMode": "وضع العرض",
+  "eventsHomeThemeDark": "داكن",
+  "eventsHomeThemeLight": "فاتح",
+  "eventsHomeLogout": "تسجيل الخروج",
+  "eventsHomeAllEvents": "كل الفعاليات",
+  "eventsHomeTagLive": "مباشر الآن",
+  "eventsHomeTagOnSale": "التذاكر متاحة",
+  "eventsHomeTagComingSoon": "قريباً",
+  "eventsHomeTagEnded": "انتهت",
+  "eventsHomeCtaEnter": "ادخل الفعالية",
+  "eventsHomeCtaView": "عرض الفعالية",
+  "eventsHomeGetTickets": "احجز تذكرتك",
+  "eventsHomeUnitDays": "أيام",
+  "eventsHomeUnitHours": "ساعات",
+  "eventsHomeUnitMinutes": "دقائق",
+  "eventsHomeUnitSeconds": "ثوانٍ",
+  "eventsHomeUpcomingTitle": "الفعاليات القادمة",
+  "eventsHomeSeeAll": "عرض الكل",
+  "eventsHomeShowLess": "عرض أقل",
+  "eventsHomeNoUpcoming": "لا توجد فعاليات قادمة حالياً. تابعنا قريباً.",
+  "eventsHomeStubDate": "الموعد",
+  "eventsHomeStubSoon": "قريباً",
+  "eventsHomeVenueTba": "المكان يُعلن لاحقاً",
+  "eventsHomeOurEventsTitle": "فعالياتنا",
+  "eventsHomeFollowUs": "تابعنا",
+  "eventsHomeErrorTitle": "تعذّر تحميل الفعاليات",
+  "eventsHomeErrorMessage": "تحقّق من اتصالك وحاول مرة أخرى.",
+  "eventsHomeRetry": "حاول مرة أخرى",
+  "eventsHomeEmptyTitle": "لا توجد فعاليات بعد",
+  "eventsHomeEmptyMessage": "ستظهر الفعاليات الجديدة هنا فور الإعلان عنها.",
+  "qrGuestTitle": "رمز QR الخاص بك في انتظارك",
+  "qrGuestMessage": "سجّل الدخول أو أنشئ حسابًا لعرض رمز QR الخاص بك.",
+  "guestLoginRegisterCta": "تسجيل الدخول / إنشاء حساب",
+  "moreSectionSettings": "الإعدادات",
+  "moreSectionGeneral": "عام",
+  "moreFwzPlatform": "منصة\nFWZ",
+  "moreBackToFwz": "العودة إلى FWZ",
+  "profileGuestWelcome": "مرحباً، ضيف",
+  "profileGuestSubtitle": "سجّل الدخول لفتح ترتيبك ورمز QR",
+  "eventsHomeEntering": "جارٍ الدخول إلى",
+  "eventsHomeEnteringLoading": "جارٍ التحميل…",
+  "eventsHomeEnteringPass": "جارٍ تحميل تذكرة {tier}…",
+  "errorSystemOverloaded": "الخادم مشغول حاليًا. يرجى المحاولة مرة أخرى بعد قليل.",
+  "serverBusyTitle": "الخادم مشغول",
+  "serverBusyRetryShortly": "يرجى المحاولة مرة أخرى بعد قليل.",
+  "errorSystemOverloadedWithTime": "الخادم مشغول حاليًا. يرجى المحاولة مرة أخرى بعد {seconds} ثانية.",
+  "serverBusyRetryIn": "يرجى المحاولة مرة أخرى بعد {seconds} ثانية.",
+  "homeLoginRegister": "تسجيل الدخول / إنشاء حساب",
+  "staffSelectEventTitle": "اختر الفعالية",
+  "staffSelectEventSubtitle": "اختر الفعالية التي تديرها اليوم — يمكنك التبديل في أي وقت من الرئيسية.",
+  "staffSelectEventFilterAll": "الكل",
+  "staffSelectEventFilterLive": "مباشر",
+  "staffSelectEventGroupLive": "مباشر الآن",
+  "staffSelectEventGroupUpcoming": "قادمة",
+  "staffSelectEventStatusLive": "مباشر الآن",
+  "staffSelectEventStatusUpcoming": "قادمة",
+  "staffSelectEventAssignedNote": "تظهر هنا فقط الفعاليات المعيّن عليها ضمن فريق العمل.",
+  "staffSelectEventEmpty": "لا توجد فعاليات مباشرة أو قادمة حاليًا.",
+  "staffSelectEventEmptyLive": "لا توجد فعاليات مباشرة حاليًا.",
+  "staffSelectEventLoadError": "تعذّر تحميل الفعاليات. تحقق من اتصالك وحاول مرة أخرى.",
+  "staffSelectEventRetry": "إعادة المحاولة",
+  "staffCurrentEventLabel": "تدير الآن",
+  "staffSwitchEvent": "تبديل",
+  "ticketScanCheckpointNotSet": "حدّد نقطة الدخول",
+  "ticketScanCheckpointSheetTitle": "نقطة الدخول",
+  "ticketScanCheckpointSheetSubtitle": "البوابة التي يمسح منها هذا الجهاز. تُرسَل مع كل عملية دخول.",
+  "ticketScanCheckpointHint": "مثال: البوابة A - جنوب",
+  "ticketScanCheckpointSave": "حفظ",
+  "ticketScanCheckpointClear": "مسح نقطة الدخول",
+  "qrScannerLooking": "جارٍ البحث عن رمز QR…",
+  "qrScannerChecking": "جارٍ التحقق من الرمز…",
+  "commonTryAgain": "حاول مرة أخرى",
+  "commonRetry": "إعادة المحاولة",
+  "commonGoToHome": "العودة إلى الرئيسية",
+  "commonGuest": "ضيف",
+  "commonCancel": "إلغاء",
+  "commonClear": "مسح",
+  "commonReset": "إعادة تعيين",
+  "myTicketsBadgeGift": "هدية",
+  "notifViewMore": "عرض المزيد",
+  "notifViewLess": "عرض أقل",
+  "notifMinutesAgo": "منذ {count} د",
+  "notifHoursAgo": "منذ {count} س",
+  "notifDaysAgo": "منذ {count} ي",
+  "paymentVerifyFailedTitle": "تعذّر التحقق من الدفع",
+  "paymentVerifyFailedBody": "ربما تمت معالجة الدفع. اضغط على إعادة المحاولة للتحقق من الحالة.",
+  "paymentStillProcessing": "لا يزال الدفع قيد المعالجة. يرجى الضغط على إعادة المحاولة بعد قليل.",
+  "paymentVerifyRetryError": "تعذّر التحقق من الدفع. يرجى الضغط على إعادة المحاولة.",
+  "paymentStartError": "تعذّر بدء الدفع. يرجى المحاولة مرة أخرى.",
+  "paymentNotCompletedError": "تعذّر إتمام الدفع. يرجى المحاولة مرة أخرى.",
+  "avatarCropTitle": "قص الصورة",
+  "avatarCropUsePhoto": "استخدام الصورة",
+  "profileUpdateError": "تعذّر تحديث الملف الشخصي. يرجى المحاولة مرة أخرى.",
+  "pickerNoItems": "لا توجد عناصر متاحة.",
+  "pickerNoResults": "لا توجد نتائج لـ \"{query}\"",
+  "searchCityHint": "ابحث عن مدينة...",
+  "loadingCities": "جارٍ تحميل المدن...",
+  "contactVerifyAndUpdate": "تحقق وحدّث",
+  "contactSecurityNoticeTitle": "تنبيه أمني",
+  "contactSecurityOtp": "يلزم التحقق برمز OTP لجميع التغييرات",
+  "contactSecurityLogged": "يتم تسجيل جميع التحديثات لأسباب أمنية",
+  "contactSecurityExpiry": "تنتهي صلاحية رمز التحقق خلال 5 دقائق",
+  "contactSecurityUnique": "يجب أن يكون البريد الإلكتروني خاصاً بحسابك فقط",
+  "ordersLoadErrorTitle": "تعذّر تحميل الطلبات",
+  "ordersLoadError": "تعذّر تحميل الطلبات. يرجى المحاولة مرة أخرى.",
+  "orderLoadErrorTitle": "تعذّر تحميل الطلب",
+  "orderDetailsLoadError": "تعذّر تحميل تفاصيل الطلب. يرجى المحاولة مرة أخرى.",
+  "ordersEmptyTitle": "لا توجد طلبات بعد",
+  "ordersEmptyBody": "سيظهر سجل طلباتك هنا.",
+  "ordersGroupToday": "اليوم",
+  "ordersGroupThisWeek": "هذا الأسبوع",
+  "ordersGroupThisMonth": "هذا الشهر",
+  "ordersGroupEarlier": "سابقاً",
+  "ticketsDefaultEventTitle": "فعالية الرياضات الإلكترونية 2026",
+  "ticketsDefaultEventDescription": "احصل على تذاكرك لتجربة رياضات إلكترونية لا مثيل لها.",
+  "ticketsDateTba": "الموعد يُعلن لاحقاً",
+  "ticketsSearchHint": "ابحث عن التذاكر...",
+  "ticketsPickDate": "اختر تاريخاً",
+  "ticketsConfirmRange": "تأكيد الفترة",
+  "ticketsFilterTitle": "تصفية التذاكر",
+  "ticketsFilterDay": "اليوم",
+  "ticketsShowingFor": "عرض التذاكر لـ ",
+  "ticketsShowOneResult": "عرض نتيجة واحدة",
+  "ticketsShowResults": "عرض {count} نتائج",
+  "ticketsDayToday": "اليوم",
+  "ticketsDayTomorrow": "غداً",
+  "ticketsDayThisWeekend": "عطلة نهاية هذا الأسبوع",
+  "ticketsDayCustom": "تاريخ مخصص",
+  "ticketsIncludedLabel": "يشمل:",
+  "ticketsSeeMore": "عرض المزيد",
+  "activationLoadError": "تعذّر تحميل هذا النشاط. يرجى المحاولة مرة أخرى.",
+  "activationsLoadError": "تعذّر تحميل الأنشطة. يرجى المحاولة مرة أخرى.",
+  "bannersLoadError": "تعذّر تحميل البانرات.",
+  "eventLoadError": "تعذّر تحميل بيانات الفعالية. يرجى المحاولة مرة أخرى.",
+  "ticketsLoadError": "تعذّر تحميل التذاكر. يرجى المحاولة مرة أخرى.",
+  "prizesConfirmRequestError": "تعذّر تأكيد طلبك. يرجى المحاولة مرة أخرى.",
+  "prizesUpdateRequestError": "تعذّر تحديث طلبك. يرجى المحاولة مرة أخرى.",
+  "prizesCancelRequestError": "تعذّر إلغاء طلبك. يرجى المحاولة مرة أخرى.",
+  "prizesSaveSelectionError": "تعذّر حفظ اختيارك. يرجى المحاولة مرة أخرى.",
+  "queueChannelName": "حالة الطابور",
+  "queueChannelDescription": "حالة طابور النشاط المباشرة",
+  "ticketsRangeFrom": "من",
+  "ticketsRangeTo": "إلى",
+  "shakeWellCardTitle": "العب",
+  "shakeWellCardText": "انطلق بعلبة عملاقة من قمة الجبل. لعبة ثلاثية الأبعاد على هاتفك.",
+  "shakeWellCardPlay": "العب الآن",
+  "shakeWellCardBest": "أفضل نتيجة: {score}",
+  "@shakeWellCardBest": {
+    "placeholders": {
+      "score": {"type": "String"}
+    }
+  },
+  "shakeWellPause": "إيقاف مؤقت",
+  "shakeWellExit": "العودة إلى FWZ",
+  "shakeWellSoundOn": "تشغيل الصوت",
+  "shakeWellSoundOff": "إيقاف الصوت",
+  "shakeWellPlay": "العب",
+  "shakeWellModes": "الأطوار",
+  "shakeWellHowTo": "التعليمات",
+  "shakeWellPrevCan": "العلبة السابقة",
+  "shakeWellNextCan": "العلبة التالية",
+  "shakeWellFailed": "تعذّر التحميل. أعد المحاولة",
+  "shakeWellNo3d": "هاتفك لا يدعم العرض ثلاثي الأبعاد",
+  "shakeWellDragHint": "اسحب للتدوير",
+  "shakeWellCount": "{i} من {n}",
+  "@shakeWellCount": {
+    "placeholders": {
+      "i": {"type": "String"},
+      "n": {"type": "String"}
+    }
+  },
+  "shakeWellCanLabel": "{can}. اسحب لتدويرها أو اضغط على علبة أخرى لاختيارها",
+  "@shakeWellCanLabel": {
+    "placeholders": {
+      "can": {"type": "String"}
+    }
+  },
+  "shakeWellSeeTitle": "سبع علب على مضمار ثلجي عند الغروب",
+  "shakeWellSeeRun": "الجولة كما تُرى من خلف المتسابق",
+  "shakeWellPaused": "متوقفة",
+  "shakeWellPausedText": "العلبة تحتفظ بضغطها.",
+  "shakeWellResume": "متابعة",
+  "shakeWellRestart": "إعادة",
+  "shakeWellMenu": "القائمة",
+  "shakeWellClose": "إغلاق",
+  "shakeWellResult": "النتيجة",
+  "shakeWellFinish": "وصلت!",
+  "shakeWellCrushed": "انسحقت!",
+  "shakeWellNewBest": "رقم جديد",
+  "shakeWellGoAgain": "مرة أخرى",
+  "shakeWellLineMedal": "رجّتها الطريق، لكنها وصلت سليمة.",
+  "shakeWellLineSlow": "كان الوقت أسرع منك هذه المرة.",
+  "shakeWellLineNoTime": "لا يُحسب الوقت قبل خط النهاية.",
+  "shakeWellLineCrushed": "ثلاثة انبعاجات. إلى إعادة التدوير.",
+  "shakeWellGold": "ميدالية ذهبية",
+  "shakeWellSilver": "ميدالية فضية",
+  "shakeWellBronze": "ميدالية برونزية",
+  "shakeWellDistance": "المسافة",
+  "shakeWellCans": "العلب",
+  "shakeWellRolls": "اللفّات",
+  "shakeWellBestPop": "أقوى فتحة",
+  "shakeWellNone": "لا يوجد",
+  "shakeWellBest": "الأفضل",
+  "shakeWellNoRun": "لم تلعب بعد",
+  "shakeWellSeconds": "ث",
+  "shakeWellMetres": "م",
+  "shakeWellKmh": "كم/س",
+  "shakeWellDentsLabel": "الانبعاجات، ثلاثة تنهي الجولة",
+  "shakeWellGaugeLabel": "الضغط ومضاعف النقاط",
+  "shakeWellPop": "افتح",
+  "shakeWellPopTab": "افتح العلبة",
+  "shakeWellJump": "اقفز",
+  "shakeWellJumpLabel": "اقفز، واستمر بالضغط للتحليق",
+  "shakeWellGlide": "حلّق",
+  "shakeWellSteer": "التوجيه",
+  "shakeWellSteerText": "حرّك إبهامك الأيسر.",
+  "shakeWellHop": "القفز",
+  "shakeWellHopText": "اضغط في أي مكان على النصف الأيمن.",
+  "shakeWellGlideText": "استمر بالضغط في الهواء فتنفتح الأجنحة.",
+  "shakeWellRoll": "لفّة",
+  "shakeWellRollText": "اسحب بسرعة إلى الجانب في الهواء.",
+  "shakeWellHow1": "الحركات والهبوط النظيف يرجّان العلبة. ضغط أكثر يعني نقاطًا أكثر.",
+  "shakeWellHow2": "افتح العلبة ليتحول الضغط إلى سرعة تحطّم الحواجز والصناديق.",
+  "shakeWellHow3": "الصخور لا تتحطم. ثلاثة انبعاجات وتنسحق العلبة.",
+  "shakeWellHintSteer": "حرّك إبهامك الأيسر للتوجيه",
+  "shakeWellHintHop": "اضغط على اليمين للقفز",
+  "shakeWellHintRoll": "اسحب بسرعة إلى الجانب للّف",
+  "shakeWellHintGlide": "اضغط مطوّلًا على اليمين للتحليق",
+  "shakeWellGo": "انطلق",
+  "shakeWellFlat": "الضغط لا يكفي",
+  "shakeWellRedline": "فتحة قصوى",
+  "shakeWellBurst": "انفجرت. افتحها أبكر",
+  "shakeWellGap": "استمر بالضغط للتحليق",
+  "shakeWellLid": "هبطت على الغطاء",
+  "shakeWellSoft": "افتح العلبة لتحطيمها",
+  "shakeWellRock": "الصخر أقوى",
+  "shakeWellClean": "هبوط نظيف",
+  "shakeWellAgain": "لفّة أخرى",
+  "shakeWellGate": "بوابة",
+  "shakeWellSmash": "تحطيم",
+  "shakeWellNear": "كادت تلمس!",
+  "shakeWellCanOriginal": "مشروب الطاقة",
+  "shakeWellCanOriginalTaste": "الأصلي",
+  "shakeWellCanOriginalLine": "الذي يعرفه الجميع.",
+  "shakeWellCanZero": "زيرو",
+  "shakeWellCanZeroTaste": "صفر سكر وسعرات قليلة",
+  "shakeWellCanZeroLine": "لا شيء فيها سوى السرعة.",
+  "shakeWellCanSugarfree": "من غير سكر",
+  "shakeWellCanSugarfreeTaste": "خالية من السكر",
+  "shakeWellCanSugarfreeLine": "لا سكر ولا أعذار.",
+  "shakeWellCanWinter": "إصدار الشتاء",
+  "shakeWellCanWinterTaste": "بطعم البوميلو",
+  "shakeWellCanWinterLine": "ألذّ مع الثلج.",
+  "shakeWellCanSeablue": "عبوة الأزرق البحري",
+  "shakeWellCanSeablueTaste": "كرز وتوت بري",
+  "shakeWellCanSeablueLine": "لا بحر في الأفق.",
+  "shakeWellCanWhite": "العبوة البيضاء",
+  "shakeWellCanWhiteTaste": "جوز الهند والتوت الأزرق",
+  "shakeWellCanWhiteLine": "يصعب إيجادها في العاصفة الثلجية.",
+  "shakeWellCanPurple": "العبوة البنفسجية",
+  "shakeWellCanPurpleTaste": "توت الأساي",
+  "shakeWellCanPurpleLine": "تبدو سريعة وهي واقفة.",
+  "shakeWellModeDescent": "النزول",
+  "shakeWellModeDescentText": "بلا خط نهاية. السرعة تزداد، وثلاثة انبعاجات تنهي الجولة.",
+  "shakeWellModeDaily": "تحدي اليوم",
+  "shakeWellModeDailyText": "جاذبية أقل ومضمار جديد كل يوم، وهو نفسه للجميع.",
+  "shakeWellModeTrial": "سباق الوقت",
+  "shakeWellModeTrialText": "1,500 م ضد الوقت. الذهب تحت 46 ث، والفضة تحت 49 ث، والبرونز تحت 53 ث."
+}

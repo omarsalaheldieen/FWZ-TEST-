@@ -1,0 +1,563 @@
+name: fwz
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.4.6+104
+
+environment:
+  sdk: ^3.10.7
+
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+  provider: ^6.0.5
+  cupertino_icons: ^1.0.8
+  logger: ^2.6.2
+  flutter_secure_storage: ^10.0.0
+  shared_preferences: ^2.5.4
+  dio: ^5.9.0
+  firebase_core: ^4.14.0
+  firebase_analytics: ^12.6.0
+  go_router: ^17.1.0
+  country_picker: ^2.0.27
+  phone_numbers_parser: ^9.0.25
+  flutter_svg: ^2.3.0
+  lottie: ^3.3.3
+  url_launcher: ^6.3.2
+  flutter_native_splash: ^2.4.7
+  cached_network_image: ^4.0.7
+  pretty_qr_code: ^3.6.0
+  screen_brightness: ^2.1.2
+  device_info_plus: ^13.3.0
+  connectivity_plus: ^7.0.0
+  package_info_plus: ^10.2.2
+  flutter_screenutil: ^5.9.3
+  window_manager: ^0.5.1
+  shimmer: ^3.0.0
+  image_picker: ^1.2.1
+  image_cropper: ^12.2.1
+  path_provider: ^2.1.5
+  crypto: ^3.0.7
+  firebase_messaging: ^16.7.0 # pinned alongside firebase_core/analytics, see the note above them
+  flutter_local_notifications: ^21.0.0
+  app_badge_plus: ^1.2.10
+  change_app_package_name: ^1.5.0
+  splash_master_video: ^1.0.0+1
+  flutter_paymob_sdk:
+    git:
+      url: https://github.com/PaymobAccept/flutter_sdk.git
+  mobile_scanner: ^7.2.0
+  upgrader: ^13.4.0
+  shorebird_code_push: ^2.0.5
+  in_app_review: ^2.0.12
+  socket_io_client: ^2.0.3
+  flutter_foreground_task: ^11.0.3
+  facebook_app_events: ^0.30.5
+  app_tracking_transparency: ^2.0.7
+  live_activities: ^2.4.9
+  posthog_flutter: ^5.30.0
+  phosphor_icons: ^3.0.1
+  material_ui: ^1.0.0
+  cupertino_ui: ^1.0.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  very_good_analysis: ^10.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/launcherIcon.png"
+  background_color_ios: "#201535"
+  remove_alpha_ios: true
+  adaptive_icon_background: "#201535" # your desired background color
+  adaptive_icon_foreground: "assets/images/launcherIcon.png" # optional, if you split icon layers
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+  generate: true
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - shorebird.yaml
+    - assets/data/cities.json
+    - assets/games/shake_well/
+    - assets/images/fwz_logo.svg
+    - assets/images/fwz_wordmark.svg
+    - assets/images/fwz.svg
+    - assets/images/splashScreen.png
+    - assets/images/onboarding/1.png
+    - assets/images/onboarding/2.png
+    - assets/images/onboarding/3.png
+    - assets/images/Icons/delete.svg
+    - assets/images/Icons/logout.svg
+    - assets/images/Icons/no_internet.svg
+    - assets/images/Icons/pass_changed.svg
+    - assets/images/Icons/server_down.svg
+    - assets/images/Icons/success.svg
+    - assets/images/Icons/fail.svg
+    - assets/images/qrBox.svg
+    - assets/lottie/body.json
+    - assets/lottie/OPEN_EYES.json
+    - assets/lottie/SMILING_EYES.json
+    - assets/lottie/WELCOME_TEXT.json
+    - assets/images/ess.svg
+    - assets/images/games/2xko.svg
+    - assets/images/games/date.svg
+    - assets/images/games/freeGiveaways.svg
+    - assets/images/games/gameTitle.svg
+    - assets/images/games/w26.svg
+    - assets/images/games/fwz_ticketing_partner.svg
+    - assets/images/games/fifa.svg
+    - assets/images/games/fortnite.svg
+    - assets/images/games/leagueoflegends.svg
+    - assets/images/games/tekken8.svg
+    - assets/images/games/valorant.svg
+    - assets/images/bb.png
+    - assets/images/valuDark.png
+    - assets/images/valuLight.png
+    - assets/images/home/ess.jpg
+    - assets/images/home/qabda.jpg
+    - assets/images/home/warpros.png
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/to/resolution-aware-images
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/to/asset-from-package
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+
+  fonts:
+    - family: ChakraPetch
+      fonts:
+        - asset: assets/fonts/en/ChakraPetch/ChakraPetch-Light.ttf
+          weight: 300
+        - asset: assets/fonts/en/ChakraPetch/ChakraPetch-LightItalic.ttf
+          weight: 300
+          style: italic
+        - asset: assets/fonts/en/ChakraPetch/ChakraPetch-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/en/ChakraPetch/ChakraPetch-Italic.ttf
+          weight: 400
+          style: italic
+        - asset: assets/fonts/en/ChakraPetch/ChakraPetch-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/en/ChakraPetch/ChakraPetch-MediumItalic.ttf
+          weight: 500
+          style: italic
+        - asset: assets/fonts/en/ChakraPetch/ChakraPetch-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/en/ChakraPetch/ChakraPetch-SemiBoldItalic.ttf
+          weight: 600
+          style: italic
+        - asset: assets/fonts/en/ChakraPetch/ChakraPetch-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/en/ChakraPetch/ChakraPetch-BoldItalic.ttf
+          weight: 700
+          style: italic
+
+    # Watch Party: every text style (display, title, label, body).
+    # Arabic and missing glyphs fall back to Cairo. See .claude/THEMING.md.
+    - family: Parabolica
+      fonts:
+        - asset: assets/fonts/en/Parabolica/ParabolicaTest-Regular-BF643e085b3654e.otf
+          weight: 400
+        - asset: assets/fonts/en/Parabolica/ParabolicaTest-Medium-BF643e085ae3392.otf
+          weight: 500
+        - asset: assets/fonts/en/Parabolica/ParabolicaTest-Bold-BF643e085ad372a.otf
+          weight: 700
+        - asset: assets/fonts/en/Parabolica/ParabolicaTest-Black-BF643e085a31d57.otf
+          weight: 900
+        - asset: assets/fonts/en/Parabolica/ParabolicaTest-BlackOblique-BF643e085ab8044.otf
+          weight: 900
+          style: italic
+
+    # Red Bull Wings Cup: every text style (display, title, label, body);
+    # headlines italic. Arabic falls back to Cairo. See .claude/THEMING.md.
+    # Only the 18pt (text) optical size: the 24pt / 28pt files have the same
+    # internal weights, and two files per weight can't share a family.
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/en/Inter/Inter_18pt-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/en/Inter/Inter_18pt-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/en/Inter/Inter_18pt-MediumItalic.ttf
+          weight: 500
+          style: italic
+        - asset: assets/fonts/en/Inter/Inter_18pt-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/en/Inter/Inter_18pt-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/en/Inter/Inter_18pt-BoldItalic.ttf
+          weight: 700
+          style: italic
+        - asset: assets/fonts/en/Inter/Inter_18pt-ExtraBold.ttf
+          weight: 800
+        - asset: assets/fonts/en/Inter/Inter_18pt-ExtraBoldItalic.ttf
+          weight: 800
+          style: italic
+        - asset: assets/fonts/en/Inter/Inter_18pt-Black.ttf
+          weight: 900
+        - asset: assets/fonts/en/Inter/Inter_18pt-BlackItalic.ttf
+          weight: 900
+          style: italic
+
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/ar/Cairo/Cairo-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/ar/Cairo/Cairo-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/ar/Cairo/Cairo-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/ar/Cairo/Cairo-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/ar/Cairo/Cairo-ExtraBold.ttf
+          weight: 800
+
+    - family: PlusJakartaSans
+      fonts:
+        - asset: assets/fonts/en/PlusJakartaSans/PlusJakartaSans-Italic.ttf
+        - asset: assets/fonts/en/PlusJakartaSans/PlusJakartaSans-ExtraLight.ttf
+        - asset: assets/fonts/en/PlusJakartaSans/PlusJakartaSans-ExtraBoldItalic.ttf
+        - asset: assets/fonts/en/PlusJakartaSans/PlusJakartaSans-BoldItalic.ttf
+        - asset: assets/fonts/en/PlusJakartaSans/PlusJakartaSans-Bold.ttf
+        - asset: assets/fonts/en/PlusJakartaSans/PlusJakartaSans-ExtraBold.ttf
+        - asset: assets/fonts/en/PlusJakartaSans/PlusJakartaSans-ExtraLightItalic.ttf
+        - asset: assets/fonts/en/PlusJakartaSans/PlusJakartaSans-Light.ttf
+        - asset: assets/fonts/en/PlusJakartaSans/PlusJakartaSans-LightItalic.ttf
+        - asset: assets/fonts/en/PlusJakartaSans/PlusJakartaSans-Medium.ttf
+        - asset: assets/fonts/en/PlusJakartaSans/PlusJakartaSans-MediumItalic.ttf
+        - asset: assets/fonts/en/PlusJakartaSans/PlusJakartaSans-Regular.ttf
+        - asset: assets/fonts/en/PlusJakartaSans/PlusJakartaSans-SemiBold.ttf
+        - asset: assets/fonts/en/PlusJakartaSans/PlusJakartaSans-SemiBoldItalic.ttf
+
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/en/Roboto/Roboto-Black.ttf
+        - asset: assets/fonts/en/Roboto/Roboto-BlackItalic.ttf
+        - asset: assets/fonts/en/Roboto/Roboto-Bold.ttf
+        - asset: assets/fonts/en/Roboto/Roboto-BoldItalic.ttf
+        - asset: assets/fonts/en/Roboto/Roboto-ExtraBold.ttf
+        - asset: assets/fonts/en/Roboto/Roboto-ExtraBoldItalic.ttf
+        - asset: assets/fonts/en/Roboto/Roboto-ExtraLight.ttf
+        - asset: assets/fonts/en/Roboto/Roboto-ExtraLightItalic.ttf
+        - asset: assets/fonts/en/Roboto/Roboto-Italic.ttf
+        - asset: assets/fonts/en/Roboto/Roboto-Light.ttf
+        - asset: assets/fonts/en/Roboto/Roboto-LightItalic.ttf
+        - asset: assets/fonts/en/Roboto/Roboto-Medium.ttf
+        - asset: assets/fonts/en/Roboto/Roboto-MediumItalic.ttf
+        - asset: assets/fonts/en/Roboto/Roboto-Regular.ttf
+        - asset: assets/fonts/en/Roboto/Roboto-SemiBold.ttf
+        - asset: assets/fonts/en/Roboto/Roboto-SemiBoldItalic.ttf
+        - asset: assets/fonts/en/Roboto/Roboto-Thin.ttf
+        - asset: assets/fonts/en/Roboto/Roboto-ThinItalic.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_Condensed-Black.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_Condensed-BlackItalic.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_Condensed-Bold.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_Condensed-BoldItalic.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_Condensed-ExtraBold.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_Condensed-ExtraBoldItalic.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_Condensed-ExtraLight.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_Condensed-ExtraLightItalic.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_Condensed-Italic.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_Condensed-Light.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_Condensed-LightItalic.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_Condensed-Medium.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_Condensed-MediumItalic.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_Condensed-Regular.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_Condensed-SemiBold.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_Condensed-SemiBoldItalic.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_Condensed-Thin.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_Condensed-ThinItalic.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_SemiCondensed-Black.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_SemiCondensed-BlackItalic.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_SemiCondensed-Bold.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_SemiCondensed-BoldItalic.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_SemiCondensed-ExtraBold.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_SemiCondensed-ExtraBoldItalic.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_SemiCondensed-ExtraLight.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_SemiCondensed-ExtraLightItalic.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_SemiCondensed-Italic.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_SemiCondensed-Light.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_SemiCondensed-LightItalic.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_SemiCondensed-Medium.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_SemiCondensed-MediumItalic.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_SemiCondensed-Regular.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_SemiCondensed-SemiBold.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_SemiCondensed-SemiBoldItalic.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_SemiCondensed-Thin.ttf
+        - asset: assets/fonts/en/Roboto/Roboto_SemiCondensed-ThinItalic.ttf
+
+    # Event theme fonts: the family name is the theme's displayFont / bodyFont value.
+    - family: Chakra Petch
+      fonts:
+        - asset: assets/fonts/en/ChakraPetch/ChakraPetch-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/en/ChakraPetch/ChakraPetch-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/en/ChakraPetch/ChakraPetch-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/en/ChakraPetch/ChakraPetch-Bold.ttf
+          weight: 700
+
+    - family: Alexandria
+      fonts:
+        - asset: assets/fonts/ar/Alexandria/Alexandria-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/ar/Alexandria/Alexandria-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/ar/Alexandria/Alexandria-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/ar/Alexandria/Alexandria-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/ar/Alexandria/Alexandria-ExtraBold.ttf
+          weight: 800
+
+    - family: Almarai
+      fonts:
+        - asset: assets/fonts/ar/Almarai/Almarai-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/ar/Almarai/Almarai-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/ar/Almarai/Almarai-ExtraBold.ttf
+          weight: 800
+
+    - family: Barlow Condensed
+      fonts:
+        - asset: assets/fonts/en/BarlowCondensed/BarlowCondensed-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/en/BarlowCondensed/BarlowCondensed-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/en/BarlowCondensed/BarlowCondensed-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/en/BarlowCondensed/BarlowCondensed-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/en/BarlowCondensed/BarlowCondensed-ExtraBold.ttf
+          weight: 800
+
+    - family: Changa
+      fonts:
+        - asset: assets/fonts/ar/Changa/Changa-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/ar/Changa/Changa-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/ar/Changa/Changa-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/ar/Changa/Changa-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/ar/Changa/Changa-ExtraBold.ttf
+          weight: 800
+
+    - family: DM Sans
+      fonts:
+        - asset: assets/fonts/en/DMSans/DMSans-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/en/DMSans/DMSans-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/en/DMSans/DMSans-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/en/DMSans/DMSans-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/en/DMSans/DMSans-ExtraBold.ttf
+          weight: 800
+
+    - family: IBM Plex Sans
+      fonts:
+        - asset: assets/fonts/en/IBMPlexSans/IBMPlexSans-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/en/IBMPlexSans/IBMPlexSans-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/en/IBMPlexSans/IBMPlexSans-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/en/IBMPlexSans/IBMPlexSans-Bold.ttf
+          weight: 700
+
+    - family: IBM Plex Sans Arabic
+      fonts:
+        - asset: assets/fonts/ar/IBMPlexSansArabic/IBMPlexSansArabic-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/ar/IBMPlexSansArabic/IBMPlexSansArabic-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/ar/IBMPlexSansArabic/IBMPlexSansArabic-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/ar/IBMPlexSansArabic/IBMPlexSansArabic-Bold.ttf
+          weight: 700
+
+    - family: Manrope
+      fonts:
+        - asset: assets/fonts/en/Manrope/Manrope-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/en/Manrope/Manrope-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/en/Manrope/Manrope-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/en/Manrope/Manrope-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/en/Manrope/Manrope-ExtraBold.ttf
+          weight: 800
+
+    - family: Noto Kufi Arabic
+      fonts:
+        - asset: assets/fonts/ar/NotoKufiArabic/NotoKufiArabic-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/ar/NotoKufiArabic/NotoKufiArabic-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/ar/NotoKufiArabic/NotoKufiArabic-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/ar/NotoKufiArabic/NotoKufiArabic-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/ar/NotoKufiArabic/NotoKufiArabic-ExtraBold.ttf
+          weight: 800
+
+    - family: Noto Sans Arabic
+      fonts:
+        - asset: assets/fonts/ar/NotoSansArabic/NotoSansArabic-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/ar/NotoSansArabic/NotoSansArabic-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/ar/NotoSansArabic/NotoSansArabic-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/ar/NotoSansArabic/NotoSansArabic-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/ar/NotoSansArabic/NotoSansArabic-ExtraBold.ttf
+          weight: 800
+
+    - family: Nunito Sans
+      fonts:
+        - asset: assets/fonts/en/NunitoSans/NunitoSans-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/en/NunitoSans/NunitoSans-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/en/NunitoSans/NunitoSans-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/en/NunitoSans/NunitoSans-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/en/NunitoSans/NunitoSans-ExtraBold.ttf
+          weight: 800
+
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/en/Poppins/Poppins-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/en/Poppins/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/en/Poppins/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/en/Poppins/Poppins-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/en/Poppins/Poppins-ExtraBold.ttf
+          weight: 800
+
+    - family: Rajdhani
+      fonts:
+        - asset: assets/fonts/en/Rajdhani/Rajdhani-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/en/Rajdhani/Rajdhani-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/en/Rajdhani/Rajdhani-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/en/Rajdhani/Rajdhani-Bold.ttf
+          weight: 700
+
+    - family: Readex Pro
+      fonts:
+        - asset: assets/fonts/ar/ReadexPro/ReadexPro-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/ar/ReadexPro/ReadexPro-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/ar/ReadexPro/ReadexPro-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/ar/ReadexPro/ReadexPro-Bold.ttf
+          weight: 700
+
+    - family: Rubik
+      fonts:
+        - asset: assets/fonts/en/Rubik/Rubik-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/en/Rubik/Rubik-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/en/Rubik/Rubik-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/en/Rubik/Rubik-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/en/Rubik/Rubik-ExtraBold.ttf
+          weight: 800
+
+    - family: Saira Condensed
+      fonts:
+        - asset: assets/fonts/en/SairaCondensed/SairaCondensed-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/en/SairaCondensed/SairaCondensed-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/en/SairaCondensed/SairaCondensed-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/en/SairaCondensed/SairaCondensed-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/en/SairaCondensed/SairaCondensed-ExtraBold.ttf
+          weight: 800
+
+    - family: Sora
+      fonts:
+        - asset: assets/fonts/en/Sora/Sora-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/en/Sora/Sora-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/en/Sora/Sora-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/en/Sora/Sora-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/en/Sora/Sora-ExtraBold.ttf
+          weight: 800
+
+    - family: Tajawal
+      fonts:
+        - asset: assets/fonts/ar/Tajawal/Tajawal-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/ar/Tajawal/Tajawal-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/ar/Tajawal/Tajawal-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/ar/Tajawal/Tajawal-ExtraBold.ttf
+          weight: 800
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package

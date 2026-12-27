@@ -1,0 +1,11 @@
+# Bundle identifier — confirmed from ios/Runner.xcodeproj/project.pbxproj
+# (PRODUCT_BUNDLE_IDENTIFIER across Debug/Release/Profile build configs)
+app_identifier("com.fwz")
+
+# Apple Developer Team ID — confirmed from project.pbxproj DEVELOPMENT_TEAM field
+# and provided directly by Omar
+team_id("XZ4877GY8G")
+
+# Auth is via app_store_connect_api_key in the Fastfile's before_all block —
+# no apple_id / itc_team_id needed, and no interactive Apple ID login ever
+# happens in CI.

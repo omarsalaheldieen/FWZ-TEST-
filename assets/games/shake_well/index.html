@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<link rel="icon" href="data:,">
+<title>Shake Well</title>
+<link rel="preload" href="archivo-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="figtree.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Archivo;src:url(archivo-italic.woff2);font-style:italic;font-weight:100 900;font-stretch:62% 125%}
+@font-face{font-family:Figtree;src:url(figtree.woff2);font-weight:400 900}
+@font-face{font-family:Arabic;src:url(/fonts/ar/Changa/Changa-SemiBold.ttf);font-weight:100 700;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Arabic;src:url(/fonts/ar/Changa/Changa-ExtraBold.ttf);font-weight:800 900;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+html,body{height:100%;overflow:hidden}
+body{font-synthesis:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+[lang=ar] :is(b,p,span,strong,h2,dt,dd,li){unicode-bidi:plaintext;letter-spacing:0!important}
+body{margin:0;overscroll-behavior:none}
+a{color:#1b6aee}a:hover{color:#00162b}
+button{appearance:none;border:0;margin:0;padding:0;background:none;color:inherit;font:inherit;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.lip{box-shadow:inset 0 -5px 0 var(--lip);transition:translate .16s cubic-bezier(.34,1.56,.5,1)}
+.lip:active{box-shadow:none;translate:-1px 3px;transition-duration:.04s}
+.pop[data-state=ready]{--lip:#d9a800;background:#ffcc00;color:#000f1e}
+.pop[data-state=red]{--lip:#8f0629;background:#db0a40;color:#fff}
+.pop[data-state=on]{--lip:#3f9aa5;background:#6dc5cf;color:#00162b}
+.pop[data-state=off]{--lip:#00162b;background:#0a2c54;color:#a9b9ce}
+.mult{background:#fff;color:#00162b}
+.mult[data-heat="1"]{background:#ffcc00}
+.mult[data-heat="2"]{background:#db0a40;color:#fff}
+.dents[data-n="0"] .bad,.dents[data-n="1"] .b2,.dents[data-n="1"] .b3,.dents[data-n="2"] .b3,.dents[data-n="1"] .g1,.dents[data-n="2"] .g1,.dents[data-n="2"] .g2,.dents[data-n="3"] .good{display:none}
+.gauge span{font-size:15px}
+.gauge[data-now="1"] .x1,.gauge[data-now="2"] .x2,.gauge[data-now="3"] .x3,.gauge[data-now="4"] .x4,.gauge[data-now="5"] .x5,.gauge[data-now="8"] .x8{font-size:21px}
+.gauge .x8{background:#5c0a24;color:#fff}
+.gauge[data-now="8"] .x8{background:#db0a40;animation:hot .24s steps(2,jump-none) infinite alternate}
+.pad{box-shadow:inset 0 0 0 2px #234a7a}
+.pad[data-on="1"]{box-shadow:inset 0 0 0 3px #ffcc00}
+.jump[data-air="0"] .fly,.jump[data-air="1"] .hop,[data-on="0"].slot{display:none!important}
+.news{animation:news .24s cubic-bezier(.16,1,.3,1)}
+.news[data-kind=t]{background:#fff;color:#00162b}
+.news[data-kind=b]{background:#1b6aee;color:#fff}
+.news[data-kind=r]{background:#db0a40;color:#fff}
+.news[data-kind=n]{background:#00162b;color:#fff}
+.count{background:#00162b;color:#fff;transform:skewX(-12.5deg)}
+.count span{transform:skewX(12.5deg)}
+.count[data-go="1"]{background:#ffcc00;color:#000f1e}
+.count[data-odd="0"]{animation:stampA .26s cubic-bezier(.16,1,.3,1)}
+.count[data-odd="1"]{animation:stampB .26s cubic-bezier(.16,1,.3,1)}
+.flash{opacity:0;transition:opacity .25s}
+.flash[data-on="1"]{opacity:1;transition:none}
+@keyframes hot{from{background:#db0a40;color:#fff}to{background:#fff;color:#db0a40}}
+@keyframes panel{from{translate:-110% 0}}
+@keyframes sheet{from{translate:0 100%}}
+@keyframes stampA{from{opacity:0;scale:1.35}}
+@keyframes stampB{from{opacity:0;scale:1.35}}
+@keyframes news{from{translate:-110% 0}}
+@keyframes sweep{from{translate:-130% 0}to{translate:130% 0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+[lang=ar] :is(.sheet,.result){direction:rtl}
+[lang=ar] .result>dl{margin-right:14px!important}
+[lang=ar] .result>:last-child{margin-right:34px}
+.sound[aria-pressed=true] .off,.sound[aria-pressed=false] .on{display:none}
+/* Intro: what is loaded (--p, 0 to 1) is the pressure in the can. Only transforms move, so it stays smooth while the page is busy. */
+.intro{--w:100vw;--h:100vh;--u:min(calc(var(--w)/700),calc(var(--h)/360));--p:0;--shake:.7;--beat:.42s;--leak:0;--safe:max(env(safe-area-inset-left,0px),env(safe-area-inset-right,0px));position:absolute;inset:0;overflow:hidden;background:#00162b;color:#fff;font:italic 900 15px/1 Archivo,sans-serif;pointer-events:none}
+.intro[data-now="2"]{--shake:1.2;--beat:.3s}
+.intro[data-now="3"]{--shake:1.8;--beat:.23s}
+.intro[data-now="4"]{--shake:2.4;--beat:.18s;--leak:.13}
+.intro[data-now="5"]{--shake:3;--beat:.14s;--leak:.2}
+.intro[data-now="8"]{--shake:3.8;--beat:.1s;--leak:.3}
+.intro .lay{position:absolute;left:0;top:0;width:var(--w);height:var(--h)}
+.intro .lay :is(i,img,b),.can,.shaken,.press,.foam{position:absolute}
+.rise{top:0;height:100%;left:calc(50% + var(--h)*var(--x));width:calc(var(--h)*var(--wide));transform:skewX(-12.5deg) translateY(calc(101% - 101%*min(1,max(0,(var(--p) - var(--late))/.62))));transition:transform .5s ease-out}
+.blue{--x:-.29;--wide:.26;--late:0;background:#1b6aee}
+.red{--x:.01;--wide:.15;--late:.18;background:#db0a40}
+.yellow{--x:.2;--wide:.07;--late:.36;background:#ffcc00}
+.word{top:47%;margin-top:-.5em;font-size:calc((var(--w)/2 - var(--h)*.27 - 14px - var(--safe))/4.6);font-stretch:125%;letter-spacing:-.02em;animation:slam .45s cubic-bezier(.2,.9,.2,1) both}
+.word span{display:block;animation:knock var(--beat) ease-in-out infinite alternate}
+.shake{--way:-1;right:calc(50% + var(--h)*.27)}
+.well{--way:1;left:calc(50% + var(--h)*.3)}
+.can{left:50%;top:50%;width:var(--h);height:var(--h);margin:calc(var(--h)/-2)}
+.shaken{inset:0;animation:shake var(--beat) ease-in-out infinite alternate}
+.can img{width:100%;height:100%}
+.can .spray{left:-8.7%;top:-39.4%;width:133.2%;height:78.3%;transform-origin:49% 66%;transform:scale(var(--leak));transition:transform .2s}
+.press{left:50%;bottom:calc(var(--u)*13);width:calc(var(--u)*330);height:calc(var(--u)*34);margin-left:calc(var(--u)*-165);display:flex;gap:calc(var(--u)*7);transform:skewX(-12.5deg);font-size:calc(var(--u)*15);font-stretch:62%}
+.tube{position:relative;flex:1;display:flex;border:calc(var(--u)*4) solid #fff;background:#e3e7eb;color:#00162b;overflow:hidden}
+.tube i{inset:0;background:#ffcc00;transform:translateX(calc(var(--p)*100% - 100%));transition:transform .5s ease-out}
+.tube span{position:relative;flex:20;display:grid;place-items:center;border-right:2px solid rgba(0,22,43,.55)}
+.tube .x8{flex:30;border:0;background:#5c0a24;color:#fff}
+.intro[data-now="8"] .x8{background:#db0a40}
+.intro .press>b{position:static;width:calc(var(--u)*56);background:#0a2c54;display:grid;place-items:center;font-size:calc(var(--u)*19);font-variant-numeric:tabular-nums}
+.foam{--edge:calc(var(--w)*.2453);will-change:transform;left:0;right:0;top:-8%;height:116%;background:#ebf5f9;transform:translateY(calc(-100% - var(--edge)))}
+.foam img{left:0;bottom:calc(100% - var(--edge)*.55);width:100%;height:var(--edge)}
+.foam .low{bottom:auto;top:calc(100% - var(--edge)*.55);transform:scaleY(-1)}
+.intro.burst .shaken{animation:none;transform:translateY(calc(var(--h)*.02)) scale(1.05)}
+.intro.burst .spray{transform:scale(2.5);transition:transform .3s cubic-bezier(.1,.75,.3,1)}
+.intro.burst .word{animation:blown .32s .06s cubic-bezier(.5,0,.9,.6) both}
+.intro.burst .foam{transform:none;transition:transform .36s .06s cubic-bezier(.4,.2,.6,1)}
+.intro.over{z-index:1;background:none}
+.intro.over .lay>:not(.foam){visibility:hidden}
+.intro.over .foam{transform:translateY(calc(100% + var(--edge)));transition:transform .65s cubic-bezier(.35,.1,.75,.7)}
+.intro.failed .lay>:not(.can){display:none}
+.intro.failed .can{left:70%}
+.intro.failed .shaken{animation:none}
+@keyframes slam{from{transform:translateX(calc(var(--way)*var(--w)*.6))}}
+@keyframes blown{to{transform:translateX(calc(var(--way)*var(--w)*.6))}}
+@keyframes knock{to{transform:translateX(calc(var(--way)*var(--shake)*var(--h)*.0045)) rotate(calc(var(--way)*var(--shake)*.2deg))}}
+@keyframes shake{from{transform:translate(calc(var(--shake)*var(--h)*-.0022),calc(var(--shake)*var(--h)*.01)) rotate(calc(var(--shake)*-.8deg))}to{transform:translate(calc(var(--shake)*var(--h)*.0022),calc(var(--shake)*var(--h)*-.01)) rotate(calc(var(--shake)*.8deg))}}
+@media (orientation:portrait){.intro{--w:100vh;--h:100vw;--safe:max(env(safe-area-inset-top,0px),env(safe-area-inset-bottom,0px))}.intro .lay{transform:translateX(100vw) rotate(90deg);transform-origin:0 0}}
+@media (prefers-reduced-motion:reduce){.spray,.foam{display:none}}
+</style>
+</head>
+<body>
+<div class="intro" hidden data-now="1" role="progressbar" aria-label="Shake Well" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+<div class="lay">
+<i class="rise blue"></i><i class="rise red"></i><i class="rise yellow"></i>
+<b class="word shake"><span>SHAKE</span></b><b class="word well"><span>WELL</span></b>
+<div class="can"><div class="shaken"><img src="start.webp" alt=""><img class="spray" src="spray.webp" alt=""></div></div>
+<div class="press"><div class="tube"><i></i><span>x1</span><span>x2</span><span>x3</span><span>x4</span><span>x5</span><span class="x8">x8</span></div><b>0 %</b></div>
+<div class="foam"><img src="foam.webp" alt=""><img class="low" src="foam.webp" alt=""></div>
+</div>
+</div>
+<template id="game">
+<div ref="{{ box }}" style="position: relative; height: 100vh; overflow: hidden; color: #fff; font: 500 15px/1.35 Figtree, Arabic, 'Segoe UI', system-ui, sans-serif; font-variant-numeric: tabular-nums; touch-action: none; user-select: none; -webkit-user-select: none">
+<i ref="{{ edges }}" aria-hidden="true" style="position: fixed; left: 0; top: 0; width: env(safe-area-inset-left, 0px); height: env(safe-area-inset-top, 0px); padding: 0 env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) 0; visibility: hidden; pointer-events: none"></i>
+<div style="position: absolute; left: 0; top: 0; width: {{ w }}px; height: {{ h }}px; overflow: hidden; transform-origin: 0 0; transform: {{ turn }}">
+
+<canvas ref="{{ field }}" role="img" aria-label="{{ fieldText }}" onPointerDown="{{ down }}" onPointerMove="{{ move }}" onPointerUp="{{ up }}" onPointerCancel="{{ up }}" onContextMenu="{{ quiet }}" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; display: block; touch-action: none; visibility: {{ fieldShown }}"></canvas>
+
+<sc-if value="{{ isRun }}">
+<div aria-hidden="{{ rehearse }}" style="position: absolute; inset: 0; pointer-events: none; opacity: {{ seen }}">
+<div style="position: absolute; top: 0; bottom: 0; left: {{ safeL }}px; right: {{ safeR }}px">
+<div style="position: absolute; left: 20px; top: 12px; display: flex; transform: skewX(-12.5deg)">
+<div style="width: 120px; height: 40px; padding: 0 12px; box-sizing: border-box; background: #00162b; display: grid; align-items: center; justify-items: end; contain: strict"><b ref="{{ at.score }}" style="font: italic 900 31px/1 Archivo, Arabic, sans-serif; font-stretch: 62%; font-variant-numeric: tabular-nums; padding-top: 4px">{{ hud.score }}</b></div>
+<div ref="{{ at.heat }}" class="mult" data-heat="{{ hud.heat }}" style="width: 48px; height: 40px; display: grid; place-items: center; contain: strict"><b ref="{{ at.mult }}" style="font: italic 900 27px/1 Archivo, Arabic, sans-serif; font-stretch: 62%; padding-top: 3px">{{ hud.mult }}</b></div>
+</div>
+<div style="position: absolute; left: 11px; top: 52px; width: 68px; height: 27px; padding: 0 12px; box-sizing: border-box; background: #0a2c54; display: flex; align-items: center; contain: strict; transform: skewX(-12.5deg)"><span style="display: flex; align-items: center; gap: 5px; transform: skewX(12.5deg)"><svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true" style="width: 16px; height: 16px; color: #ffcc00"><path d="M8.3 1h7.4v1.7L17 5.4v14.2L15.7 23H8.3L7 19.6V5.4l1.3-2.7zm5 4.6L9.7 19.8h1.7L15 5.6z"></path></svg><b ref="{{ at.cans }}" style="font: italic 900 18px/1 Archivo, Arabic, sans-serif; font-stretch: 62%; font-variant-numeric: tabular-nums">{{ hud.cans }}</b></span></div>
+<div style="position: absolute; left: 50%; top: 12px; width: 262px; height: 35px; margin-left: -131px; background: #00162b; contain: strict; transform: skewX(-12.5deg)"><div style="height: 35px; display: flex; align-items: center; gap: 10px; padding: 0 14px"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="width: 21px; height: 21px; flex: none; color: #a9b9ce; transform: skewX(12.5deg)"><path d="M1.6 7.4 22.4 19v3H1.6zM10.5 2.6 18.2 7l.9-2.6L22.4 13l-9 1 1.4-2.8-6-3.4z"></path></svg><span style="position: relative; flex: 1; height: 6px; overflow: hidden; background: #234a7a"><i ref="{{ at.way }}" style="position: absolute; inset: 0; background: #ffcc00; transform: {{ hud.way }}"></i></span><b ref="{{ at.far }}" style="width: 66px; text-align: right; font-weight: 700; transform: skewX(12.5deg)">{{ hud.far }}</b></div></div>
+<button class="lip" aria-label="{{ t.pause }}" onClick="{{ pause }}" style="--lip: #e3e7eb; position: absolute; right: 16px; top: 10px; width: 56px; height: 46px; background: #fff; color: #00162b; display: grid; place-items: center; pointer-events: auto; transform: skewX(-12.5deg)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="width: 22px; height: 22px; transform: skewX(12.5deg)"><path d="M8.3 3h4.8L8.6 21H3.8zM16.2 3H21l-4.5 18h-4.8z"></path></svg></button>
+<div aria-live="polite" style="position: absolute; left: -10px; top: 90px; display: grid; justify-items: start; gap: 4px">
+<sc-for list="{{ slots }}" as="n">
+<div ref="{{ n.box }}" class="news slot" data-on="{{ n.on }}" data-kind="{{ n.kind }}" style="padding: 4px 14px 4px 24px; font: italic 900 19px/1.1 Archivo, Arabic, sans-serif; font-stretch: 62%; transform: skewX(-12.5deg)"><span ref="{{ n.word }}" style="display: inline-block; transform: skewX(12.5deg)">{{ n.text }}</span></div>
+</sc-for>
+</div>
+<div ref="{{ at.hintBox }}" class="slot" data-on="{{ hud.coachOn }}" style="position: absolute; left: 0; right: 0; top: 62px; display: flex; justify-content: center"><div style="padding: 9px 20px; background: #00162b; box-shadow: inset 0 -3px 0 #ffcc00; font-size: 17px; font-weight: 700; transform: skewX(-12.5deg)"><span ref="{{ at.hint }}" style="display: inline-block; transform: skewX(12.5deg)">{{ hud.coach }}</span></div></div>
+<div ref="{{ at.countBox }}" class="slot" data-on="0" style="position: absolute; left: 0; right: 0; top: 74px; display: flex; justify-content: center"><div ref="{{ at.count }}" class="count" data-odd="0" data-go="0" style="width: 150px; height: 104px; display: grid; place-items: center; will-change: transform"><span ref="{{ at.countText }}" style="font: italic 900 92px/1 Archivo, Arabic, sans-serif; font-stretch: 125%; letter-spacing: -.03em">3</span></div></div>
+
+<div ref="{{ at.pad }}" class="pad" aria-hidden="true" data-on="{{ hud.pad }}" style="position: absolute; left: 24px; bottom: 14px; width: 146px; height: 74px; background: rgba(0,22,43,.86); display: flex; align-items: center; justify-content: space-between; padding: 0 16px; box-sizing: border-box; transform: skewX(-12.5deg)"><svg viewBox="0 0 24 24" fill="currentColor" style="width: 22px; height: 22px"><path d="M13.9 3h5.3l-8.8 9 4.8 9H9.9L5 12z"></path></svg><i ref="{{ at.stick }}" style="width: 32px; height: 15px; background: #1b6aee; transform: {{ hud.stick }}"></i><svg viewBox="0 0 24 24" fill="currentColor" style="width: 22px; height: 22px"><path d="M8.8 3h5.3L19 12l-9 9H4.8l8.8-9z"></path></svg></div>
+<div style="position: absolute; left: 190px; right: 134px; bottom: 14px; height: 36px; display: flex; justify-content: center; gap: 7px; transform: skewX(-12.5deg)">
+<div ref="{{ at.dents }}" class="dents" role="img" aria-label="{{ t.dentsLabel }}" data-n="{{ hud.dents }}" style="flex: none; width: 74px; background: #00162b; display: flex; align-items: center; justify-content: space-evenly; padding: 0 5px; box-sizing: border-box"><svg class="good g1" viewBox="0 0 24 24" fill="#fff" fill-rule="evenodd" style="width: 19px; height: 23px; transform: skewX(12.5deg)"><path d="M8.3 1h7.4v1.7L17 5.4v14.2L15.7 23H8.3L7 19.6V5.4l1.3-2.7zm5 4.6L9.7 19.8h1.7L15 5.6z"></path></svg><svg class="bad b1" viewBox="0 0 24 24" fill="#ff4d78" style="width: 19px; height: 23px; transform: skewX(12.5deg)"><path d="M5.4 9 17 5.3l.8 2.2-1.1 1.7 2.9 2.4-3.2 2.1 3 2.8-3.1 1.7.7 2.4-.6 2.4H7l-.7-2.3 1-2.1-3.6-1.6 3.7-2.7-3.5-2.3 2.7-1.7z"></path></svg><svg class="good g2" viewBox="0 0 24 24" fill="#fff" fill-rule="evenodd" style="width: 19px; height: 23px; transform: skewX(12.5deg)"><path d="M8.3 1h7.4v1.7L17 5.4v14.2L15.7 23H8.3L7 19.6V5.4l1.3-2.7zm5 4.6L9.7 19.8h1.7L15 5.6z"></path></svg><svg class="bad b2" viewBox="0 0 24 24" fill="#ff4d78" style="width: 19px; height: 23px; transform: skewX(12.5deg)"><path d="M5.4 9 17 5.3l.8 2.2-1.1 1.7 2.9 2.4-3.2 2.1 3 2.8-3.1 1.7.7 2.4-.6 2.4H7l-.7-2.3 1-2.1-3.6-1.6 3.7-2.7-3.5-2.3 2.7-1.7z"></path></svg><svg class="good g3" viewBox="0 0 24 24" fill="#fff" fill-rule="evenodd" style="width: 19px; height: 23px; transform: skewX(12.5deg)"><path d="M8.3 1h7.4v1.7L17 5.4v14.2L15.7 23H8.3L7 19.6V5.4l1.3-2.7zm5 4.6L9.7 19.8h1.7L15 5.6z"></path></svg><svg class="bad b3" viewBox="0 0 24 24" fill="#ff4d78" style="width: 19px; height: 23px; transform: skewX(12.5deg)"><path d="M5.4 9 17 5.3l.8 2.2-1.1 1.7 2.9 2.4-3.2 2.1 3 2.8-3.1 1.7.7 2.4-.6 2.4H7l-.7-2.3 1-2.1-3.6-1.6 3.7-2.7-3.5-2.3 2.7-1.7z"></path></svg></div>
+<div role="img" aria-label="{{ t.gaugeLabel }}" style="position: relative; flex: 1; max-width: 340px; background: #fff; padding: 4px; box-sizing: border-box">
+<div ref="{{ at.gauge }}" class="gauge" data-now="{{ hud.now }}" style="position: relative; height: 28px; display: flex; overflow: hidden; background: #e3e7eb; color: #00162b; font: italic 900 15px/1 Archivo, Arabic, sans-serif; font-stretch: 62%; contain: strict">
+<i ref="{{ at.level }}" style="position: absolute; inset: 0; background: #ffcc00; transform: {{ hud.level }}"></i>
+<span class="x1" style="position: relative; flex: 20; display: grid; place-items: center">x1</span><span class="x2" style="position: relative; flex: 20; display: grid; place-items: center; box-shadow: inset 2px 0 0 rgba(0,22,43,.55)">x2</span><span class="x3" style="position: relative; flex: 20; display: grid; place-items: center; box-shadow: inset 2px 0 0 rgba(0,22,43,.55)">x3</span><span class="x4" style="position: relative; flex: 20; display: grid; place-items: center; box-shadow: inset 2px 0 0 rgba(0,22,43,.55)">x4</span><span class="x5" style="position: relative; flex: 20; display: grid; place-items: center; box-shadow: inset 2px 0 0 rgba(0,22,43,.55)">x5</span><span class="x8" style="position: relative; flex: 30; display: grid; place-items: center">x8</span>
+</div></div>
+<div style="flex: none; width: 54px; background: #00162b; display: grid; align-content: center; justify-items: center; contain: strict"><b ref="{{ at.speed }}" style="font: italic 900 20px/.9 Archivo, Arabic, sans-serif; font-stretch: 62%; font-variant-numeric: tabular-nums">{{ hud.speed }}</b><span style="font-size: 12px; line-height: 1; font-weight: 600; color: #a9b9ce">{{ t.kmh }}</span></div>
+</div>
+<div style="position: absolute; right: 16px; bottom: 14px; display: grid; gap: 8px">
+<button ref="{{ at.pop }}" class="lip pop" data-state="{{ hud.pop }}" onPointerDown="{{ pop }}" onClick="{{ popKey }}" aria-label="{{ t.popTab }}" style="width: 94px; height: 76px; margin-left: 0; pointer-events: auto; touch-action: none; transform: skewX(-12.5deg)"><span style="display: grid; justify-items: center; gap: 3px; transform: skewX(12.5deg)"><svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true" style="width: 28px; height: 28px"><path d="M9 1.8h6c2.1 0 3.4 1.5 3.4 3.6v7.8c0 2.3-1.1 3.9-3 4.5l-.8 4.5H9.4l-.8-4.5c-1.9-.6-3-2.2-3-4.5V5.4c0-2.1 1.3-3.6 3.4-3.6zm.9 3.4c-.6 0-1 .4-1 1v3.6c0 .6.4 1 1 1h4.2c.6 0 1-.4 1-1V6.2c0-.6-.4-1-1-1zM12 13a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8z"></path></svg><b style="font: italic 900 23px/1 Archivo, Arabic, sans-serif; font-stretch: 62%">{{ t.pop }}</b></span></button>
+<button ref="{{ at.jump }}" class="lip jump" data-air="{{ hud.air }}" onPointerDown="{{ down }}" onPointerMove="{{ move }}" onPointerUp="{{ up }}" onPointerCancel="{{ up }}" aria-label="{{ t.jumpLabel }}" style="--lip: #e3e7eb; width: 94px; height: 76px; background: #fff; color: #00162b; pointer-events: auto; touch-action: none; transform: skewX(-12.5deg)"><span class="hop" style="display: grid; justify-items: center; gap: 3px; transform: skewX(12.5deg)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="width: 28px; height: 28px"><path d="M12.4 1.6 20 9.8h-4.8L14 15H8.6l1.2-5.2H4.6zM4.4 17.8h16l-1 4h-16z"></path></svg><b style="font: italic 900 23px/1 Archivo, Arabic, sans-serif; font-stretch: 62%">{{ t.jump }}</b></span><span class="fly" style="display: grid; justify-items: center; gap: 3px; transform: skewX(12.5deg)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="width: 28px; height: 28px"><path d="M12 9C9 4.8 5.4 3.4.8 3.6c.5 2.1 1.4 3.6 3 4.6-.8.2-1.3.2-2.1.1.8 2 2 3.2 3.8 3.7-.6.3-1 .4-1.7.4 1.7 3 4.6 3.6 8.2 1.7 3.6 1.9 6.5 1.3 8.2-1.7-.7 0-1.1-.1-1.7-.4 1.8-.5 3-1.7 3.8-3.7-.8.1-1.3.1-2.1-.1 1.6-1 2.5-2.5 3-4.6C18.6 3.4 15 4.8 12 9zM10.2 16.4h4.4l-1 4.6H9.2z"></path></svg><b style="font: italic 900 23px/1 Archivo, Arabic, sans-serif; font-stretch: 62%">{{ t.glide }}</b></span></button>
+</div>
+</div>
+<i ref="{{ at.flash }}" class="flash" data-on="0" aria-hidden="true" style="position: absolute; inset: 0; box-shadow: inset 0 0 0 9px #db0a40"></i>
+</div>
+</sc-if>
+
+<sc-if value="{{ isTitle }}">
+<div style="position: absolute; top: 0; bottom: 0; left: {{ safeL }}px; right: {{ safeR }}px">
+<button class="turn" aria-label="{{ turnLabel }}" onPointerDown="{{ grab }}" onPointerMove="{{ drag }}" onPointerUp="{{ drop }}" onPointerCancel="{{ drop }}" onClick="{{ look }}" style="position: absolute; left: 292px; right: 0; top: 0; bottom: 70px; cursor: grab; touch-action: none; outline-offset: -6px"></button>
+<button class="lip" aria-label="{{ t.exit }}" onClick="{{ exit }}" style="--lip: #e3e7eb; right: 16px; position: absolute; top: 10px; width: 56px; height: 46px; background: #fff; color: #00162b; display: grid; place-items: center; pointer-events: auto; transform: skewX(-12.5deg)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="width: 22px; height: 22px; transform: skewX(12.5deg)"><path d="M5.4 3h4.9l2.8 5.6L18.6 3h4.6l-8 8.5L19.8 21h-4.9l-3.2-6.1L6 21H1.2l8.4-9z"></path></svg></button>
+<button class="lip sound" aria-label="{{ soundLabel }}" aria-pressed="{{ sound }}" onClick="{{ toggleSound }}" style="--lip: #e3e7eb; right: 82px; position: absolute; top: 10px; width: 56px; height: 46px; background: #fff; color: #00162b; display: grid; place-items: center; pointer-events: auto; transform: skewX(-12.5deg)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="width: 22px; height: 22px; transform: skewX(12.5deg)"><path d="M3 9h4l5.5-4.5v15L7 15H3z"></path><path class="on" d="M14.5 8.2c1.6.8 2.5 2.1 2.5 3.8s-.9 3-2.5 3.8zM16.8 4.2c3 1.5 4.7 4.3 4.7 7.8s-1.700 6.300-4.700 7.800l-.8-2c2.100-1.200 3.200-3.200 3.200-5.800s-1.100-4.600-3.200-5.800z"></path><path class="off" d="M16.400 8 18.700 10.300 21 8l1.700 1.700L20.400 12l2.300 2.300L21 16l-2.300-2.300L16.400 16l-1.700-1.700L17 12l-2.300-2.300z"></path></svg></button>
+<div style="position: absolute; left: -180px; top: 0; bottom: 0; width: 472px; background: #00162b; transform: skewX(-12.5deg)"><i aria-hidden="true" style="position: absolute; top: 0; bottom: 0; right: -7px; width: 7px; background: #21337e"></i><i aria-hidden="true" style="position: absolute; top: 0; bottom: 0; right: -11px; width: 4px; background: #db0a40"></i></div>
+<div style="position: absolute; left: 20px; top: 0; bottom: 0; width: 250px; display: flex; flex-direction: column; justify-content: center; gap: 15px; pointer-events: none">
+<h1 aria-label="Shake Well" style="margin: 0 0 6px 28px; width: 205px; font: italic 900 45px/.82 Archivo, Arabic, 'Arial Black', sans-serif; font-stretch: 125%; letter-spacing: -.02em">
+<span aria-hidden="true" style="display: block; white-space: nowrap">SHAKE</span>
+<span aria-hidden="true" style="display: flex; align-items: baseline; gap: .1em; white-space: nowrap">WELL<span style="flex: 1; display: flex; gap: .06em; height: .69em; transform: skewX(-12.5deg)"><i style="flex: 6; background: #1b6aee"></i><i style="flex: 3; background: #db0a40"></i><i style="flex: 1.4; background: #ffcc00"></i></span></span>
+</h1>
+<div aria-live="polite" style="margin-left: 15px; display: grid; gap: 1px">
+<strong style="font: italic 900 22px/27px Archivo, Arabic, sans-serif; font-stretch: 125%; letter-spacing: -.02em; white-space: nowrap">{{ can.name }}</strong>
+<span style="font-weight: 700">{{ can.taste }}</span>
+<span style="font-size: 13px; color: #a9b9ce">{{ can.line }}</span>
+</div>
+<div style="display: grid; gap: 12px; pointer-events: auto">
+<button class="lip" onClick="{{ play }}" style="--lip: #d9a800; margin-left: 9px; width: 232px; height: 62px; background: #ffcc00; color: #000f1e; transform: skewX(-12.5deg)"><span style="display: flex; align-items: center; justify-content: center; gap: 12px; transform: skewX(12.5deg)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="width: 26px; height: 26px"><path d="M8.2 2.8 21.6 12 3.6 21.2z"></path></svg><span style="display: grid; text-align: left"><b style="font: italic 900 32px/.9 Archivo, Arabic, sans-serif; font-stretch: 62%">{{ t.play }}</b><span style="font-size: 13px; font-weight: 700; white-space: nowrap">{{ playLine }}</span></span></span></button>
+<div style="display: flex; gap: 10px; width: 222px">
+<button class="lip" onClick="{{ openModes }}" style="--lip: #e3e7eb; flex: 1; height: 48px; background: #fff; color: #00162b; transform: skewX(-12.5deg)"><b style="display: inline-block; font: italic 900 20px/1 Archivo, Arabic, sans-serif; font-stretch: 62%; transform: skewX(12.5deg)">{{ t.modes }}</b></button>
+<button class="lip" onClick="{{ openHow }}" style="--lip: #e3e7eb; flex: 1; height: 48px; background: #fff; color: #00162b; transform: skewX(-12.5deg)"><b style="display: inline-block; font: italic 900 20px/1 Archivo, Arabic, sans-serif; font-stretch: 62%; transform: skewX(12.5deg)">{{ t.howTo }}</b></button>
+</div>
+</div>
+</div>
+<div style="position: absolute; left: 292px; right: 0; bottom: 14px; display: flex; align-items: center; justify-content: center; gap: 14px; pointer-events: none">
+<button aria-label="{{ t.prevCan }}" onClick="{{ prev }}" style="width: 56px; height: 46px; display: grid; place-items: center; background: #00162b; pointer-events: auto; transform: skewX(-12.5deg)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="width: 24px; height: 24px"><path d="M13.9 3h5.3l-8.8 9 4.8 9H9.9L5 12z"></path></svg></button>
+<span style="min-width: 122px; height: 30px; display: grid; place-items: center; background: #00162b; font-size: 13px; font-weight: 600; transform: skewX(-12.5deg)"><span style="transform: skewX(12.5deg)">{{ hint }}</span></span>
+<button aria-label="{{ t.nextCan }}" onClick="{{ next }}" style="width: 56px; height: 46px; display: grid; place-items: center; background: #00162b; pointer-events: auto; transform: skewX(-12.5deg)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="width: 24px; height: 24px"><path d="M8.8 3h5.3L19 12l-9 9H4.8l8.8-9z"></path></svg></button>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isPaused }}">
+<section aria-label="{{ t.paused }}" style="position: absolute; top: 0; bottom: 0; left: {{ safeL }}px; right: {{ safeR }}px">
+<div style="position: absolute; inset: 0; animation: panel .4s cubic-bezier(.16,1,.3,1)">
+<div style="position: absolute; left: -180px; top: 0; bottom: 0; width: 472px; background: #00162b; transform: skewX(-12.5deg)"><i aria-hidden="true" style="position: absolute; top: 0; bottom: 0; right: -7px; width: 7px; background: #21337e"></i><i aria-hidden="true" style="position: absolute; top: 0; bottom: 0; right: -11px; width: 4px; background: #db0a40"></i></div>
+<div style="position: absolute; left: 20px; top: 0; bottom: 0; width: 250px; display: flex; flex-direction: column; justify-content: center; gap: 14px">
+<h2 style="margin: 0 0 0 26px; font: italic 900 36px/1 Archivo, Arabic, sans-serif; font-stretch: 125%; letter-spacing: -.02em">{{ t.paused }}</h2>
+<p style="margin: -6px 0 8px 20px; color: #a9b9ce">{{ t.pausedText }}</p>
+<button class="lip" ref="{{ focusMe }}" onClick="{{ resume }}" style="--lip: #d9a800; margin-left: 11px; width: 232px; height: 62px; background: #ffcc00; color: #000f1e; transform: skewX(-12.5deg)"><b style="display: inline-block; font: italic 900 32px/1 Archivo, Arabic, sans-serif; font-stretch: 62%; transform: skewX(12.5deg)">{{ t.resume }}</b></button>
+<div style="display: flex; gap: 10px; width: 226px">
+<button onClick="{{ again }}" style="flex: 1; height: 50px; background: #0a2c54; transform: skewX(-12.5deg)"><b style="display: inline-block; font: italic 900 21px/1 Archivo, Arabic, sans-serif; font-stretch: 62%; transform: skewX(12.5deg)">{{ t.restart }}</b></button>
+<button onClick="{{ menu }}" style="flex: 1; height: 50px; background: #0a2c54; transform: skewX(-12.5deg)"><b style="display: inline-block; font: italic 900 21px/1 Archivo, Arabic, sans-serif; font-stretch: 62%; transform: skewX(12.5deg)">{{ t.menu }}</b></button>
+</div>
+</div>
+</div>
+</section>
+</sc-if>
+
+<sc-if value="{{ isOver }}">
+<section aria-label="{{ t.result }}" style="position: absolute; top: 0; bottom: 0; left: {{ safeL }}px; right: {{ safeR }}px">
+<div style="position: absolute; inset: 0; animation: panel .5s cubic-bezier(.16,1,.3,1)">
+<div style="position: absolute; left: -180px; top: 0; bottom: 0; width: 584px; background: #00162b; transform: skewX(-12.5deg)"><i aria-hidden="true" style="position: absolute; top: 0; bottom: 0; right: -7px; width: 7px; background: #21337e"></i><i aria-hidden="true" style="position: absolute; top: 0; bottom: 0; right: -11px; width: 4px; background: #db0a40"></i></div>
+<div class="result" style="position: absolute; left: 22px; top: 0; bottom: 0; width: 370px; display: flex; flex-direction: column; justify-content: center; gap: 12px">
+<div style="margin-left: 26px"><h2 style="margin: 0; display: flex; align-items: center; gap: 12px; font: italic 900 32px/1 Archivo, Arabic, sans-serif; font-stretch: 125%; letter-spacing: -.02em">{{ over.title }}<sc-if value="{{ over.best }}"><span style="padding: 5px 11px; background: #ffcc00; color: #000f1e; font: 800 13px/1 Figtree, Arabic, sans-serif; letter-spacing: 0; transform: skewX(-12.5deg)">{{ t.newBest }}</span></sc-if></h2>
+<p style="margin: 6px 0 0; color: #a9b9ce">{{ over.line }}</p></div>
+<div style="margin-left: 18px; display: flex; align-items: center; gap: 12px; min-height: 66px">
+<sc-if value="{{ over.medal }}"><svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" role="img" aria-label="{{ over.medalName }}" style="width: 60px; height: 60px; color: {{ over.medal }}"><path d="M12 1.2a10.8 10.8 0 1 1 0 21.6 10.8 10.8 0 0 1 0-21.6zm0 2.3a8.5 8.5 0 1 0 0 17 8.5 8.5 0 0 0 0-17zM10.2 5.6h3.6c1.2 0 1.9.8 1.9 2V12c0 1.3-.6 2.2-1.7 2.6l-.4 3.2h-3.2L10 14.6c-1.1-.4-1.7-1.3-1.7-2.6V7.6c0-1.2.7-2 1.9-2zm.4 2.1v2.5h2.8V7.7zM12 11.6a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2z"></path></svg></sc-if>
+<strong style="font: italic 900 72px/.9 Archivo, Arabic, sans-serif; font-stretch: 62%">{{ over.big }}</strong>
+</div>
+<dl style="margin: 0 0 6px 12px; width: 330px; display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 6px">
+<sc-for list="{{ over.facts }}" as="f"><div style="display: grid; gap: 2px"><dt style="font-size: 13px; font-weight: 600; color: #a9b9ce">{{ f.name }}</dt><dd style="margin: 0; font: italic 900 24px/1 Archivo, Arabic, sans-serif; font-stretch: 62%">{{ f.value }}</dd></div></sc-for>
+</dl>
+<div style="display: flex; gap: 12px; width: 336px">
+<button class="lip" ref="{{ focusMe }}" onClick="{{ again }}" style="--lip: #d9a800; flex: 1; height: 62px; margin-left: 5px; background: #ffcc00; color: #000f1e; transform: skewX(-12.5deg)"><b style="display: inline-block; font: italic 900 32px/1 Archivo, Arabic, sans-serif; font-stretch: 62%; transform: skewX(12.5deg)">{{ t.goAgain }}</b></button>
+<button onClick="{{ menu }}" style="width: 104px; height: 62px; background: #0a2c54; transform: skewX(-12.5deg)"><b style="display: inline-block; font: italic 900 23px/1 Archivo, Arabic, sans-serif; font-stretch: 62%; transform: skewX(12.5deg)">{{ t.menu }}</b></button>
+</div>
+</div>
+</div>
+</section>
+</sc-if>
+
+<sc-if value="{{ sheetModes }}">
+<section class="sheet" aria-label="{{ t.modes }}" style="position: absolute; inset: 0; background: #00162b; animation: sheet .45s cubic-bezier(.16,1,.3,1); display: flex; flex-direction: column; gap: 14px; padding: 16px calc(24px + {{ safeR }}px) 20px calc(30px + {{ safeL }}px); box-sizing: border-box">
+<div style="display: flex; align-items: center; justify-content: space-between"><h2 style="margin: 0; font: italic 900 30px/1 Archivo, Arabic, sans-serif; font-stretch: 125%; letter-spacing: -.02em">{{ t.modes }}</h2><button aria-label="{{ t.close }}" onClick="{{ shut }}" style="width: 58px; height: 46px; background: #0a2c54; display: grid; place-items: center; transform: skewX(-12.5deg)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="width: 20px; height: 20px"><path d="M5.4 3h4.9l2.8 5.6L18.6 3h4.6l-8 8.5L19.8 21h-4.9l-3.2-6.1L6 21H1.2l8.4-9z"></path></svg></button></div>
+<div style="flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px">
+<sc-for list="{{ modes }}" as="m">
+<button ref="{{ m.ref }}" aria-pressed="{{ m.on }}" onClick="{{ m.pick }}" style="position: relative; min-height: 0; display: flex; flex-direction: column; text-align: left; overflow: hidden; background: {{ m.back }}; color: {{ m.ink }}; box-shadow: 0 0 0 4px {{ m.edge }}"><span style="position: relative; flex: 1; min-height: 0; display: block; align-self: stretch"><img src="{{ m.pic }}" alt="" draggable="false" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"><span style="position: absolute; left: -6px; bottom: 8px; padding: 4px 12px 4px 16px; background: #00162b; color: #fff; font-size: 13px; line-height: 1.2; font-weight: 700; transform: skewX(-12.5deg)">{{ m.best }}</span></span><span style="display: grid; align-content: start; gap: 4px; height: 122px; padding: 12px 14px 0; box-sizing: border-box"><b style="font: italic 900 25px/1 Archivo, Arabic, sans-serif; font-stretch: 62%">{{ m.name }}</b><span style="font-size: 14px; line-height: 1.3">{{ m.text }}</span></span></button>
+</sc-for>
+</div>
+</section>
+</sc-if>
+
+<sc-if value="{{ sheetHow }}">
+<section class="sheet" aria-label="{{ t.howTo }}" style="position: absolute; inset: 0; background: #00162b; animation: sheet .45s cubic-bezier(.16,1,.3,1); display: flex; flex-direction: column; gap: 12px; padding: 14px calc(24px + {{ safeR }}px) 14px calc(30px + {{ safeL }}px); box-sizing: border-box">
+<div style="display: flex; align-items: center; gap: 14px"><h2 style="margin: 0; flex: 1; font: italic 900 27px/1 Archivo, Arabic, sans-serif; font-stretch: 125%; letter-spacing: -.02em">{{ t.howTo }}</h2><button class="lip" onClick="{{ play }}" style="--lip: #d9a800; width: 128px; height: 46px; background: #ffcc00; color: #000f1e; transform: skewX(-12.5deg)"><b style="display: inline-block; font: italic 900 25px/1 Archivo, Arabic, sans-serif; font-stretch: 62%; transform: skewX(12.5deg)">{{ t.play }}</b></button><button ref="{{ focusMe }}" aria-label="{{ t.close }}" onClick="{{ shut }}" style="width: 58px; height: 46px; background: #0a2c54; display: grid; place-items: center; transform: skewX(-12.5deg)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="width: 20px; height: 20px"><path d="M5.4 3h4.9l2.8 5.6L18.6 3h4.6l-8 8.5L19.8 21h-4.9l-3.2-6.1L6 21H1.2l8.4-9z"></path></svg></button></div>
+<div style="flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px">
+<div style="min-height: 0; display: flex; flex-direction: column; background: #0a2c54; padding: 8px 12px 9px"><span style="position: relative; flex: 1; min-height: 0"><img src="move-steer.webp" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain"></span><b style="font: italic 900 22px/1.15 Archivo, Arabic, sans-serif; font-stretch: 62%">{{ t.steer }}</b><span style="height: 36px; font-size: 13px; line-height: 1.35; color: #c9d4e3">{{ t.steerText }}</span></div>
+<div style="min-height: 0; display: flex; flex-direction: column; background: #0a2c54; padding: 8px 12px 9px"><span style="position: relative; flex: 1; min-height: 0"><img src="move-hop.webp" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain"></span><b style="font: italic 900 22px/1.15 Archivo, Arabic, sans-serif; font-stretch: 62%">{{ t.hop }}</b><span style="height: 36px; font-size: 13px; line-height: 1.35; color: #c9d4e3">{{ t.hopText }}</span></div>
+<div style="min-height: 0; display: flex; flex-direction: column; background: #0a2c54; padding: 8px 12px 9px"><span style="position: relative; flex: 1; min-height: 0"><img src="move-glide.webp" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain"></span><b style="font: italic 900 22px/1.15 Archivo, Arabic, sans-serif; font-stretch: 62%">{{ t.glide }}</b><span style="height: 36px; font-size: 13px; line-height: 1.35; color: #c9d4e3">{{ t.glideText }}</span></div>
+<div style="min-height: 0; display: flex; flex-direction: column; background: #0a2c54; padding: 8px 12px 9px"><span style="position: relative; flex: 1; min-height: 0"><img src="move-roll.webp" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain"></span><b style="font: italic 900 22px/1.15 Archivo, Arabic, sans-serif; font-stretch: 62%">{{ t.roll }}</b><span style="height: 36px; font-size: 13px; line-height: 1.35; color: #c9d4e3">{{ t.rollText }}</span></div>
+</div>
+<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; font-size: 13px; line-height: 1.35">
+<li style="display: grid; grid-template-columns: 54px 1fr; gap: 12px; align-items: center"><span aria-hidden="true" style="height: 26px; display: flex; transform: skewX(-12.5deg); margin-left: 3px"><i style="flex: 3; background: #ffcc00"></i><i style="flex: 1; background: #db0a40"></i></span><span>{{ t.how1 }}</span></li>
+<li style="display: grid; grid-template-columns: 54px 1fr; gap: 12px; align-items: center"><span aria-hidden="true" style="height: 26px; margin-left: 3px; background: #ffcc00; color: #000f1e; display: grid; place-items: center; font: italic 900 18px/1 Archivo, Arabic, sans-serif; font-stretch: 62%; transform: skewX(-12.5deg)">{{ t.pop }}</span><span>{{ t.how2 }}</span></li>
+<li style="display: grid; grid-template-columns: 54px 1fr; gap: 12px; align-items: center"><span aria-hidden="true" style="display: flex; justify-content: space-evenly; color: #ff4d78"><svg viewBox="0 0 24 24" fill="currentColor" style="width: 17px; height: 24px"><path d="M5.4 9 17 5.3l.8 2.2-1.1 1.7 2.9 2.4-3.2 2.1 3 2.8-3.1 1.7.7 2.4-.6 2.4H7l-.7-2.3 1-2.1-3.6-1.6 3.7-2.7-3.5-2.3 2.7-1.7z"></path></svg><svg viewBox="0 0 24 24" fill="currentColor" style="width: 17px; height: 24px"><path d="M5.4 9 17 5.3l.8 2.2-1.1 1.7 2.9 2.4-3.2 2.1 3 2.8-3.1 1.7.7 2.4-.6 2.4H7l-.7-2.3 1-2.1-3.6-1.6 3.7-2.7-3.5-2.3 2.7-1.7z"></path></svg><svg viewBox="0 0 24 24" fill="currentColor" style="width: 17px; height: 24px"><path d="M5.4 9 17 5.3l.8 2.2-1.1 1.7 2.9 2.4-3.2 2.1 3 2.8-3.1 1.7.7 2.4-.6 2.4H7l-.7-2.3 1-2.1-3.6-1.6 3.7-2.7-3.5-2.3 2.7-1.7z"></path></svg></span><span>{{ t.how3 }}</span></li>
+</ul>
+</section>
+</sc-if>
+
+<sc-if value="{{ wipe }}">
+<div aria-hidden="true" style="position: absolute; inset: 0; overflow: hidden; pointer-events: none; opacity: {{ seen }}">
+<i style="position: absolute; left: -90px; right: -90px; top: 0; bottom: 0; background: #db0a40; transform: skewX(-12.5deg); animation: sweep .72s cubic-bezier(.45,0,.55,1) both"></i>
+<i style="position: absolute; left: -90px; right: -90px; top: 0; bottom: 0; background: #e3e7eb; transform: skewX(-12.5deg); animation: sweep .72s .05s cubic-bezier(.45,0,.55,1) both"></i>
+<i style="position: absolute; left: -90px; right: -90px; top: 0; bottom: 0; background: #21337e; transform: skewX(-12.5deg); animation: sweep .72s .1s cubic-bezier(.45,0,.55,1) both"></i>
+</div>
+</sc-if>
+</div>
+</div>
+</template>
+<script>
+// First the can, at the place where the app showed it; then the large files
+const intro = document.querySelector('.intro');
+intro
+  .querySelector('img')
+  .decode()
+  .finally(() => {
+    intro.hidden = false;
+    requestAnimationFrame(() =>
+      setTimeout(() => {
+        for (const src of ['rules.js', 'stage.js', 'game.js'])
+          document.body.append(
+            Object.assign(document.createElement('script'), { src, async: false }),
+          );
+      }),
+    );
+  });
+</script>
+</body>
+</html>

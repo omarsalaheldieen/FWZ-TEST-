@@ -1,0 +1,2088 @@
+{
+  "@@locale": "en",
+
+  "appTitle": "FWZ",
+  "welcomeText": "Mora",
+
+  "changeLanguage": "Change Language",
+  "changeTheme": "Change Theme",
+
+  "continueText": "Continue",
+  "onboardingDescription": "Welcome to FWZ",
+
+  "onboardingTitle1": "EVERY EVENT.\nONE APP.",
+  "onboardingDesc1": "Esports nights, festivals and pro tournaments — all hosted on FWZ.",
+
+  "onboardingTitle2": "BUY IT.\nCLAIM IT.",
+  "onboardingDesc2": "Grab a ticket in seconds or claim yours with an invite code. Scan your QR at the gate.",
+
+  "onboardingTitle3": "PLAY.\nWIN BIG.",
+  "onboardingDesc3": "Join tournaments, activations and raffles — climb the live leaderboard.",
+
+  "back": "Back",
+  "next": "Next",
+  "skip": "Skip",
+
+  "signUpForFree": "Sign Up For Free.",
+  "createAccount": "Create Account",
+  "welcomeBack": "Welcome Back",
+  "loginToYourAccount": "Sign In to your account",
+  "invalidUserName" :"Username contains invalid characters",
+
+  "userName": "User Name",
+  "userNameHint": "Enter your user name",
+  "email": "Email",
+  "emailHint": "Enter your Email",
+  "mobileNumber": "Mobile No.",
+  "loginIdentifier" : "User Name / Email",
+  "loginIdentifierHint" : "Enter your user name or email",
+  "password": "Password",
+  "enterPassword": "Enter your Password",
+  "rememberMe": "Remember me",
+  "forgetPassword": "Forget Password?",
+  "invalidPasswordCharacters": "Password has invalid characters",
+
+  "signUp": "Sign Up",
+  "signIn": "Sign In",
+  "alreadyHaveAccount": "Already have an account?",
+  "didntHaveAccount" : "Don't have an account?",
+  "signUpWithGoogle": "Sign Up With Google",
+
+  "selectVerificationMethod": "Select Verification Method",
+  "verification": "Verification",
+  "verifyCode": "Verify Code",
+  "copyRight": "Copyright 2026 FWZ ©",
+  "help": "Help",
+  "privacy": "Privacy",
+  "terms": "Terms",
+  "requiredField": "Required",
+
+  "verificationCode": "Verification Code",
+  "verificationSubtitle": "Choose how you'd like to receive your\n verification code",
+  "send": "Send Verification Code",
+  "needHelp": "Need help?",
+  "contactSupport": "Contact Support",
+
+  "insertUserName": "Insert User Name",
+  "nameMinLength": "Name must be at least 4 characters",
+  "nameStartsWithNumber": "Username cannot start with a number",
+  "insertEmail": "Insert Email",
+  "invalidEmail": "Invalid Email",
+  "insertOtp": "Insert OTP",
+  "invalidOtp": "Invalid OTP format",
+  "insertMobile": "Insert Mobile Number",
+  "invalidMobile": "Invalid Mobile number",
+  "passwordMinLength": "Password must be at least 8 characters",
+  "passwordsDoNotMatch": "Passwords do not match",
+  "insertDiscordUsername": "Insert Discord username",
+  "invalidDiscordUsername": "Invalid Discord username",
+  "insertInGameUid": "Insert In-Game UID",
+  "invalidUid": "Invalid UID (must be 6–12 digits)",
+  "fieldCannotBeEmpty": "{fieldName} cannot be empty",
+  "@fieldCannotBeEmpty": {
+    "placeholders": {
+      "fieldName": {}
+    }
+  },
+
+  "enterCodeTitle": "Enter Code",
+  "verificationSent": "We sent a verification code to",
+  "timer": "00:00",
+  "verifyButton": "Verify",
+  "didntReceiveCode": "Didn't receive the code?",
+  "resend": "Resend",
+
+  "createPasswordTitle": "Create Your Password",
+  "securePassword": "Set up a secure password for",
+  "newPassword": "New Password",
+  "confirmPassword": "Confirm Password",
+  "enterNewPassword": "Enter new password",
+  "confirmNewPassword": "Confirm new password",
+  "passwordStrength": "Password strength",
+  "minCharacters": "At least 8 characters",
+  "oneUppercase": "One uppercase letter",
+  "oneLowercase": "One lowercase letter",
+  "oneNumber": "One number",
+  "passwordsMatch": "Passwords match",
+
+  "passwordStrengthNone": "None",
+  "passwordStrengthEasy": "Easy",
+  "passwordStrengthWeak": "Weak",
+  "passwordStrengthMedium": "Medium",
+  "passwordStrengthStrong": "Strong",
+  "passwordStrengthVeryStrong": "Very Strong",
+
+  "refundPolicyTitle": "Refund Policy",
+
+  "ticketConfirmationTitle": "1. Ticket Confirmation",
+  "ticketConfirmationBody": "You will receive your ticket purchase confirmation on your email.",
+
+  "ticketRefundTitle": "2. Ticket Refund",
+  "ticketRefundBody": "All Sales are final and non-refundable.",
+
+  "eventCancellationTitle": "3. Event Cancellation or Postponement",
+  "eventCancellationBody": "If an event is cancelled by the organizer, all ticket holders will receive a full refund automatically. If an event is postponed, your ticket will remain valid for the new date. If you are unable to attend the rescheduled event, you may request a full refund within 7 days of the postponement announcement.",
+
+  "refundRequestTitle": "4. How to Request a Refund?",
+  "refundRequestBody": "To submit a refund request, go to our Online Portals or contact our support team at info@fwz.gg with your order number. The refund will be processed through your original payment method.",
+
+  "shippingPolicyTitle": "Shipping Policy",
+
+  "digitalProductsTitle": "1. Digital Products",
+  "digitalProductsBody": "All tickets and digital products sold through FWZ are delivered electronically. There is no physical shipping involved.",
+
+  "privacyPolicyTitle": "Privacy Policy",
+
+  "whoWeAreTitle": "1. WHO WE ARE",
+
+  "fwzServicesTitle": "1.1 FWZ Services",
+  "fwzServicesBody": "FWZ is an esports organization founded to bridge the gap between brands and the younger, tech-savvy, and loyal audience of gamers and esports enthusiasts through immersive and impactful experiences.\n\nFWZ's products, features, and offerings are available:\n\n1. Online through official FWZ website: fwz.gg\n2. Through online portals and official social media channels.\n\nTogether, these are referred to as \"FWZ Properties\" or the \"Services\".",
+
+  "whosWhoTitle": "1.2 Who's Who",
+  "whosWhoBody": "When this Privacy Policy uses the term \"Organizers\", it refers to FWZ and affiliated partners.\n\n\"Consumers\" are individuals using the Services to register for tournaments, attend live events, purchase tickets, or view broadcasts.\n\nOrganizers, Consumers, and third parties using our Services are collectively referred to in this Policy as \"Users,\" \"you,\" or \"your.\"\n\nFWZ, headquartered in Cairo, Egypt, is the primary data controller for information collected through FWZ online portals.\n\nIf you have questions or concerns, please contact us at: info@fwz.gg",
+
+  "privacyStatementTitle": "2. OUR PRIVACY STATEMENT",
+
+  "fwzPortalsTitle": "2.1 FWZ Online Portals",
+  "fwzPortalsBody": "This Privacy Policy sets out our practices regarding personal information (\"Personal Data\") that identifies you or could be used to identify you, and which we collect when you use our Services.\n\nMoreover, we collect Non-Personal Data, which cannot be used to identify you. We take your privacy seriously and encourage you to read this Policy very carefully.",
+
+  "personalDataTitle": "3. PERSONAL DATA THAT WE COLLECT",
+
+  "allUsersDataTitle": "3.1 Information Collected from All Users",
+  "allUsersDataBody": "• Information you provide directly: name, email, phone number, password, gamer tag, team affiliation, age, preferences, survey responses, or inquiries.\n• Automatic data: IP address, browser type, crash reports, browsing history on our Sites, and data collected through cookies, pixels, or other tracking technologies.",
+
+  "consumersDataTitle": "3.2 Information Collected from Consumers",
+  "consumersDataBody": "If you are a participant or attendee:\n\n• Ticketing & registration data: event registration forms, ticket purchase details, seat assignments, or attendance confirmations.\n• Financial data: payment card details processed securely by third-party providers.\n• Tournament-specific data: eligibility confirmations, match results, gamer IDs.",
+
+  "thirdPartyDataTitle": "3.3 Information from Third Parties",
+  "thirdPartyDataBody": "We may collect or receive data from:\n\n• Social media logins (Facebook, Google, Apple, etc.).\n• Payment processors and ticketing partners.\n• Tournament partners and event venues.",
+
+  "howWeUseTitle": "4. HOW WE USE YOUR PERSONAL DATA",
+  "howWeUseBody": "We use your Personal Data in the following ways:\n\n1. To provide the Services: process registrations, validate tickets, confirm tournament eligibility.\n2. To communicate with you: send schedules, updates, results, customer support messages.\n3. For internal operations: improve performance, prevent fraud, enforce Terms of Service.\n4. For marketing (with consent): share news about FWZ, future tournaments, and relevant esports promotions.\n5. For organizer communications: allow organizers to contact registered players or attendees.\n6. For compliance: meet legal, tax, and security obligations.",
+
+  "howWeShareTitle": "5. HOW WE SHARE & DISCLOSE YOUR PERSONAL DATA",
+  "howWeShareBody": "We do not sell your Personal Data. We may share it with:\n\n• Tournament partners & organizers: to validate eligibility, deliver prizes, or manage registrations.\n• Venues and security providers: to manage event access and safety.\n• Legal authorities: if required to comply with law, regulations, or valid requests.",
+
+
+  "privacyLastUpdated": "Last Updated",
+  "privacyLastUpdatedDate": "Thursday, 19th February, 2026",
+
+  "privacySection1Title": "1. Definition of Personal Data",
+  "privacySection1Body": "\"Personal Data\" means any information that directly or indirectly identifies an individual, including, but not limited to:\n\n• Full legal name\n• Gamer alias\n• Email address\n• Phone number (including WhatsApp)\n• Payment transaction identifiers\n• IP address and device identifiers\n• Competition records and rankings\n• Any other data capable of identifying an individual",
+
+  "privacySection2Title": "2. What Personal Data We Collect",
+  "privacySection2Body": "In accordance with the principle of data minimization, FWZ collects only the data necessary to operate esports events and the Platform.\n\n2.1 Identity & Account Data\n• Legal full name\n• Gamer alias\n• Email address\n• WhatsApp number\n• Login authentication data (OTP verification)\n\n2.2 Event & Competition Data\n• Tournament registrations\n• Match results, scores, and rankings\n• Participation history\n• Ticket purchases and check-in records\n\n2.3 Payment Data\n• Transaction references and confirmations\n*FWZ does not store full payment card details. Payments are processed through secure third-party providers.\n\n2.4 Technical & Usage Data\n• IP address, device type, and browser type\n• Operating system and session logs\n• Time zone and interaction data within the Platform\n\n2.5 Communications Data\n• Messages sent to support\n• Event-related communications\n• Notification preferences",
+
+  "privacySection3Title": "3. How We Collect Your Personal Data",
+  "privacySection3Body": "We collect personal data:\n\n• Directly from you (during registration, ticket purchase, tournament entry).\n• Automatically via technology (cookies, session logs, IP tracking).\n• From payment providers (transaction confirmations).\n• From event organizers, where applicable.",
+
+  "privacySection4Title": "4. Legal Basis for Processing",
+  "privacySection4Body": "We process personal data based on:\n\n• Performance of a contract (event participation, ticketing, prize distribution).\n• Legitimate interests (platform improvement, fraud prevention).\n• Legal obligations (tax and regulatory compliance).\n• Your consent (where expressly required).\n\nWe will not process personal data beyond the purpose for which it was collected, unless legally permitted.",
+
+  "privacySection5Title": "5. Why We Use Your Personal Data",
+  "privacySection5Body": "We use personal data to:\n\n• Create and manage user accounts\n• Operate tournaments and scoring systems\n• Display leaderboards and rankings\n• Process ticketing and payments\n• Distribute prizes and verify winners\n• Prevent fraud and generate anonymized analytics\n• Comply with legal obligations",
+
+  "privacySection6Title": "6. Refund Policy",
+  "privacySection6Body": "Event Postponement\n\n• If an event is postponed, your ticket(s) will remain valid for the rescheduled event date.\n• If you are unable to attend the rescheduled date, you may request a refund within 3 to 5 days from the announcement.\n• After the stated refund period ends, FWZ is under no obligation to issue a refund.\n\nEvent Cancellation\n\n• If an event is cancelled, all tickets will be refunded.",
+
+  "privacySection7Title": "7. Sponsor & Third-Party Data Sharing",
+  "privacySection7Body": "FWZ may share aggregated, anonymized analytics and event performance reports.\n\nPersonally identifiable data will only be shared with sponsors if you provide explicit consent, it is necessary for prize fulfillment, or required by law.\n\nWe share data with:\n• Payment processors\n• Cloud hosting and IT service providers\n• Notification providers\n• Event organizers\n\nAll third parties are contractually required to implement security safeguards. FWZ does not sell personal data.",
+
+  "privacySection8Title": "8. Disclosure to Authorities",
+  "privacySection8Body": "We may disclose personal data without consent where legally required, including:\n\n• Judicial orders or law enforcement requests\n• Regulatory compliance\n• Protection of life, health, or national security\n\nAll disclosures are made strictly in accordance with Egyptian law.",
+
+  "privacySection9Title": "9. Data Retention",
+  "privacySection9Body": "We retain personal data for as long as accounts remain active, or for:\n\n• Legal, tax, or regulatory compliance\n• Fraud prevention and audit purposes\n• Prize dispute resolution\n\nData is deleted when no longer necessary unless connected to an ongoing legal claim.",
+
+  "privacySection10Title": "10. Data Security Measures",
+  "privacySection10Body": "FWZ implements safeguards, including:\n\n• Encrypted authentication and audit logs\n• Role-based access controls\n• Secure hosting and internal data restrictions\n• Staff confidentiality training\n\nWhile we take reasonable measures, no system can guarantee absolute security.",
+
+  "privacySection11Title": "11. Public Event Participation",
+  "privacySection11Body": "By entering tournaments or activations, you acknowledge and agree that the following may be publicly displayed within the Platform and event environments:\n\n• Your gamer alias\n• Rankings and scores\n• Achievements",
+
+  "privacySection12Title": "12. Your Rights",
+  "privacySection12Body": "Under applicable Egyptian data protection regulations, you may have the right to:\n\n• Right to Be Informed: To understand how and why your personal data is processed.\n• Right to Access: To request access to your personal data and obtain a copy.\n• Right to Correction: To request correction of inaccurate or incomplete personal data.\n• Right to Deletion: To request deletion of your personal data under certain circumstances.\n• Right to Withdraw Consent: Where processing is based solely on consent, you may withdraw consent at any time.\n\nRequests may be submitted to: info@fwz.gg\n\nWe may request identity verification before fulfilling requests.",
+
+  "privacySection13Title": "13. Cookies & Tracking Technologies",
+  "privacySection13Body": "FWZ uses cookies and similar technologies to:\n\n• Maintain secure sessions\n• Improve platform performance\n• Analyze usage patterns\n\nYou may disable cookies in your browser settings, but some features of the Platform may not function properly.",
+
+  "privacySection14Title": "14. Third-Party Links",
+  "privacySection14Body": "The Platform may include links to third-party websites (e.g., streaming platforms).\n\nFWZ is not responsible for the privacy practices of such external websites.\n\nUsers should review third-party privacy policies independently.",
+
+  "privacySection15Title": "15. Updates to This Privacy Policy",
+  "privacySection15Body": "We reserve the right to update this Privacy Policy at any time to reflect changes in:\n\n• Law\n• Regulatory requirements\n• Platform functionality\n• Business operations\n\nUpdates become effective upon posting. Continued use of the Platform constitutes acceptance.",
+
+  "privacySection16Title": "16. Contact Information",
+  "privacySection16Body": "For privacy-related inquiries, please contact us at:\n\ninfo@fwz.gg",
+
+  "helpCenter": "Help Center",
+  "searchHelpHint": "Search for help...",
+  "quickActions": "Quick Actions",
+  "liveChat": "Live Chat",
+  "chatWithSupport": "Chat with our support team",
+  "emailSupport": "Email Support",
+  "emailSupportDesc": "Send us your questions via email",
+  "callSupport": "Call Support",
+  "callSupportDesc": "Speak directly with our team",
+  "faqTitle": "Frequently Asked Questions",
+  "faqCreateAccountQ": "How do I create an account?",
+  "faqCreateAccountA": "Click on the Sign Up button and fill in your details. You will need to verify your email or phone number.",
+  "faqVerifyAccountQ": "How do I verify my account?",
+  "faqVerifyAccountA": "After signing up, enter the verification code sent to your email or phone number.",
+
+  "termsTitle": "Terms & Conditions",
+  "termsLastUpdated": "Last Updated",
+  "termsLastUpdatedDate": "Thursday, 19th February, 2026",
+  "termsSection1Title": "1. Purpose of the Platform",
+  "termsSection1Body": "These Terms of Use (\"Agreement\") constitute a legally binding agreement between you (\"User,\" \"you\") and FWZ (\"FWZ,\" \"we,\" \"us,\" \"our\") governing your access to and use of the FWZ mobile application, website, administrative dashboards, and related services (collectively, the \"Platform\").\n\nBy accessing or using FWZ, you confirm that you have read, understood, and agree to be bound by this Agreement. If you do not agree, you must not access or use the Platform.\n\nFWZ is a unified esports and event operations platform that enables:\n\n• User registration and authentication\n• Tournament and event participation\n• Real-time scoring and leaderboards\n• Ticketing and payment processing\n• Prize pool competitions\n• Queue management and activations\n• Event administration and analytics\n\nFWZ is not:\n• A standalone game\n• A streaming platform\n• A marketing-only tool\n\nFWZ is an operational esports platform built to run real events at scale.",
+  "termsSection2Title": "2. Lawful Use of the Platform",
+  "termsSection2Body": "You agree to use FWZ only for lawful purposes and in compliance with Egyptian law and applicable international regulations.\n\nYou agree NOT to:\n\n• Violate any applicable law\n• Impersonate FWZ, its employees, sponsors, or other users\n• Use multiple accounts to manipulate competitions\n• Engage in cheating, collusion, or match-fixing\n• Introduce malware, bots, scripts, or exploit code\n• Attempt to bypass security systems\n• Conduct scraping or automated data extraction\n• Interfere with platform performance\n• Conduct spam or unsolicited advertising\n• Reverse engineer or replicate platform systems\n\nFWZ reserves absolute discretion to determine violations.",
+  "termsSection3Title": "3. Account Registration & Identity",
+  "termsSection3Body": "You must provide accurate legal name and valid contact information and maintain the security of your account.\n\nFor prize pool tournaments, FWZ may require identity verification, including government-issued identification.\n\nFailure to comply may result in:\n\n• Suspension\n• Disqualification\n• Forfeiture of prizes",
+  "termsSection4Title": "4. Competitions & Prize Pools",
+  "termsSection4Body": "FWZ may host skill-based tournaments with prize pools.\n\nAll competitions are based strictly on skill.\n\nPrizes are subject to:\n\n• Compliance with tournament rules\n• Identity verification\n• Anti-fraud screening\n• Applicable tax compliance\n\nFWZ reserves the right to delay or withhold prizes during investigations and may cancel competitions in case of technical or integrity issues.\n\nAdministrative decisions are final.",
+  "termsSection5Title": "5. Ticketing & Payments",
+  "termsSection5Body": "FWZ supports both paid and free ticketing.\n\nPayments are processed through secure third-party providers.\n\nFWZ is not liable for:\n\n• Payment gateway outages\n• Banking errors\n• Chargeback abuse\n\nAll purchases are final. Tickets are non-refundable and non-transferable, and may not be resold or redeemed by any account other than the original purchaser.",
+  "termsSection6Title": "6. Leaderboards & Public Display",
+  "termsSection6Body": "By participating in events, you acknowledge that the following may be publicly displayed:\n\n• Your gamer alias\n• Scores\n• Rankings\n• Achievements\n\nFWZ is not responsible for third-party sharing of publicly visible leaderboard data.",
+  "termsSection7Title": "7. Intellectual Property",
+  "termsSection7Body": "All Platform systems, including software architecture, scoring algorithms, tournament structures, branding, designs, and analytics dashboards are the exclusive property of FWZ or its licensors.\n\nUnauthorized reproduction, distribution, or commercial use is strictly prohibited.",
+  "termsSection8Title": "8. Sponsor & Advertising Content",
+  "termsSection8Body": "Events may include sponsor branding and advertising placements.\n\nFWZ may share aggregated analytics and non-identifiable engagement statistics.\n\nPersonally identifiable data will not be shared without explicit consent unless required by law.\n\nFWZ is not responsible for sponsor content accuracy.",
+  "termsSection9Title": "9. Disclaimer of Warranties",
+  "termsSection9Body": "The Platform is provided \"as is\" and \"as available\" without warranties of any kind, express or implied, including continuous availability, error-free operation, or uninterrupted service.\n\nUse of the Platform is at your own risk.",
+  "termsSection10Title": "10. Limitation of Liability",
+  "termsSection10Body": "To the maximum extent permitted by Egyptian law, FWZ and its affiliates shall not be liable for:\n\n• Indirect or consequential damages\n• Loss of profits\n• Loss of data\n• Event cancellations\n• Prize disputes caused by third parties\n• Technical disruptions\n• User device failures",
+  "termsSection11Title": "11. Indemnification",
+  "termsSection11Body": "You agree to indemnify and hold harmless FWZ, its officers, directors, employees, sponsors, and partners from any claims arising from:\n\n• Misuse of the Platform\n• Violations of this Agreement\n• Fraud or cheating\n• Intellectual property violations",
+  "termsSection12Title": "12. Termination & Suspension",
+  "termsSection12Body": "FWZ may suspend or terminate access without prior notice if:\n\n• You violate these Terms\n• Fraud is suspected\n• Security risks arise\n• Required by law\n\nFWZ's decision is final.",
+  "termsSection13Title": "13. Changes to These Terms",
+  "termsSection13Body": "FWZ may update these Terms at any time. Updated Terms become effective upon posting.\n\nContinued use of the Platform constitutes acceptance.",
+  "termsSection14Title": "14. Governing Law & Jurisdiction",
+  "termsSection14Body": "This Agreement shall be governed by and construed in accordance with the laws of the Arab Republic of Egypt.\n\nAll disputes shall be subject to the exclusive jurisdiction of Egyptian courts.",
+  "termsSection15Title": "15. Contact Information",
+  "termsSection15Body": "For questions regarding these Terms, please contact us at info@fwz.gg.",
+
+  "profileTitle": "Profile",
+  "profileSectionAccount": "Account",
+  "profileSectionPreferences": "Preferences",
+  "profileSectionSupport": "Support",
+  "profilePersonalInfo": "Personal Info",
+  "profileCompleted": "completed",
+  "profileChangePassword": "Change Password",
+  "profileChangeEmailOrPhone": "Change Email / Mobile No",
+  "profileNotifications": "Notifications",
+  "profileTickets": "Tickets",
+  "profileOrders": "My Orders",
+  "orderDetails": "Order Details",
+  "profileYourRank": "Your Rank",
+  "profileAppUpdates": "App Updates",
+  "profileLanguage": "Language",
+  "profileDarkMode": "Dark Mode",
+  "profileDevices": "Devices",
+  "profileHelp": "Helps & FAQs",
+  "profilePrivacy": "Privacy",
+  "profileTerms": "Terms & Conditions",
+  "profileContactUs": "Contact Us",
+  "profileSignOut": "Sign Out",
+  "profileSignOutConfirm": "Are you sure you want to sign out?",
+  "profileSignOutCancel": "Cancel",
+  "contactUsTitle": "Contact Us",
+  "contactUsSubtitle": "We'd love to hear from you",
+  "contactUsEmail": "info@fwz.gg",
+  "langEnglish": "English",
+  "langArabic": "Arabic",
+
+  "navHome": "HOME",
+  "navQueue": "QUEUE",
+  "navPrizes": "PRIZES",
+  "navProfile": "PROFILE",
+  "navMore": "MORE",
+  "welcomeGreeting": "Welcome,",
+  "globalRank": "Rank",
+  "comingSoon": "Coming soon",
+  "yourQrCode": "Your QR Code",
+  "close": "Close",
+
+  "otpVerifyEmailTitle": "Verify Your Email",
+  "otpVerifyPhoneTitle": "Verify Your Mobile No.",
+  "otpSubtitleEmail": "We sent a verification code to your email",
+  "otpSubtitlePhone": "We sent a verification code to your phone",
+
+  "username_exists" : "This username is already taken",
+  "email_exists" : "An account with this email already exists",
+  "phone_exists" : "Phone number already registered",
+
+  "invalid_credentials": "Incorrect username or password.",
+  "login_locked": "Account temporarily locked. Try again later.",
+
+  "resetPassword": "Reset Password",
+  "resetPasswordDescription": "Enter your email address and we will send you a verification code",
+  "mobileNo": "Mobile No",
+  "enterYourEmail": "Enter Your Email",
+  "enterYourMobileNumber": "Enter Your Mobile Number",
+  "sendCode": "Send Code",
+  "rememberYourPassword": "Remember your password?",
+  "backToLogin": "Back to Login",
+  "resetAccountNotFound": "No account found with this email or phone number.",
+
+  "resetYourPass" : "Reset Your Password",
+
+  "changePasswordTitle": "Change Password",
+  "changePasswordSubtitle": "Update your password to keep your account secure.",
+  "changePasswordCurrent": "Current Password",
+  "changePasswordEnterCurrent": "Enter current password",
+  "changePasswordButton": "Change Password",
+  "changePasswordErrorInvalidCurrent": "Current password is incorrect.",
+  "changePasswordErrorSamePassword": "New password must be different from current password.",
+  "changePasswordSuccessTitle": "Password Changed Successfully",
+  "changePasswordSuccessSubtitle": "Your password has been changed\nsuccessfully. Please proceed to login.",
+  "changePasswordGoToSignIn": "Go to Sign In",
+
+  "devicesSecurityTitle": "Devices & Security",
+  "devicesSecurityDesc": "Your sessions are encrypted and protected. Each session is tied to your device and IP address for enhanced security.",
+  "devicesActiveNow": "Active now",
+  "devicesMinutesAgo": "minutes ago",
+  "devicesHoursAgo": "hours ago",
+  "devicesDaysAgo": "days ago",
+  "devicesTitle": "Devices",
+  "devicesSubtitle": "Sessions currently logged into your account.",
+  "devicesLoadError": "Failed to load devices.",
+  "devicesRetry": "Retry",
+  "devicesRevokeAll": "Revoke All",
+  "devicesRevokeAllConfirm": "Are you sure you want to revoke all sessions?",
+  "devicesCancel": "Cancel",
+
+  "editPersonalInfoTitle": "Edit Personal Info",
+  "personalInfoTitle": "Personal Info",
+  "personalInfoUsername": "Username",
+  "personalInfoNickname": "Nickname",
+  "personalInfoEmail": "Email",
+  "personalInfoPhone": "Mobile No.",
+  "personalInfoFirstName": "First Name",
+  "personalInfoLastName": "Last Name",
+  "personalInfoGender": "Gender",
+  "personalInfoDateOfBirth": "Date of Birth",
+  "personalInfoAddress": "Address",
+  "personalInfoCountry": "Country/Region",
+  "personalInfoLocation": "Location",
+  "personalInfoCity": "City",
+
+  "birthdayDay": "Day",
+  "birthdayMonth": "Month",
+  "birthdayYear": "Year",
+
+  "genderMale": "Male",
+  "genderFemale": "Female",
+  "genderOther": "Prefer not to say",
+
+  "save": "Save",
+
+  "selectCountry": "Select Country/Region",
+  "searchCountryRegion": "Search Country/Region",
+  "selectCity": "Select city",
+  "selectCountryFirst": "Select a country first",
+  "nowSelectCity": "Now select a city from {country}",
+  "noCityAvailable": "No City for this country",
+
+  "failedToSave": "Failed to save. Please try again.",
+
+  "contactUsSendEmail": "Send Email",
+  "contactUsSendEmailDesc": "Send Email to our support team",
+  "contactUsMobileNo": "Mobile No.",
+  "contactUsMobileNoDesc": "Call Us on 0100 0000 000",
+  "contactUsDiscord": "Discord Chat",
+  "contactUsDiscordDesc": "Chat with our support team",
+
+  "changeEmail": "Change Email",
+  "changeMobileNo": "Change Mobile No.",
+  "reauthTitle": "Confirm Your Identity",
+  "reauthSubtitle": "For your security, please enter your password to continue.",
+  "resendLimitMessage": "Maximum resend attempts reached. Try again in an hour.",
+
+  "sendVerificationCode": "Send Verification Code",
+  "currentEmail": "Current Email",
+  "currentMobileNo": "Current Mobile No.",
+  "verified": "Verified",
+  "changeContactBanner": "Update your email address or phone number. Changes require verification via OTP.",
+
+  "errorSignupExpired": "Signup session expired. Please start again.",
+  "errorTransactionalTokenInvalid": "Verification session expired. Please register again.",
+  "errorInvalidCredentials": "Invalid email or password.",
+  "errorAccountNotFound": "No account found with this email or phone number.",
+  "errorResourceNotFound": "Resource not found.",
+  "errorTokenInvalid": "Session expired. Please login again.",
+  "errorOtpInvalid": "Invalid verification code. Please try again.",
+  "errorLoginLockedWithTime": "Too many failed attempts. Try again in {seconds} seconds.",
+  "@errorLoginLockedWithTime": {
+    "placeholders": {
+      "seconds": {}
+    }
+  },
+  "errorLoginLocked": "Too many failed login attempts. Please try again later.",
+  "errorAccountLocked": "Account suspended. Contact support.",
+  "errorValidation": "Invalid input. Please check your data.",
+  "errorPasswordRequirements": "Password must have at least 8 characters, one uppercase letter, one lowercase letter and one number.",
+  "errorEmailAlreadyExists": "An account with this email already exists.",
+  "errorPhoneAlreadyExists": "An account with this phone number already exists.",
+  "errorResourceAlreadyExists": "Resource already exists.",
+  "errorPasswordUnchanged": "New password must be different from your current password.",
+  "errorSameEmail": "This is already your current email address.",
+  "errorSamePhone": "This is already your current phone number.",
+  "errorIncorrectPassword": "Incorrect password. Please try again.",
+  "errorGeneral": "If the problem persists, please contact support.",
+  "errorRateOtpLimitExceeded": "Too many code requests. Please try again later.",
+  "errorRateOtpLimitExceededWithTime": "Too many requests. Try again in {seconds} seconds.",
+  "@errorRateOtpLimitExceededWithTime": {
+    "placeholders": {
+      "seconds": {}
+    }
+  },
+
+  "qrSheetTitle": "Scan QR Code",
+  "qrSheetPoints": "Points",
+  "qrSheetGlobalRank": "Rank",
+  "qrSheetGetTicketNow": "Get A Ticket Now",
+  "qrSheetScanQuest": "Scan Quest",
+
+  "noInternetTitle": "No Internet Connection",
+  "noInternetSubtitle": "It seems you're offline. Check your Wi-Fi or mobile data and try again.",
+  "noInternetRetry": "Try Again",
+  "noInternetSwitchAnimation": "Switch Animation",
+
+  "serverDownTitle": "Server Unavailable",
+  "serverDownSubtitle": "Our servers are temporarily down. Please try again in a moment.",
+  "serverDownRetry": "Try Again",
+
+  "homeEventTag": "Main Event",
+  "homeEventTitle": "The Grand Stage Awaits",
+  "homeEventSubtitle": "Witness the world finals live from Stockholm.",
+  "homeEventCta": "BUY\nTICKETS",
+  "homeActionMap": "Map",
+  "venueMapTitle": "Venue Map",
+  "liveEventBadge": "LIVE",
+  "homeActionAgenda": "Agenda",
+  "homeActionShop": "Shop",
+  "homeActivationTitle": "ACTIVATION DISCOVERY",
+  "homeActivationDesc": "Test your skills in the Valorant aim challenge and win...",
+  "homeSeeAll": "See All",
+  "homeActiveQuest": "ACTIVE QUEST",
+  "homeQuestTitle": "The Quests Hunt",
+  "homeQuestProgress": "PROGRESS",
+  "homeQuestProgressLabel": "Quests Finished",
+  "homeQuestDescription": "Complete the next quest at Booth B to unlock a Mystery Prize!",
+  "homeQuestHighlight": "Booth B",
+  "homeOpenMapQuests": "Open Quests",
+  "homeLeaderboardTitle": "GLOBAL LEADERBOARD",
+  "leaderboardTitle": "Leaderboard",
+  "homeLeaderboardUpdated": "Updated 2m ago",
+  "homeSponsorsTitle": "Sponsors",
+
+  "deleteAccountTitle": "Delete Account",
+  "deleteAccountConfirm": "Your account deletion request will be submitted. Your account and all data will be permanently deleted after 30 days and cannot be recovered.",
+  "deleteAccountButton": "Delete Account",
+  "deleteAccountCancel": "Cancel",
+
+  "ticketsHeroSubtitle": "Browse ticket tiers and select your day.\nOnly 1 ticket per day — mix tiers freely.",
+  "ticketsChooseTitle": "Choose Your Ticket",
+  "ticketsChooseSubtitle": "Select one ticket per day — mix tiers freely.",
+  "ticketsTabAll": "All",
+  "ticketsTabGold": "Gold",
+  "ticketsTabPlatinum": "Platinum",
+  "ticketsTabPremium": "Premium",
+  "ticketsTabVip": "VIP",
+  "ticketsIncluded": "Included:",
+  "ticketsSoldOut": "SOLD OUT",
+  "ticketsInactive": "INACTIVE",
+  "ticketsAddItem": "Add item",
+  "ticketsEarlyBird": "EARLY BIRD",
+  "ticketsViewDetails": "View Details",
+  "ticketsAddToCart": "Add To Cart",
+  "ticketsAddedToCart": "Added ✓",
+  "ticketsSwap": "Swap",
+  "ticketsOwned": "Purchased",
+  "ticketsIncluded": "Included",
+  "ticketsUpgrade": "Upgrade",
+  "ticketsDayBookedTier": "Day booked · {tier} in cart",
+  "@ticketsDayBookedTier": {
+    "placeholders": {
+      "tier": {
+        "type": "String"
+      }
+    }
+  },
+  "ticketsDetailSponsors": "Sponsors",
+  "ticketsDetailPerks": "What's Included",
+  "ticketsDetailAgenda": "Day Agenda",
+  "ticketsDetailFeatures": "Features",
+  "ticketsDetailSaveWith": "Save {amount} with {banner}",
+  "@ticketsDetailSaveWith": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "banner": {
+        "type": "String"
+      }
+    }
+  },
+  "ticketsDetailStart": "Start:",
+  "ticketsViewCart": "{count} in Cart",
+  "@ticketsViewCart": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ticketsEmptyTitle": "No tickets yet",
+  "ticketsEmptyBody": "Tickets appear here as soon as sales open.",
+  "ticketsEmptyFiltered": "No tickets for your filters",
+  "ticketsEmptyFilteredBody": "Nothing matches your filters. Try another day or clear your filters to see every tier.",
+  "ticketsClearFilters": "Clear filters",
+
+  "cartTitle": "Cart",
+  "cartEmptyLabel": "No Items Added Yet",
+  "cartItemsLabel": "{count} TICKETS",
+  "@cartItemsLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cartRedemptionCodeLabel": "Redemption Code",
+  "cartRedemptionHint": "Enter redeem code",
+  "cartRedeemButton": "Redeem",
+  "cartRedemptionDisclaimer": "One code per ticket - Cannot combine with other discounts",
+  "cartOrderSummaryTitle": "Order Summary",
+  "cartSubtotalLabel": "Subtotal ({count} tickets)",
+  "@cartSubtotalLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cartTotalAmount": "Total Amount",
+  "cartDiscountLabel": "Accumulative Discount",
+  "cartDiscountProgressLabel": "Discount Progress",
+  "cartTicketDiscountLabel": "Ticket Discount",
+  "cartProceedToCheckout": "Proceed to Checkout",
+  "cartContinueShopping": "Continue Shopping",
+  "cartPayWithValuLabel": "Pay with",
+  "cartPayWithValuCardLabel": "PREPAID CARD",
+  "cartPayWithValuMoneyback": "20% Moneyback on Valu Prepaid Card",
+  "cartDiscountBadge": "{percent}% off",
+  "@cartDiscountBadge": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "cartDiscountProgressUnlockMore": "Add 1 more ticket → unlock {percent}%",
+  "@cartDiscountProgressUnlockMore": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "cartDiscountProgressMaxUnlocked": "Maximum discount unlocked!",
+
+  "accountRestoredTitle": "Account Restored Successfully",
+  "accountRestoredDescription": "Welcome to our esports community! Your account has been successfully Restored.",
+  "accountRestoredButton": "Get Started",
+
+  "paymentSecurePayment": "Secure Payment",
+  "paymentPreparingCheckout": "Preparing your payment...",
+  "paymentPreparingCheckoutSub": "Creating a secure session. This takes a moment.",
+  "paymentOpeningCheckout": "Opening secure checkout",
+  "paymentOpeningCheckoutSub": "You'll be directed to the payment screen now.",
+  "paymentBackToCart": "Back to Cart",
+  "paymentSessionError": "Unable to start payment session",
+  "paymentSuccessTitle": "Payment Successful",
+  "paymentSuccessSubtitle": "Your ticket has been confirmed",
+  "paymentFailTitle": "Payment Failed",
+  "paymentFailSubtitle": "Your payment could not be processed.\nNo receipt has been generated.",
+  "paymentFailError": "Unable to generate receipt,\nno charge was made.",
+  "paymentFailErrorTitle": "Unable to generate receipt,",
+  "paymentFailErrorSubtitle": "no charge was made.",
+  "paymentPaidUnconfirmedTitle": "Your payment went through, but your order was not confirmed automatically",
+  "paymentPaidUnconfirmedSubtitleLine1": "Please do not pay again",
+  "paymentPaidUnconfirmedSubtitleLine2": "Contact Our support team",
+  "paymentPaidUnconfirmedButton": "Go To Help Center",
+  "paymentTransactionReceipt": "Transaction Receipt",
+  "paymentEventName": "Event Name:",
+  "paymentTicketType": "Ticket Type:",
+  "paymentTicketTitle": "Ticket Title:",
+  "paymentEventDay": "Event Day:",
+  "paymentTransactionDate": "Transaction Date:",
+  "paymentStatus": "Payment Status:",
+  "paymentTotalAmount": "Total Amount",
+  "paymentViewMyTickets": "View My Tickets",
+  "paymentTryAgain": "Try Again",
+  "paymentBackToTickets": "Back to Tickets",
+  "paymentReceiptGeneratedTitle": "Receipt generated successfully",
+  "paymentReceiptGeneratedSubtitle": "Your receipt has been saved to purchase history",
+
+  "avatarSheetTitle": "Profile Picture",
+  "avatarSheetSubtitle": "Choose how to update your photo",
+  "avatarTakePhoto": "Take Photo",
+  "avatarChooseFromLibrary": "Choose from Library",
+  "avatarRemovePhoto": "Remove Current Photo",
+  "avatarCancel": "Cancel",
+
+  "avatarCropRotate": "Rotate",
+  "avatarCropFlip": "Flip",
+  "avatarCropReset": "Reset",
+  "avatarCropSave": "Save",
+
+  "myTicketsTitle": "My Tickets",
+  "availableTicketsTitle": "Available Tickets",
+  "myTicketsActiveTab": "Active Tickets",
+  "myTicketsHistoryTab": "History Tickets",
+  "myTicketsSearchHint": "Search your tickets...",
+  "myTicketsEmptySearch": "No tickets match your search.",
+  "myTicketsEmptyActive": "You have no active tickets.\nBuy a ticket to get started!",
+  "myTicketsEmptyHistory": "No ticket history yet.",
+  "myTicketsStatusActive": "Active",
+  "myTicketsStatusUsed": "Used",
+  "myTicketsStatusExpired": "Expired",
+  "myTicketsStatusCancelled": "Cancelled",
+  "myTicketsStatusRefunded": "Refunded",
+  "myTicketsStatusTransferred": "Sent as a Gift",
+  "myTicketsStatusSwitchedOut": "was upgraded",
+  "myTicketsStatusUnknown": "Unknown",
+  "myTicketsAgendaLabel": "Agenda",
+  "myTicketsFailedToLoadDetails": "Failed to load ticket details",
+
+  "ticketsHubMyTickets": "My Tickets",
+  "ticketsHubTransaction": "Ticket Transaction",
+  "ticketsHubCancelRefund": "Cancel & Refund Tickets",
+
+  "errorUploadSizeExceeded": "Image is too large. Please choose a smaller file.",
+
+  "errorCartLimitReached": "Cart limit reached",
+  "errorParticipationNotEnteredToday": "Please enter the event first, then join activations.",
+  "errorScoreNotEnteredToday": "You must enter the event before adjusting your score.",
+  "errorEventNotActive": "There is no active event day to scan against right now.",
+  "errorCartLimitReachedBody": "You've hit the ticket limit for this item. Check out now, or remove a ticket to add a different one.",
+  "cartLimitCheckOut": "Check Out",
+  "cartLimitManageTickets": "Manage Tickets",
+
+  "errorTicketNoLongerAvailable": "This ticket is no longer available",
+  "cartUnavailableTicketTitle": "Unavailable Ticket",
+
+  "errorCouldNotOpen": "Could not open. Please try again.",
+
+  "notificationsTitle": "Notifications",
+  "notificationsMarkAllRead": "Mark all read",
+  "notificationsEmpty": "You're all caught up!",
+  "notificationsEmptySubtitle": "No new notifications right now.",
+  "notificationsToday": "Today",
+  "notificationsEarlier": "Earlier",
+  "orderDiscountsTitle": "Discounts & Redemption",
+  "notifJustNow": "Just now",
+  "notifYesterday": "Yesterday",
+  "notifViewOrder": "View order details",
+  "notifViewTicket": "View my ticket",
+
+  "venueDetailsTitle": "Venue Details",
+  "venueDetailsDescription": "Venue Description",
+  "venueDetailsRules": "Venue Rules",
+  "venueFacilities": "Facilities",
+  "eventRulesTitle": "Event Rules & Regulations",
+
+  "ticketsTabByType": "By Type",
+  "ticketsTabByDay": "By Day",
+
+  "cartRedemptionCodeDiscountLabel": "Redemption",
+  "cartOwnedTicketLabel": "Owned Ticket",
+  "cartRedemptionApplied": "Code applied!",
+  "cartRedemptionRemoveButton": "Remove",
+  "cartRedemptionRemoveCode": "Remove code",
+  "cartUpgradeFromLabel": "Upgrade from {ticket} ({type})",
+  "@cartUpgradeFromLabel": {
+    "placeholders": {
+      "ticket": {"type": "String"},
+      "type": {"type": "String"}
+    }
+  },
+  "cartRedeemedSectionLabel": "{count} REDEEMED",
+  "@cartRedeemedSectionLabel": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "dismiss": "Dismiss",
+  "cartRedemptionCodeBadge": "{percent}% off with code",
+  "@cartRedemptionCodeBadge": {
+    "placeholders": {
+      "percent": {"type": "String"}
+    }
+  },
+  "cartRedemptionTicketNotInCart": "Ticket not in cart",
+  "cartRedemptionTicketNotInCartBody": "This code applies to \"{title}\". Add it to your cart first, then apply the code.",
+  "@cartRedemptionTicketNotInCartBody": {
+    "placeholders": {
+      "title": {"type": "String"}
+    }
+  },
+  "cartRedemptionGoToTickets": "Go to Tickets",
+  "cartRedemptionAddToApply": "Add the ticket below and your code will be applied automatically.",
+  "cartRedemptionValidationError": "Code must be 7\u20138 letters or numbers",
+  "cartRedemptionInactive": "This code is no longer active",
+  "cartRedemptionExpired": "This code has expired",
+  "cartRedemptionAlreadyUsed": "This code has already been used",
+  "cartRedemptionNotStarted": "This code is not active yet",
+  "cartRedemptionUserAlreadyUsed": "You've already used this code",
+  "cartRedemptionUserUsage": "This code has reached its usage limit",
+  "cartRedemptionAlreadyApplied": "This code is already applied to a ticket in your cart",
+  "cartRedemptionAlreadyOwned": "You already own this ticket",
+  "cartRedemptionEventDayPassed": "This ticket's event day has already passed",
+  "cartRedemptionInvalidCode": "Invalid redemption code",
+  "cartRedemptionCannotReplace": "This code can't be applied to your cart",
+  "cartRedemptionCannotReplaceTitle": "Code Can't Be Applied",
+  "cartRedemptionCannotReplaceReasonTitle": "This ticket can't be replaced",
+  "cartRedemptionCannotReplaceReasonBody": "You already hold an equal or higher-tier ticket for this event day. Redemption codes can't be used to downgrade or replace it, so this code hasn't been applied.",
+  "cartRedemptionCannotReplaceGotIt": "Got It",
+  "cartRedemptionConfirmAddTitle": "Add Ticket & Apply Code",
+  "cartRedemptionConfirmAddBody": "This code will add \"{ticket}\" to your cart and apply the discount to it.",
+  "@cartRedemptionConfirmAddBody": {
+    "placeholders": {
+      "ticket": {"type": "String"}
+    }
+  },
+  "cartRedemptionConfirmReplaceCartTitle": "Replace Ticket & Apply Code",
+  "cartRedemptionConfirmReplaceCartBody": "This code will replace \"{current}\" in your cart with \"{ticket}\" and apply the discount.",
+  "@cartRedemptionConfirmReplaceCartBody": {
+    "placeholders": {
+      "current": {"type": "String"},
+      "ticket": {"type": "String"}
+    }
+  },
+  "cartRedemptionSwitchTitle": "Switch Ticket & Confirm Redemption",
+  "cartRedemptionSwitchHigherBody": "{target} is a higher tier\nYou already have in your cart a lower-tier {current} ticket. Redemption code will be applied to the new ticket",
+  "@cartRedemptionSwitchHigherBody": {
+    "placeholders": {
+      "target": {"type": "String"},
+      "current": {"type": "String"}
+    }
+  },
+  "cartRedemptionSwitchLowerBody": "{target} is a lower tier\nYou already have in your cart a higher-tier {current} ticket. Redemption code will be applied to the new ticket",
+  "@cartRedemptionSwitchLowerBody": {
+    "placeholders": {
+      "target": {"type": "String"},
+      "current": {"type": "String"}
+    }
+  },
+  "cartRedemptionSwitchConfirmButton": "Yes, Add & Apply",
+  "cartRedemptionSwitchCancelButton": "Cancel",
+  "cartRedemptionConfirmReplaceOwnedTitle": "Confirm Your Upgrade",
+  "cartRedemptionConfirmReplaceOwnedBody": "This code will replace your owned ticket \"{current}\" with \"{ticket}\" and apply the discount.",
+  "@cartRedemptionConfirmReplaceOwnedBody": {
+    "placeholders": {
+      "current": {"type": "String"},
+      "ticket": {"type": "String"}
+    }
+  },
+  "cartRedemptionConfirmButton": "Confirm & Apply",
+
+  "cartCompleteProfileTitle": "Complete You Account",
+  "cartCompleteProfileBody": "Complete your First and Last Name to \nget verified and complete your Checkout",
+  "cartCompleteProfileButton": "Go To Account Profile",
+
+  "errorNotAuthorized": "You don't have permission to access this",
+
+  "qrFabSheetTitle": "Choose an action",
+  "qrFabMyCodeTitle": "My QR Code",
+  "qrFabMyCodeSubtitle": "Show your personal code",
+  "qrFabScanTitle": "Scan Ticket",
+  "qrFabScanSubtitle": "Check attendees in at the gate",
+
+  "ticketScanTitle": "Check-in · Live scan",
+  "ticketScanHint": "Point the camera at the attendee's QR code",
+  "ticketScanLiveStatus": "SCANNING",
+  "scanResultSuccessTitle": "Checked In",
+  "scanResultSuccessMessage": "Ticket verified successfully",
+  "scanResultFailureTitle": "Scan Failed",
+  "scanResultNextButton": "Scan Next",
+  "scanReasonNoUser": "This QR code isn't linked to any account",
+  "scanReasonNoTicket": "No ticket found for this attendee",
+  "scanReasonWrongEvent": "This ticket is not valid for this event",
+  "scanReasonWrongDay": "This ticket is not valid for this day",
+  "scanReasonOutsideWindow": "Scanning is not open yet for this day",
+  "scanReasonAlreadyUsed": "This ticket has already been checked in",
+  "scanReasonTicketInvalidated": "This ticket belongs to a different day",
+  "scanReasonDuplicateScan": "This ticket was just scanned",
+  "scanReasonUnknown": "This ticket could not be verified",
+  "scanReasonRequestError": "Couldn't reach the server. Please try again.",
+  "scanPreviousScanAt": "Previously scanned at {time}",
+  "@scanPreviousScanAt": {
+    "placeholders": {
+      "time": {"type": "String"}
+    }
+  },
+  "ticketScanNoActiveDay": "No active event day to scan against right now.",
+  "scanTitleNotFound": "Ticket Not Found",
+  "scanTitleWrongEvent": "Wrong Event",
+  "scanTitleWrongDay": "Wrong Day",
+  "scanTitleOutsideWindow": "Scan Not Open",
+  "scanTitleAlreadyUsed": "Already Used",
+  "scanTitleInvalidated": "Ticket Invalid",
+  "scanTitleDuplicate": "Duplicate Scan",
+  "scanTitleUnknown": "Scan Failed",
+  "scanAccessGranted": "Access granted",
+  "scanCardTicketLabel": "TICKET ID",
+  "scanCardHolderLabel": "HOLDER",
+  "scanCardPurchasedLabel": "PURCHASED",
+  "scanCardFirstEntryLabel": "First entry · No prior scans",
+  "scanCardReasonLabel": "REASON",
+  "scanCardPossibleReasonsLabel": "POSSIBLE REASONS",
+  "scanPossibleReasonNotIssued": "Not issued for this event",
+  "scanPossibleReasonDamaged": "QR code damaged or unreadable",
+  "scanPossibleReasonCounterfeit": "Counterfeit ticket suspected",
+
+  "staffHomeModeLabel": "STAFF ACCESS",
+  "staffHomeJobsLabel": "Select what you'd like to do",
+  "staffHomeNoJobsAssigned": "No actions are assigned to your account yet. Contact an admin if this looks wrong.",
+  "staffRoleTicketScan": "Entry Scan Staff",
+  "staffRoleFeatureScan": "Feature Scan Staff",
+
+  "staffFeatureScanTitle": "Feature Scan",
+  "staffFeatureScanSubtitle": "Scan ticket features at your booth",
+
+  "featureScanTitle": "Feature Check · Live scan",
+  "featureScanHint": "Point the camera at the attendee's QR code",
+  "featureScanNoFeatures": "No scannable ticket features are set up for this event yet.",
+  "featureScanLoadError": "Couldn't load ticket features. Please try again.",
+  "featureScanSuccessTitle": "Feature Granted",
+  "featureScanAccessGranted": "Scan verified successfully",
+  "featureScanTitleUnknown": "Scan Failed",
+  "featureScanReasonUnknown": "This scan could not be verified",
+  "featureScanTitleNotEntered": "Not Entered Yet",
+  "featureScanReasonNotEntered": "This attendee hasn't checked in to the event yet",
+  "featureScanTitleNotEntitled": "Not Entitled",
+  "featureScanReasonNotEntitled": "This attendee's ticket doesn't include this feature",
+  "featureScanTitleAlreadyFullyUsed": "Fully Used",
+  "featureScanReasonAlreadyFullyUsed": "This feature has already been fully redeemed",
+  "featureScanTitleWrongDay": "Wrong Day",
+  "featureScanReasonWrongDay": "This feature is not valid for this event day",
+  "featureScanTitleDuplicateScan": "Already Scanned",
+  "featureScanReasonDuplicateScan": "This attendee has already scanned this feature",
+  "featureScanCardFeatureLabel": "FEATURE",
+  "featureScanCardRemainingLabel": "REMAINING",
+
+  "forceUpdateTitle": "Update Required",
+  "forceUpdateMessage": "A new version of this app is available. Please update to continue using it.",
+  "forceUpdateButton": "Update Now",
+  "softUpdateTitle": "Update Available",
+  "softUpdateMessage": "A new version of FWZ is available with improvements and fixes.",
+  "softUpdateButtonUpdate": "Update Now",
+  "softUpdateButtonLater": "Later",
+
+  "giftTicketButton": "Gift This Ticket",
+  "giftMethodTitle": "Gift This Ticket",
+  "giftMethodQuestion": "How do you want to send it?",
+  "giftMethodSubtitle": "Choose one of two ways to identify the recipient.",
+  "giftMethodQrTitle": "Scan recipient's QR",
+  "giftMethodQrSubtitle": "Use their personal FWZ QR code to find them instantly.",
+  "giftMethodQrBadge": "Recommended",
+  "giftMethodUsernameTitle": "Enter username",
+  "giftMethodUsernameSubtitle": "Type the recipient's FWZ username. They'll receive a notification.",
+  "giftOrDivider": "OR",
+  "giftWarningTitle": "Once gifted, you'll lose access",
+  "giftWarningBody": "The ticket moves to the recipient's account.",
+  "giftYoureGiftingLabel": "YOU'RE GIFTING",
+  "giftUsernameLabel": "RECIPIENT'S USERNAME",
+  "giftUsernameHint": "Enter recipient's username",
+  "giftUsernameCaseInsensitive": "Usernames are case-insensitive.",
+  "giftContinueButton": "Continue",
+  "giftScanTitle": "Scan to Gift",
+  "giftScanInstruction": "Position the QR inside the frame",
+  "giftScanLooking": "Looking for QR\u2026",
+  "giftScanFound": "QR code found — processing\u2026",
+  "giftScanSwitchToUsername": "Switch to username instead",
+  "giftConfirmTitle": "Confirm Gift",
+  "giftFromLabel": "FROM",
+  "giftToLabel": "TO",
+  "giftTheTicketLabel": "THE TICKET",
+  "giftToUsernamePending": "Not verified yet — confirmed after sending",
+  "giftConfirmUsernameMethodLabel": "Sending to @{username}",
+  "@giftConfirmUsernameMethodLabel": {
+    "placeholders": {
+      "username": {"type": "String"}
+    }
+  },
+  "giftConfirmQrMethodLabel": "Recipient identified via QR code",
+  "giftConfirmPermanentTitle": "This transfer is permanent",
+  "giftConfirmPermanentBody": "You'll lose access to this ticket immediately, and it can't be reversed.",
+  "giftSendButton": "Send Gift",
+  "giftSuccessTitle": "Gift Sent!",
+  "giftSuccessMessage": "Your ticket has been sent to {name}.",
+  "@giftSuccessMessage": {
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "giftViewMyTickets": "Back to My Tickets",
+  "giftManageSectionLabel": "Manage This Ticket",
+  "giftRowSubtitle": "Send to another user \u2014 they'll receive it",
+  "errorTicketAlreadyTransferred": "This ticket has already been transferred.",
+  "errorRecipientNotFound": "No user found with that username or QR code.",
+  "giftScanAgainButton": "Scan Again",
+  "giftRecipientNotFoundTitle": "Recipient Not Found",
+  "giftVerifyingRecipient": "Verifying recipient…",
+
+  "switchTicketButton": "Switch / Upgrade Ticket",
+  "switchRowSubtitle": "Change to another available ticket",
+  "myTicketsUpgradedBadge": "Upgraded",
+  "myTicketsSwitchedBadge": "Switched",
+  "switchPageTitle": "Switch / Upgrade Ticket",
+  "switchCurrentlyHoldingLabel": "CURRENTLY HOLDING",
+  "switchAvailableTicketsLabel": "Available tickets",
+  "switchAvailableTicketsSubtitle": "Same or higher price only",
+  "switchPillSamePrice": "Same price",
+  "switchPillUpgrade": "Upgrade",
+  "switchPillPlusAmount": "+ {currency} {amount}",
+  "@switchPillPlusAmount": {
+    "placeholders": {
+      "currency": {"type": "String"},
+      "amount": {"type": "String"}
+    }
+  },
+  "switchIneligibleLowerPrice": "Not eligible — lower price",
+  "switchNoChargeLabel": "≈ no charge",
+  "switchPayDiffLabel": "Pay {currency} {amount} diff.",
+  "@switchPayDiffLabel": {
+    "placeholders": {
+      "currency": {"type": "String"},
+      "amount": {"type": "String"}
+    }
+  },
+  "switchContinueButton": "Continue",
+  "switchEmptyTitle": "No Other Tickets Available",
+  "switchEmptySubtitle": "There are no eligible tickets to switch to for this day right now.",
+
+  "confirmSwitchTitle": "Confirm Switch",
+  "confirmSwitchReviewLabel": "Review the change",
+  "confirmSwitchFromLabel": "FROM",
+  "confirmSwitchToLabel": "To",
+  "confirmSwitchWillBeInvalid": "Will be invalid",
+  "confirmSwitchNewTicketBadge": "New ticket",
+  "confirmSwitchPaymentSummaryTitle": "Payment Summary",
+  "confirmSwitchOriginalPrice": "Original ticket price",
+  "confirmSwitchNewPrice": "New ticket price",
+  "confirmSwitchOwnedTicketPriceLabel": "Owned ticket price",
+  "confirmSwitchRedeemCodeLabel": "Redeem Code",
+  "confirmSwitchDifferenceToPay": "Difference to pay",
+  "confirmSwitchOnlyPayDifference": "You only pay the difference",
+  "confirmSwitchWhatsNextTitle": "What happens next",
+  "confirmSwitchWhatsNextOld": "Your old ticket becomes invalid",
+  "confirmSwitchWhatsNextNew": "Your new ticket is issued instantly",
+  "confirmSwitchWhatsNextPaymentFail": "If payment fails, the switch is canceled",
+  "confirmSwitchNoPaymentTitle": "No payment required",
+  "confirmSwitchNoPaymentBody": "Same price — switch happens instantly",
+  "confirmSwitchButtonPay": "Confirm & Pay {currency} {amount}",
+  "@confirmSwitchButtonPay": {
+    "placeholders": {
+      "currency": {"type": "String"},
+      "amount": {"type": "String"}
+    }
+  },
+  "confirmSwitchButtonFree": "Confirm Switch",
+
+  "switchResultSuccessTitle": "Ticket Switched!",
+  "switchResultSuccessSubtitle": "Your new ticket is ready.",
+  "switchResultFailTitle": "Switch Failed",
+  "switchResultFailSubtitle": "Your ticket switch could not be completed.\nNo charge was made if payment was required.",
+  "switchResultViewTicket": "View My Tickets",
+  "switchResultTryAgain": "Try Again",
+  "switchResultVerifying": "Confirming your switch…",
+
+  "errorTicketSwitchConflict": "This ticket has already been switched or is no longer eligible.",
+  "errorTicketSwitchTargetUnavailable": "That ticket is no longer available.",
+
+  "prizesLeftToSpend": "LEFT TO SPEND",
+  "prizesPtsUnit": "PTS",
+  "prizesAccountBalance": "Account balance · {points} pts",
+  "@prizesAccountBalance": {
+    "placeholders": {
+      "points": {"type": "String"}
+    }
+  },
+  "prizesDeductedAtDesk": "Deducted only at the desk",
+  "prizesPickTitle": "Pick your Prizes",
+  "prizesAvailableSubtitle": "{count} prizes available",
+  "@prizesAvailableSubtitle": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "prizesNeedPoints": "Need {points} pts",
+  "@prizesNeedPoints": {
+    "placeholders": {
+      "points": {"type": "String"}
+    }
+  },
+  "prizesAddButton": "Add",
+  "prizesEligibleFor": "Eligible: {tiers}",
+  "@prizesEligibleFor": {
+    "placeholders": {
+      "tiers": {"type": "String"}
+    }
+  },
+  "prizesMaxPerUser": "Max {count} each",
+  "@prizesMaxPerUser": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "prizesEmptyTitle": "No prizes yet",
+  "prizesEmptyBody": "Prizes appear here once the organizer adds them. Keep earning points in the meantime.",
+  "prizesLoadError": "Could not load prizes. Please try again.",
+  "prizesRetry": "Retry",
+  "prizesRequiredLabel": "REQUIRED",
+  "prizesYourBalanceLabel": "YOUR BALANCE",
+  "prizesRemoveFromSelection": "Remove from selection",
+  "homeTickerPlatform": "FWZ Platform",
+  "homeTickerHosting": "Now hosting: {event}",
+  "@homeTickerHosting": {
+    "placeholders": {
+      "event": {"type": "String"}
+    }
+  },
+  "homeTicketTiers": "Ticket Tiers",
+  "homeTiersHeadline": "Pick your loadout.",
+  "homeBuyTickets": "Buy Tickets",
+  "homeTierCurrency": "EGP",
+  "priceFree": "Free",
+  "homeTierPerDay": "per day",
+  "homeTierPer2Days": "per 2 days",
+  "homeTierPopular": "Popular",
+  "homeFeaturedGames": "Featured Games",
+  "homeLevelBadge": "LVL {level}",
+  "@homeLevelBadge": {
+    "placeholders": {
+      "level": {"type": "int"}
+    }
+  },
+  "homeRafflesTitle": "RAFFLES",
+  "homeRaffleEntries": "{count} entries",
+  "@homeRaffleEntries": {
+    "placeholders": {
+      "count": {"type": "String"}
+    }
+  },
+  "homeRaffleEnter": "Enter · {xp} XP",
+  "@homeRaffleEnter": {
+    "placeholders": {
+      "xp": {"type": "String"}
+    }
+  },
+  "homeRaffleTimeLeft": "{time} left",
+  "@homeRaffleTimeLeft": {
+    "placeholders": {
+      "time": {"type": "String"}
+    }
+  },
+  "homeRaffleBadgeHot": "Hot",
+  "homeRaffleBadgeNew": "New",
+  "homeRaffleBadgeVip": "VIP",
+  "homeTournamentsTitle": "TOURNAMENTS",
+  "homeTournamentsRegistration": "Registration starts September 2026",
+  "homeHighlightsBadge": "Highlights",
+  "homeHighlightsTitle": "Five editions\nof memories",
+  "homeHighlightsMainArena": "Main Stage",
+  "homeSponsorsMadeBy": "Made Possible By",
+  "homeLeaderboardYou": "(You)",
+  "homeBannerPrizesWorth": "PRIZES WORTH",
+  "homeGetTicketNow": "GET YOUR TICKET NOW",
+  "homeTimerDays": "DAYS",
+  "homeTimerHrs": "HRS",
+  "homeTimerMin": "MIN",
+  "homeTimerSec": "SEC",
+  "homeFooterNote": "ESS is the first event on FWZ — more coming soon.",
+  "homeFooterCopyright": "© 2026 FWZ. All rights reserved.",
+
+  "homeActivationViewAll": "View All",
+
+  "activationsPageTitle": "ACTIVATIONS",
+  "activationsDetailTitle": "Activation",
+  "activationsSectionFeatured": "Featured",
+  "activationsSectionAll": "ALL ACTIVATIONS",
+  "activationsFilterAllGames": "All Games",
+  "activationsFilterFeatured": "Featured",
+  "activationsFilterShortestWait": "Shortest Wait",
+  "activationsFilterMostPlayed": "Most Played",
+  "activationsSortByTitle": "Sort by",
+  "activationsSortWinPoints": "Win Points",
+  "activationsSortWaitQueue": "Shorties Wait Queue",
+  "activationsSortHighToLow": "High To Low",
+  "activationsSortLowToHigh": "Low To High",
+  "activationsSearchHint": "Search activations...",
+  "activationsFeaturedBadge": "FEATURED",
+  "activationsBonusBadge": "Bonus",
+  "activationsInactiveBadge": "Inactive",
+  "activationsJoinButton": "Join",
+  "activationsJoinComingSoon": "Joining will be available soon.",
+  "activationsLeaveButton": "Leave",
+  "activationsInQueuePosition": "You're in the queue — #{number}",
+  "@activationsInQueuePosition": {
+    "placeholders": { "number": { "type": "String" } }
+  },
+  "activationsJoinFailed": "Couldn't join the queue. Please try again.",
+  "activationsLeaveFailed": "Couldn't leave the queue. Please try again.",
+  "activationsActionErrorTitle": "Action Failed",
+  "activationsMaxQueuesTitle": "Maximum Queues Reached",
+  "activationsMaxQueuesMessage": "You can only be in {max} queues at the same time. Leave one to join another.",
+  "@activationsMaxQueuesMessage": {
+    "placeholders": { "max": { "type": "String" } }
+  },
+  "activationsQueueCalled": "It's your turn — head to the booth!",
+  "activationsQueueWaitingArea": "You're up next — head to the waiting area",
+  "activationsQueuePlaying": "You're playing now",
+  "activationsResultWin": "You won! 🏆",
+  "activationsResultLose": "Better luck next time",
+  "activationsResultDraw": "It's a draw",
+  "activationsCooldownActive": "You need to wait before joining this activation again.",
+  "activationsCooldownCountdown": "You can join again in {time}",
+  "@activationsCooldownCountdown": {
+    "placeholders": { "time": { "type": "String" } }
+  },
+  "activationsCannotLeavePlaying": "You can't leave while you're playing.",
+  "activationsStatusInQueue": "In queue",
+  "activationsStatusPlaying": "Playing",
+  "activationsCapacity": "{count} in queue",
+  "@activationsCapacity": {
+    "placeholders": { "count": { "type": "String" } }
+  },
+  "activationsEmptyTitle": "No activations yet",
+  "activationsEmptyBody": "Activations open during the event — check back soon.",
+  "activationsErrorTitle": "Could not load activations",
+  "activationsRetry": "Retry",
+  "activationsDetailPlatformLabel": "Platform",
+  "activationsDetailScoreLabel": "Points",
+  "activationsScoreWin": "Win",
+  "activationsScoreLose": "Lose",
+  "activationsScoreDraw": "Draw",
+  "activationsMaxScoreNote": "Capped at {max} points per player",
+  "@activationsMaxScoreNote": {
+    "placeholders": { "max": { "type": "String" } }
+  },
+  "activationsWaitingCapacity": "{count} in queue",
+  "@activationsWaitingCapacity": {
+    "placeholders": { "count": { "type": "String" } }
+  },
+  "activationsPlayingCapacity": "{count} playing capacity",
+  "@activationsPlayingCapacity": {
+    "placeholders": { "count": { "type": "String" } }
+  },
+  "activationsJoinRequirementsTitle": "Join Requirements",
+  "activationsReqTicketEligible": "Requires an eligible ticket tier",
+  "activationsReqCooldown": "Subject to a cooldown between plays",
+  "activationsReqQueueLimit": "Limited by booth queue capacity",
+  "activationsInfoNote": "You'll be notified when it's your turn to play. Arrive on time or you may lose your spot in the queue.",
+
+  "onboardingExploreEvents": "Explore Events",
+
+  "ticketFeatureScanned": "Scanned",
+  "ticketFeatureScan": "Scan",
+  "ticketFeatureViewCode": "View Code",
+  "ticketFeatureComingSoon": "Coming Soon",
+  "ticketFeatureCodeSheetTitle": "Your Code",
+  "ticketFeatureCodeSheetTitleFor": "{name} Code",
+  "@ticketFeatureCodeSheetTitleFor": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "ticketFeatureCodeCopyButton": "Copy Code",
+  "ticketFeatureCodeCopied": "Code copied",
+  "ticketFeatureRevealError": "Couldn't reveal the code. Try again.",
+  "ticketFeatureViewMore": "View more",
+  "ticketFeatureHideCode": "Hide",
+  "ticketFeatureCodeLabel": "CODE",
+  "ticketFeatureCodeHint": "Use this code to redeem your reward.",
+  "qrSheetViewTicketFeature": "View Ticket Feature",
+
+  "staffRoleActivationAdmin": "Activation Admin",
+  "staffOperateTitle": "Manage Queue",
+  "staffOperateSubtitle": "Call players and record results",
+
+  "operateTabWaiting": "Waiting Area",
+  "operateTabPlaying": "Playing Area",
+  "operateStatusActive": "Active",
+  "operateCallNextButton": "CALL NEXT PLAYER",
+  "operateWaitingCount": "{count} WAITING",
+  "@operateWaitingCount": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "operatePlayingCount": "{count} PLAYING",
+  "@operatePlayingCount": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "operateQueueNumber": "#Q{number}",
+  "@operateQueueNumber": {
+    "placeholders": { "number": { "type": "String" } }
+  },
+  "operatePlayButton": "Play",
+  "operateCancelButton": "Cancel",
+  "operateReportButton": "Report",
+  "operateWinButton": "Win",
+  "operateLoseButton": "Lose",
+  "operateDrawButton": "Draw",
+  "operateDeleteButton": "Delete",
+  "operateComingSoonMessage": "This action isn't available yet",
+  "operateEmptyWaiting": "No one is waiting — tap Call Next Player to bring someone up",
+  "operateEmptyPlaying": "No one is currently playing",
+  "operateNoAssignedActivations": "No activations have been assigned to your account yet",
+  "operateSelectActivation": "Select an activation",
+  "operateCallNextFailed": "Couldn't call the next player. Please try again.",
+  "operatePlayFailed": "Couldn't start the game. Please try again.",
+  "operateResultFailed": "Couldn't record the result. Please try again.",
+  "operateLoadAssignedFailed": "Couldn't load your assigned activations.",
+  "operateWaitingAreaFullTitle": "Waiting Area is Full",
+  "operateWaitingAreaFullMessage": "{occupancy}/{capacity} slots occupied — move a player to Playing before calling the next one.",
+  "@operateWaitingAreaFullMessage": {
+    "placeholders": {
+      "occupancy": { "type": "int" },
+      "capacity": { "type": "int" }
+    }
+  },
+  "operateQueueEmptyTitle": "No Players in Queue",
+  "operateQueueEmptyMessage": "There's no one waiting to be called right now.",
+  "operateSheetCloseButton": "Close",
+  "operateReportSheetTitle": "Report Participant",
+  "operateReportReasonNoShow": "No Show",
+  "operateReportReasonRuleViolation": "Rule Violation",
+  "operateReportReasonTechnicalIssue": "Technical Issue",
+  "operateReportReasonDisruptiveBehavior": "Disruptive Behavior",
+  "operateReportReasonOther": "Other",
+  "operateReportDetailsLabel": "ADDITIONAL DETAILS",
+  "operateReportDetailsHint": "Add details about the incident...",
+  "operateReportSubmitButton": "Submit Report",
+  "operateRemoveConfirmTitle": "Remove Player from Queue?",
+  "operateRemoveConfirmMessage": "Are you sure you want to remove this player?",
+  "operateRemoveConfirmYes": "Yes",
+  "operateRemoveConfirmNo": "No",
+  "operateWinConfirmTitle": "Mark as Win?",
+  "operateLoseConfirmTitle": "Mark as Loss?",
+  "operateDrawConfirmTitle": "Mark as Draw?",
+  "operateCancelConfirmTitle": "Cancel Player's Turn?",
+  "operateResultConfirmMessage": "Are you sure you want to record this result for {player}?",
+  "@operateResultConfirmMessage": {
+    "placeholders": { "player": { "type": "String" } }
+  },
+  "operateCancelConfirmMessage": "Are you sure you want to cancel the turn of {player}?",
+  "@operateCancelConfirmMessage": {
+    "placeholders": { "player": { "type": "String" } }
+  },
+  "operateCancelFailed": "Couldn't cancel this player. Please try again.",
+  "operateReportFailed": "Couldn't submit the report. Please try again.",
+  "operateRemoveFailed": "Couldn't remove this player. Please try again.",
+  "operateStaleParticipationMessage": "This player's status already changed — the list has been updated.",
+  "operateLoadRosterFailed": "Couldn't load the current queue. Please try again.",
+
+  "staffRedemptionReviewTitle": "Redeem Prizes",
+  "staffRedemptionReviewSubtitle": "Scan & confirm prize redemptions",
+  "redemptionReviewScanTitle": "Redeem",
+  "redemptionReviewHint": "Point the camera at the attendee's QR code",
+  "redemptionReviewNoActiveEvent": "No active event to review redemptions against right now.",
+  "redemptionReviewNoPendingTitle": "No Pending Request",
+  "redemptionReviewNoPendingMessage": "This attendee doesn't have a confirmed redemption request to fulfill yet.",
+  "redemptionReviewIneligibleTitle": "Not Eligible",
+  "redemptionConfirmSheetTitle": "Confirm Redemption",
+  "redemptionConfirmBalanceLabel": "{balance} pts available",
+  "@redemptionConfirmBalanceLabel": {
+    "placeholders": { "balance": {} }
+  },
+  "redemptionConfirmQtyLine": "QTY {quantity} \u00b7 {points}pts",
+  "@redemptionConfirmQtyLine": {
+    "placeholders": { "quantity": {}, "points": {} }
+  },
+  "redemptionConfirmAvailableBadge": "Available",
+  "redemptionConfirmUnavailableBadge": "Not Available",
+  "redemptionConfirmTotalLabel": "Total Points",
+  "redemptionConfirmTotalValue": "{points} pts",
+  "@redemptionConfirmTotalValue": {
+    "placeholders": { "points": {} }
+  },
+  "redemptionConfirmRedeemButton": "Redeem",
+  "redemptionConfirmCancelButton": "Cancel",
+  "redemptionConfirmCloseButton": "Close",
+  "redemptionConfirmNoItemsMessage": "No items to redeem for this attendee yet.",
+  "redemptionConfirmInsufficientPoints": "Not enough points to redeem this request.",
+  "redemptionConfirmSuccessTitle": "Redemption Confirmed",
+  "redemptionConfirmSuccessMessage": "The prize(s) have been redeemed successfully.",
+  "redemptionSuccessRedeemedBadge": "Redeemed",
+  "redemptionConfirmErrorNoLongerOpen": "This request is no longer open. It may have already been fulfilled, cancelled, or expired.",
+  "redemptionConfirmErrorGenericTitle": "Request No Longer Open",
+  "redemptionConfirmErrorCancelledTitle": "Request Cancelled",
+  "redemptionConfirmErrorCancelledMessage": "This request was cancelled and can no longer be redeemed.",
+  "redemptionConfirmErrorFulfilledTitle": "Already Redeemed",
+  "redemptionConfirmErrorFulfilledMessage": "This request has already been fulfilled — possibly at another desk.",
+  "redemptionConfirmErrorExpiredTitle": "Request Expired",
+  "redemptionConfirmErrorExpiredMessage": "This request has expired and can no longer be redeemed.",
+  "redemptionConfirmDialogTitle": "Confirm Redeeming Request",
+  "redemptionConfirmDialogMessage": "Are you sure you want to Confirm Redeeming Request for {name}",
+  "@redemptionConfirmDialogMessage": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+
+  "myQueuesTitle": "My Queues",
+  "myQueuesGuestTitle": "Queues",
+  "myQueuesGuestMessage": "Log in or create an account to start joining activation queues, track your spot in line and get notified when it is your turn.",
+  "myQueuesSectionActive": "Active",
+  "myQueuesSectionInQueue": "In queue for",
+  "myQueuesSectionCompleted": "Completed",
+  "myQueuesStatusQueued": "Queued",
+  "myQueuesStatusCompleted": "Completed",
+  "myQueuesStatusCalled": "Called",
+  "myQueuesStatusReported": "Reported",
+  "myQueuesStatusCancelled": "Cancelled",
+  "myQueuesStatusLeft": "Left",
+  "myQueuesStatusRemoved": "Removed",
+  "myQueuesQueueNumber": "#Q{number}",
+  "@myQueuesQueueNumber": {
+    "placeholders": { "number": { "type": "String" } }
+  },
+  "myQueuesEmptyTitle": "No queues yet",
+  "myQueuesEmptyBody": "Join an activation to see your queue position and results here.",
+  "emptyActionBrowseActivations": "Browse activations",
+  "myQueuesLoadFailed": "Couldn't load your queues. Please try again.",
+  "myQueuesResultsNote": "Results are reported by the game admin when the match ends. You'll see it here automatically.",
+
+  "activationsToggleAllActivations": "All Activations",
+  "leaderboardInfoBanner": "All eligible users ranked by total score. Rankings update automatically.",
+  "leaderboardEmptyTitle": "No scores yet — be the first!",
+
+  "prizesPageTitle": "Prizes",
+  "prizesSearchHint": "Search prizes...",
+  "prizesAvailablePoints": "Available points",
+  "prizesPointsResetNotice": "All points will be reset after the event day ends",
+  "prizesNotEnoughPoints": "Not enough points",
+  "prizesRedemptionBlocked": "Redeeming prizes isn't available for your account right now.",
+  "prizesAvailableSection": "Available Prizes",
+  "prizesSearchEmpty": "No prizes match your search.",
+  "prizesGenericError": "Something went wrong. Please try again.",
+  "prizesSoldOutPill": "Sold Out",
+  "prizesUpgradeToUnlock": "Upgrade to unlock",
+  "prizesUpgradeButton": "Upgrade",
+  "prizesUpgradeTicketTitle": "Upgrade your ticket to redeem",
+  "prizesUpgradeTicketBody": "Your current ticket isn't eligible for this prize.",
+  "prizesRedeemedPill": "{redeemed}/{max} Redeemed",
+  "@prizesRedeemedPill": {
+    "placeholders": {
+      "redeemed": { "type": "int" },
+      "max": { "type": "int" }
+    }
+  },
+  "prizesAddedCount": "{count} Added",
+  "@prizesAddedCount": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "prizesLimitPerAttendee": "Limit {count} per attendee",
+  "@prizesLimitPerAttendee": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "prizesPointsWithUnit": "{points} pts",
+  "@prizesPointsWithUnit": {
+    "placeholders": { "points": { "type": "int" } }
+  },
+  "prizesRequestTitle": "Prizes Request",
+  "prizesItemsCount": "{count} Items",
+  "@prizesItemsCount": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "prizesTotalLabel": "Total",
+  "prizesConfirmRequest": "Confirm Request",
+  "prizesContinueShopping": "Continue Shopping",
+  "prizesRequestEmpty": "You haven't added any prizes yet.",
+  "prizesRequestDoneTitle": "Your Request is Done Successfully",
+  "prizesRequestDoneBody": "Go to the admin desk as soon as possible\nThis is not a reservation\nLimited quantity are available",
+  "prizesCountdownMinutes": "MIN",
+  "prizesCountdownSeconds": "SEC",
+  "prizesCancelRequest": "Cancel Request",
+  "prizesConfirmYes": "YES",
+  "prizesConfirmNo": "NO",
+  "prizesConfirmRemovalTitle": "Confirm Removal",
+  "prizesConfirmRemovalBody": "{title} will be removed from your request. This can't be undone.",
+  "@prizesConfirmRemovalBody": {
+    "placeholders": { "title": { "type": "String" } }
+  },
+  "prizesCancelRequestTitle": "Cancel Request",
+  "prizesCancelRequestBody": "Your whole request will be cancelled and the prizes released. This can't be undone.",
+
+  "prizesSelectionInvalidTitle": "Selection Needs Updating",
+  "prizesSelectionInvalidIntro": "Your selection couldn't be saved because of the following:",
+  "prizesSelectionInvalidMaxPerUser": "You've already claimed the maximum ({claimed}/{max}) for \"{title}\".",
+  "@prizesSelectionInvalidMaxPerUser": {
+    "placeholders": { "claimed": {}, "max": {}, "title": { "type": "String" } }
+  },
+  "prizesSelectionInvalidGeneric": "\"{title}\" is no longer available in your selection.",
+  "@prizesSelectionInvalidGeneric": {
+    "placeholders": { "title": { "type": "String" } }
+  },
+  "prizesSelectionInvalidInsufficientStock": "Only {remaining} left in stock for \"{title}\".",
+  "@prizesSelectionInvalidInsufficientStock": {
+    "placeholders": { "remaining": { "type": "int" }, "title": { "type": "String" } }
+  },
+  "prizesSelectionInvalidCloseButton": "Close",
+
+  "operatePlayingAreaFullTitle": "Playing Area is Full",
+  "operatePlayingAreaFullMessage": "{occupancy}/{capacity} slots occupied — finish a match before moving another player to Playing.",
+  "@operatePlayingAreaFullMessage": {
+    "placeholders": {
+      "occupancy": { "type": "int" },
+      "capacity": { "type": "int" }
+    }
+  },
+  "operateSlotAvailable": "{occupied}/{capacity} SLOT AVAILABLE",
+  "@operateSlotAvailable": {
+    "placeholders": {
+      "occupied": { "type": "int" },
+      "capacity": { "type": "int" }
+    }
+  },
+  "homeLeaderboardUpdatedJustNow": "Updated just now",
+  "homeLeaderboardUpdatedAgo": "Updated {time} ago",
+  "@homeLeaderboardUpdatedAgo": {
+    "placeholders": { "time": { "type": "String" } }
+  },
+  "rafflePrizesCount": "{count} prizes",
+  "@rafflePrizesCount": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "raffleTimeD": "{count}d",
+  "@raffleTimeD": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "raffleTimeH": "{count}h",
+  "@raffleTimeH": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "raffleTimeM": "{count}m",
+  "@raffleTimeM": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "raffleOpensIn": "Opens in {time}",
+  "@raffleOpensIn": {
+    "placeholders": { "time": { "type": "String" } }
+  },
+  "raffleClosed": "Closed",
+  "raffleAttendance": "Attendance",
+  "raffleDetailsCta": "View details",
+  "rafflesViewAll": "View All",
+  "rafflesEmpty": "No raffles yet",
+  "rafflesEmptyBody": "Raffles appear here as soon as they go live.",
+  "raffleHowToWinTitle": "How to win",
+  "rafflePrizesTitle": "Prizes",
+  "raffleRequiredTiers": "Requires",
+  "raffleQuantity": "x{count}",
+  "@raffleQuantity": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "raffleEntryUnavailable": "Entering from the app isn't available yet",
+  "raffleEnterCta": "Enter",
+  "raffleAppliedCta": "Applied",
+  "raffleApplyCta": "Apply",
+  "rafflesPageTitle": "Raffles",
+  "rafflesTabAll": "All Raffles",
+  "rafflesTabMine": "My Raffles",
+  "rafflesEmptyMine": "No raffles joined yet",
+  "rafflesEmptyMineBody": "Apply to a raffle to track it here.",
+  "rafflesBrowseAction": "Browse raffles",
+  "raffleOpenToAll": "Open to all tickets",
+  "raffleActivePill": "Active",
+  "raffleLockedPill": "Locked",
+  "raffleDrawnPill": "Drawn",
+  "raffleWonPill": "Won",
+  "raffleLostPill": "Not selected",
+  "raffleScanCta": "Scan Raffle",
+  "raffleScanTitle": "Scan Raffle",
+  "raffleScanHint": "Point the camera at the raffle QR code",
+  "raffleScanSubtitle": "Scanning enters you into the raffle straight away.",
+  "raffleHowItWorks": "How it works",
+  "rafflePrizesAvailable": "{count} Available",
+  "@rafflePrizesAvailable": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "raffleInactiveBadge": "Inactive",
+  "raffleEndsIn": "Ends in {time}",
+  "@raffleEndsIn": {
+    "placeholders": { "time": { "type": "String" } }
+  },
+  "raffleNotStarted": "Not started",
+  "raffleScanShort": "Scan",
+  "raffleEnded": "Ended",
+
+  "raffleAppliedSheetTitle": "You're In!",
+  "raffleAppliedSheetSubtitle": "You've successfully applied for {title}",
+  "@raffleAppliedSheetSubtitle": {
+    "placeholders": { "title": { "type": "String" } }
+  },
+  "raffleAppliedSheetBody": "Winners are announced by push notification\nkeep an eye on your phone!",
+  "raffleAppliedSheetViewButton": "View Raffle Details",
+  "raffleAlreadyAppliedSheetTitle": "Already Applied",
+  "raffleAlreadyAppliedSheetBody": "You already applied to this raffle today. Winners are announced by push notification!",
+
+  "staffRaffleDrawTitle": "Raffle Draw",
+  "staffRaffleDrawSubtitle": "Draw and verify raffle winners",
+  "staffRoleRaffleScan": "Raffle Scan",
+
+  "staffRoleScoreAdmin": "Score Admin",
+  "staffScoreAdminTitle": "Score Admin",
+  "staffScoreAdminSubtitle": "Scan attendees to adjust their score",
+  "scoreAdminScanTitle": "Score Admin",
+  "scoreAdminScanHint": "Scan the attendee's QR code to view and adjust their score",
+  "scoreAdminUserNameLabel": "User Name",
+  "scoreAdminTicketTypeLabel": "Ticket Type",
+  "scoreAdminScoreLabel": "Score",
+  "scoreAdminAddButton": "Add",
+  "scoreAdminDeductButton": "Deduct",
+  "scoreAdminAddingTitle": "Adding Score?",
+  "scoreAdminAddingBody": "Are you sure you want to ADD {amount} pts score to {name}",
+  "@scoreAdminAddingBody": {
+    "placeholders": {
+      "amount": {"type": "int"},
+      "name": {"type": "String"}
+    }
+  },
+  "scoreAdminDeductingTitle": "Deducting Score?",
+  "scoreAdminDeductingBody": "Are you sure you want to DEDUCT {amount} pts score from {name}",
+  "@scoreAdminDeductingBody": {
+    "placeholders": {
+      "amount": {"type": "int"},
+      "name": {"type": "String"}
+    }
+  },
+  "scoreAdminScanFailed": "Couldn't load this attendee's score. Please try again.",
+  "scoreAdminUsersTitle": "Score Admin",
+  "scoreAdminUsersScanCta": "Scan",
+  "scoreAdminUsersSearchHint": "Search by username, email, phone, or name...",
+  "scoreAdminUsersColumnUsername": "Username",
+  "scoreAdminUsersColumnName": "Name",
+  "scoreAdminUsersEmpty": "No users found.",
+  "scoreAdminUsersSearchEmpty": "No users match your search.",
+  "scoreAdminUsersLoadFailed": "Couldn't load users. Please try again.",
+  "scoreAdminNoActiveEvent": "No active event to adjust scores for right now.",
+
+  "raffleDrawTitle": "Raffle Draw",
+  "raffleDrawFabLabel": "Draw A Lucky One",
+  "raffleDrawTabPool": "Pool",
+  "raffleDrawTabCards": "Cards",
+  "raffleDrawSelectRaffle": "Select a raffle",
+  "raffleDrawLoadRafflesFailed": "Could not load raffles.",
+  "raffleDrawNoRaffles": "No raffles available.",
+  "raffleDrawLoadPoolFailed": "Could not load the pool.",
+  "raffleDrawEmptyPool": "No one is in the pool yet.",
+  "raffleDrawPoolSize": "{count} in pool",
+  "@raffleDrawPoolSize": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "raffleDrawLoadCardsFailed": "Could not load draw cards.",
+  "raffleDrawEmptyCards": "No winners drawn yet.",
+  "raffleDrawResolveFailed": "Could not resolve this entry. Try again.",
+  "raffleDrawDrawFailed": "Could not complete the draw. Try again.",
+  "raffleDrawRandomOption": "Random draw",
+  "raffleDrawManualOption": "Manual draw",
+  "raffleDrawRandomSheetTitle": "Random draw",
+  "raffleDrawManualSheetTitle": "Manual draw",
+  "raffleDrawPrizeLabel": "Prize",
+  "raffleDrawNoPrizes": "This raffle has no prizes to draw for.",
+  "raffleDrawCountLabel": "Number of winners",
+  "raffleDrawDrawButton": "Draw",
+  "raffleDrawSelectMember": "Select a pool member",
+  "raffleDrawResultTitle": "{count} winners drawn",
+  "@raffleDrawResultTitle": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "raffleDrawResultPartial": "Requested {requested}, only {drawn} could be drawn.",
+  "@raffleDrawResultPartial": {
+    "placeholders": { "requested": { "type": "int" }, "drawn": { "type": "int" } }
+  },
+  "raffleDrawStatusDrawn": "Drawn",
+  "raffleDrawVerified": "Verified",
+  "raffleDrawUnverified": "Not verified",
+  "raffleDrawNotWinnable": "Not winnable",
+  "raffleDrawResolveWon": "Won",
+  "raffleDrawResolveLost": "Lost",
+  "raffleDrawScanTitle": "Verify Winner",
+  "raffleDrawScanHint": "Scan the winner's ticket QR",
+  "raffleDrawScanVerifiedGeneric": "Ticket verified.",
+  "raffleDrawScanVerifiedTitle": "Participant Verified",
+  "raffleDrawScanHolderLabel": "Holder",
+  "raffleDrawSearchHint": "Search by name",
+  "raffleDrawRafflesSearchHint": "Search raffles...",
+  "raffleDrawRafflesSearchEmpty": "No raffles match your search.",
+  "raffleDrawDrawingFor": "Drawing for {name}",
+  "@raffleDrawDrawingFor": {
+    "placeholders": { "name": { "type": "String" } }
+  },
+  "raffleDrawReportButton": "Report",
+  "raffleDrawReportUnavailable": "Reporting isn't available for raffles yet.",
+  "raffleDrawConfirmWinTitle": "Are You Sure This Is The Winner?",
+  "raffleDrawConfirmLoseTitle": "Are You Sure This Person Lost?",
+  "raffleDrawConfirmReportTitle": "Report This Participant?",
+  "raffleDrawNoteLabel": "Note",
+  "raffleDrawNoteHint": "Add Note",
+  "raffleDrawSubmitButton": "Submit",
+  "raffleDrawConfirmNoButton": "No",
+  "raffleDrawToggleRafflesList": "Raffles List",
+  "raffleDrawToggleWinnersList": "Winners List",
+  "raffleDrawQtyLabel": "Qty : {count}",
+  "@raffleDrawQtyLabel": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "raffleDrawScanInvalidTitle": "Invalid QR Code",
+  "raffleDrawScanInvalidSubtitle": "This code isn't recognized",
+  "raffleDrawScanNoEntryTitle": "User Name Is Invalid",
+  "raffleDrawScanNoEntrySubtitle": "User name is invalid or user is not joined yet",
+  "raffleDrawScanAlreadyWonTitle": "Already Won This Draw",
+  "raffleDrawScanAlreadyWonSubtitle": "This application already won a prize in this draw. The same entry can't win twice — select a different winner.",
+  "raffleDrawScanNextButton": "Next Scan",
+  "raffleDrawStatusReported": "Reported",
+
+  "raffleWinTitle": "You Won!",
+  "raffleWinSubtitle": "Congratulations",
+  "raffleWinHowItWorks": "HOW IT WORKS",
+  "raffleWinHowItWorksBody": "1. Scan the raffle QR code to enter.\n2. A winner is drawn at random.\n3. Collect your prize at the booth within 30 minutes.",
+  "raffleWinClaimMessage": "You won! Head to the booth to claim.\nShow your QR code to the raffle admin.",
+  "raffleWinClaimTitle": "You won! Head to the booth to claim.",
+  "raffleWinClaimSubtitle": "Show your QR code to the raffle admin.",
+  "raffleWinNeedHelp": "Need help?",
+  "raffleWinContactSupport": "Contact Support",
+  "errorRafflePrizeExhausted": "This prize has no units left",
+  "raffleDrawPrizeExhaustedTitle": "No Prizes Left",
+  "errorRafflePoolEmpty": "Nobody is drawable right now",
+  "errorRaffleQrInvalid": "This code is not a raffle stand.",
+  "errorRaffleNotApplicable": "This raffle draws from everyone at the event — there's nothing to apply to.",
+  "errorRaffleNotEnteredToday": "Please enter the event first, then join raffles.",
+  "errorQuestNotVisible": "This quest is no longer available.",
+  "errorInvalidQrCode": "Invalid QR code. Please try again.",
+  "errorQuestQrMismatch": "This QR code belongs to a different quest.",
+  "raffleDrawPoolEmptyTitle": "No One Left To Draw",
+  "raffleDrawActionErrorTitle": "Action Failed",
+  "raffleDrawOkButton": "Close",
+  "rafflesLoadError": "Could not load raffles. Please try again.",
+
+  "questsPageTitle": "Quests",
+  "questsPageSubtitle": "Earn points while completing your quests",
+  "questsSearchHint": "Search quests...",
+  "questsTabAll": "All Quests",
+  "questsTabFinished": "Finished Quests",
+  "questsScanButton": "Scan",
+  "questsClaimButton": "Claim {score}",
+  "@questsClaimButton": {
+    "placeholders": { "score": { "type": "int" } }
+  },
+  "questsClaimedButton": "Claimed",
+  "questsEmpty": "No quests yet",
+  "questsEmptyBody": "Quests appear here during the event. Check back soon to start earning points.",
+  "questsEmptyFinished": "No finished quests yet",
+  "questsEmptyFinishedBody": "Complete a quest to see it here.",
+  "questsLoadError": "Could not load quests. Please try again.",
+  "questsSearchEmpty": "No quests match your search.",
+  "questsClaimFailed": "Could not claim this quest. Please try again.",
+  "questScanTitle": "Scan Quest",
+  "questScanHint": "Position the QR inside the frame",
+  "questScanSuccessTitle": "Scanned Successfully",
+  "questScanSuccessBody": "{score} points now are ready to be claimed",
+  "@questScanSuccessBody": {
+    "placeholders": { "score": { "type": "int" } }
+  },
+  "questClaimPausedTitle": "Claiming Paused",
+  "questClaimPausedBody": "Claiming is currently paused",
+  "questScanAlreadyCompletedTitle": "Already Completed",
+  "questScanAlreadyCompletedBody": "You already completed this quest today. Come back tomorrow!",
+  "homeOpenQuests": "Open Quests",
+
+  "receiptOrderNo": "Order No.",
+  "receiptOrderDate": "Order Date:",
+  "receiptPaymentMethod": "Payment Method:",
+  "receiptTransactionDetails": "Transaction Details",
+  "receiptTicketsCount": "Tickets ({count})",
+  "@receiptTicketsCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "receiptPaymentBreakdown": "Payment Breakdown",
+  "receiptSubtotalTickets": "Subtotal ({count} tickets)",
+  "@receiptSubtotalTickets": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "receiptServiceFee": "Service Fee",
+  "receiptProcessingFee": "Processing Fee",
+  "receiptRedeemed": "Redeemed",
+  "receiptSavedAmount": "Saved {amount}",
+  "@receiptSavedAmount": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "receiptAccumulativeDiscountLabel": "Accumulative {percent}% −{currency} {amount}",
+  "@receiptAccumulativeDiscountLabel": {
+    "placeholders": {
+      "percent": { "type": "String" },
+      "currency": { "type": "String" },
+      "amount": { "type": "String" }
+    }
+  },
+  "receiptRedemptionDiscountLabel": "{code} · {percent}% −{currency} {amount}",
+  "@receiptRedemptionDiscountLabel": {
+    "placeholders": {
+      "code": { "type": "String" },
+      "percent": { "type": "String" },
+      "currency": { "type": "String" },
+      "amount": { "type": "String" }
+    }
+  },
+  "receiptGenericDiscountLabel": "{percent}% −{currency} {amount}",
+  "@receiptGenericDiscountLabel": {
+    "placeholders": {
+      "percent": { "type": "String" },
+      "currency": { "type": "String" },
+      "amount": { "type": "String" }
+    }
+  },
+
+  "orderStatusSuccess": "Success",
+  "orderStatusPending": "Pending",
+  "orderStatusFailed": "Failed",
+  "orderStatusCancelled": "Cancelled",
+  "orderStatusExpired": "Expired",
+
+  "devicesRevokeSessionFailed": "Could not remove device. Please try again.",
+  "devicesRevokeAllFailed": "Could not sign out all devices. Please try again.",
+  "devicesLastActiveLabel": "Last active:",
+  "devicesActiveLabel": "Active",
+  "devicesRevokeButton": "Revoke",
+  "devicesIpAddressLabel": "IP Address",
+  "devicesLastActivityLabel": "Last Activity",
+  "devicesSessionStartedLabel": "Session Started",
+  "devicesActiveSessionsLabel": "Active Sessions",
+
+  "notifViewActivation": "View activation",
+  "notifViewRaffle": "View raffle",
+
+  "codePushReadyTitle": "Update ready",
+  "codePushReadyBodyRestart": "We've downloaded improvements for FWZ. Restart the app to start using them.",
+  "codePushReadyBodyReopen": "We've downloaded improvements for FWZ. Close the app fully and open it again to start using them.",
+  "codePushRequiredTitle": "Restart required",
+  "codePushRequiredBodyRestart": "An important fix is ready. Restart FWZ to keep using the app.",
+  "codePushRequiredBodyReopen": "An important fix is ready. Close FWZ fully and open it again to keep using the app.",
+  "codePushRestartNow": "Restart now",
+  "codePushLater": "Later",
+  "codePushGotIt": "Got it",
+
+  "authGateTitle": "Log in to continue",
+  "authGateMessage": "Create a free account or log in to buy tickets, join activations and win prizes.",
+  "authGateLogin": "Log in",
+  "authGateSignup": "Create account",
+  "authGateNotNow": "Not now",
+  "guestUnlockTitle": "Unlock the full experience",
+  "guestUnlockMessage": "Log in to join activations, complete quests, climb the leaderboard and enter raffles.",
+  "eventsHomeLogin": "Login",
+  "eventsHomeMenu": "Menu",
+  "eventsHomeLanguage": "Language",
+  "eventsHomeDisplayMode": "Display mode",
+  "eventsHomeThemeDark": "Dark",
+  "eventsHomeThemeLight": "Light",
+  "eventsHomeLogout": "Log out",
+  "eventsHomeAllEvents": "All events",
+  "eventsHomeTagLive": "Live now",
+  "eventsHomeTagOnSale": "Tickets on sale",
+  "eventsHomeTagComingSoon": "Coming soon",
+  "eventsHomeTagEnded": "Ended",
+  "eventsHomeCtaEnter": "Enter event",
+  "eventsHomeCtaView": "View event",
+  "eventsHomeGetTickets": "Get tickets",
+  "eventsHomeUnitDays": "Days",
+  "eventsHomeUnitHours": "Hrs",
+  "eventsHomeUnitMinutes": "Min",
+  "eventsHomeUnitSeconds": "Sec",
+  "eventsHomeUpcomingTitle": "Upcoming events",
+  "eventsHomeSeeAll": "See all",
+  "eventsHomeShowLess": "Show less",
+  "eventsHomeNoUpcoming": "No upcoming events right now. Check back soon.",
+  "eventsHomeStubDate": "Date",
+  "eventsHomeStubSoon": "Soon",
+  "eventsHomeVenueTba": "Venue TBA",
+  "eventsHomeOurEventsTitle": "Our events",
+  "eventsHomeFollowUs": "Follow us",
+  "eventsHomeErrorTitle": "Couldn't load events",
+  "eventsHomeErrorMessage": "Check your connection and try again.",
+  "eventsHomeRetry": "Try again",
+  "eventsHomeEmptyTitle": "No events yet",
+  "eventsHomeEmptyMessage": "New events will appear here as soon as they're announced.",
+  "qrGuestTitle": "Your QR Code is waiting",
+  "qrGuestMessage": "Log in or create an account to view your personal QR code.",
+  "guestLoginRegisterCta": "LOGIN / REGISTER NOW",
+  "moreSectionSettings": "Settings",
+  "moreSectionGeneral": "General",
+  "moreFwzPlatform": "FWZ\nPlatform",
+  "moreBackToFwz": "Back To FWZ",
+  "profileGuestWelcome": "Welcome, Guest",
+  "profileGuestSubtitle": "Log in to unlock your rank & QR",
+  "eventsHomeEntering": "ENTERING",
+  "eventsHomeEnteringLoading": "Loading…",
+  "eventsHomeEnteringPass": "Loading your {tier} ticket…",
+  "@eventsHomeEnteringPass": {
+    "placeholders": {
+      "tier": {
+        "type": "String"
+      }
+    }
+  },
+  "errorSystemOverloaded": "The server is busy right now. Please try again shortly.",
+  "serverBusyTitle": "Server is busy",
+  "serverBusyRetryShortly": "Please try again shortly.",
+  "errorSystemOverloadedWithTime": "The server is busy right now. Please try again in {seconds}s.",
+  "@errorSystemOverloadedWithTime": {
+    "placeholders": {
+      "seconds": {
+        "type": "String"
+      }
+    }
+  },
+  "serverBusyRetryIn": "Please try again in {seconds}s.",
+  "@serverBusyRetryIn": {
+    "placeholders": {
+      "seconds": {
+        "type": "String"
+      }
+    }
+  },
+  "homeLoginRegister": "Login / Register",
+  "staffSelectEventTitle": "Select event",
+  "staffSelectEventSubtitle": "Choose the event you’re managing today — you can switch anytime from Home.",
+  "staffSelectEventFilterAll": "All",
+  "staffSelectEventFilterLive": "Live",
+  "staffSelectEventGroupLive": "Live now",
+  "staffSelectEventGroupUpcoming": "Upcoming",
+  "staffSelectEventStatusLive": "Live now",
+  "staffSelectEventStatusUpcoming": "Upcoming",
+  "staffSelectEventAssignedNote": "Only events you’re assigned to as staff appear here.",
+  "staffSelectEventEmpty": "No live or upcoming events right now.",
+  "staffSelectEventEmptyLive": "No events are live right now.",
+  "staffSelectEventLoadError": "Couldn’t load events. Check your connection and try again.",
+  "staffSelectEventRetry": "Retry",
+  "staffCurrentEventLabel": "Managing",
+  "staffSwitchEvent": "Switch",
+  "ticketScanCheckpointNotSet": "Set checkpoint",
+  "ticketScanCheckpointSheetTitle": "Checkpoint",
+  "ticketScanCheckpointSheetSubtitle": "The gate this device scans at. It’s sent with every check-in.",
+  "ticketScanCheckpointHint": "e.g. Gate A - South",
+  "ticketScanCheckpointSave": "Save",
+  "ticketScanCheckpointClear": "Clear checkpoint",
+  "qrScannerLooking": "Looking for a QR code…",
+  "qrScannerChecking": "Checking the code…",
+  "commonTryAgain": "Try again",
+  "commonRetry": "Retry",
+  "commonGoToHome": "Go to Home",
+  "commonGuest": "Guest",
+  "commonCancel": "Cancel",
+  "commonClear": "Clear",
+  "commonReset": "Reset",
+  "myTicketsBadgeGift": "Gift",
+  "notifViewMore": "View more",
+  "notifViewLess": "View less",
+  "notifMinutesAgo": "{count}m ago",
+  "notifHoursAgo": "{count}h ago",
+  "notifDaysAgo": "{count}d ago",
+  "paymentVerifyFailedTitle": "Could not verify payment",
+  "paymentVerifyFailedBody": "Your payment may have been processed. Tap retry to check the status.",
+  "paymentStillProcessing": "Payment is still being processed. Please tap retry in a moment.",
+  "paymentVerifyRetryError": "Could not verify payment. Please tap retry.",
+  "paymentStartError": "Could not start payment. Please try again.",
+  "paymentNotCompletedError": "Payment could not be completed. Please try again.",
+  "avatarCropTitle": "Crop Photo",
+  "avatarCropUsePhoto": "Use Photo",
+  "profileUpdateError": "Could not update profile. Please try again.",
+  "pickerNoItems": "No items available.",
+  "pickerNoResults": "No results for \"{query}\"",
+  "searchCityHint": "Search city...",
+  "loadingCities": "Loading cities...",
+  "contactVerifyAndUpdate": "Verify & Update",
+  "contactSecurityNoticeTitle": "Security Notice",
+  "contactSecurityOtp": "OTP verification required for all changes",
+  "contactSecurityLogged": "All updates are logged for security",
+  "contactSecurityExpiry": "Verification code expires in 5 minutes",
+  "contactSecurityUnique": "Email must be unique to your account",
+  "ordersLoadErrorTitle": "Could not load orders",
+  "ordersLoadError": "Could not load orders. Please try again.",
+  "orderLoadErrorTitle": "Could not load order",
+  "orderDetailsLoadError": "Could not load order details. Please try again.",
+  "ordersEmptyTitle": "No orders yet",
+  "ordersEmptyBody": "Your order history will appear here.",
+  "ordersGroupToday": "TODAY",
+  "ordersGroupThisWeek": "THIS WEEK",
+  "ordersGroupThisMonth": "THIS MONTH",
+  "ordersGroupEarlier": "EARLIER",
+  "ticketsDefaultEventTitle": "Esports Event 2026",
+  "ticketsDefaultEventDescription": "Get your tickets for the ultimate esports experience.",
+  "ticketsDateTba": "Date TBA",
+  "ticketsSearchHint": "Search tickets...",
+  "ticketsPickDate": "Pick a date",
+  "ticketsConfirmRange": "Confirm range",
+  "ticketsFilterTitle": "Filter Tickets",
+  "ticketsFilterDay": "Day",
+  "ticketsShowingFor": "Showing tickets for ",
+  "ticketsShowOneResult": "Show 1 result",
+  "ticketsShowResults": "Show {count} results",
+  "ticketsDayToday": "Today",
+  "ticketsDayTomorrow": "Tomorrow",
+  "ticketsDayThisWeekend": "This Weekend",
+  "ticketsDayCustom": "Custom date",
+  "ticketsIncludedLabel": "Included:",
+  "ticketsSeeMore": "see more",
+  "activationLoadError": "Could not load this activation. Please try again.",
+  "activationsLoadError": "Could not load activations. Please try again.",
+  "bannersLoadError": "Could not load banners.",
+  "eventLoadError": "Could not load event data. Please try again.",
+  "ticketsLoadError": "Could not load tickets. Please try again.",
+  "prizesConfirmRequestError": "Could not confirm your request. Please try again.",
+  "prizesUpdateRequestError": "Could not update your request. Please try again.",
+  "prizesCancelRequestError": "Could not cancel your request. Please try again.",
+  "prizesSaveSelectionError": "Could not save your selection. Please try again.",
+  "queueChannelName": "Queue status",
+  "queueChannelDescription": "Live activation queue status",
+  "ticketsRangeFrom": "FROM",
+  "ticketsRangeTo": "TO",
+  "shakeWellCardTitle": "Play",
+  "shakeWellCardText": "Ride a giant can down the mountain. In 3D, right on your phone.",
+  "shakeWellCardPlay": "Play now",
+  "shakeWellCardBest": "Best: {score}",
+  "@shakeWellCardBest": {
+    "placeholders": {
+      "score": {"type": "String"}
+    }
+  },
+  "shakeWellPause": "Pause",
+  "shakeWellExit": "Back to FWZ",
+  "shakeWellSoundOn": "Turn sound on",
+  "shakeWellSoundOff": "Turn sound off",
+  "shakeWellPlay": "Play",
+  "shakeWellModes": "Modes",
+  "shakeWellHowTo": "How to play",
+  "shakeWellPrevCan": "Previous can",
+  "shakeWellNextCan": "Next can",
+  "shakeWellFailed": "Did not load. Tap to try again",
+  "shakeWellNo3d": "This phone cannot show 3D",
+  "shakeWellDragHint": "Drag to turn",
+  "shakeWellCount": "{i} of {n}",
+  "@shakeWellCount": {
+    "placeholders": {
+      "i": {"type": "String"},
+      "n": {"type": "String"}
+    }
+  },
+  "shakeWellCanLabel": "The {can} can. Drag to turn it, tap another can to choose it",
+  "@shakeWellCanLabel": {
+    "placeholders": {
+      "can": {"type": "String"}
+    }
+  },
+  "shakeWellSeeTitle": "Seven cans on a snow course at sunset",
+  "shakeWellSeeRun": "The run, seen from behind the racer",
+  "shakeWellPaused": "Paused",
+  "shakeWellPausedText": "The can keeps its pressure.",
+  "shakeWellResume": "Resume",
+  "shakeWellRestart": "Restart",
+  "shakeWellMenu": "Menu",
+  "shakeWellClose": "Close",
+  "shakeWellResult": "Result",
+  "shakeWellFinish": "Finish",
+  "shakeWellCrushed": "Crushed",
+  "shakeWellNewBest": "New best",
+  "shakeWellGoAgain": "Go again",
+  "shakeWellLineMedal": "Shaken, not dented past repair.",
+  "shakeWellLineSlow": "The clock was faster this time.",
+  "shakeWellLineNoTime": "No time without a finish line.",
+  "shakeWellLineCrushed": "Three dents. That one goes in the recycling.",
+  "shakeWellGold": "Gold medal",
+  "shakeWellSilver": "Silver medal",
+  "shakeWellBronze": "Bronze medal",
+  "shakeWellDistance": "Distance",
+  "shakeWellCans": "Cans",
+  "shakeWellRolls": "Rolls",
+  "shakeWellBestPop": "Best pop",
+  "shakeWellNone": "None",
+  "shakeWellBest": "Best",
+  "shakeWellNoRun": "No run yet",
+  "shakeWellSeconds": "s",
+  "shakeWellMetres": "m",
+  "shakeWellKmh": "km/h",
+  "shakeWellDentsLabel": "Dents, three end the run",
+  "shakeWellGaugeLabel": "Pressure and how much points count",
+  "shakeWellPop": "Pop",
+  "shakeWellPopTab": "Pop the tab",
+  "shakeWellJump": "Jump",
+  "shakeWellJumpLabel": "Jump, hold to glide",
+  "shakeWellGlide": "Glide",
+  "shakeWellSteer": "Steer",
+  "shakeWellSteerText": "Slide your left thumb.",
+  "shakeWellHop": "Hop",
+  "shakeWellHopText": "Tap anywhere on the right half.",
+  "shakeWellGlideText": "Keep holding in the air. The wings open.",
+  "shakeWellRoll": "Roll",
+  "shakeWellRollText": "Flick sideways in the air.",
+  "shakeWellHow1": "Tricks and clean landings shake the can. More pressure, more points.",
+  "shakeWellHow2": "Pop the tab to turn pressure into speed. Barriers and crates break.",
+  "shakeWellHow3": "Rock does not break. Three dents and the can is crushed.",
+  "shakeWellHintSteer": "Slide your left thumb to steer",
+  "shakeWellHintHop": "Tap on the right to hop",
+  "shakeWellHintRoll": "Flick sideways to roll",
+  "shakeWellHintGlide": "Hold on the right to glide",
+  "shakeWellGo": "Go",
+  "shakeWellFlat": "Not enough pressure",
+  "shakeWellRedline": "Redline pop",
+  "shakeWellBurst": "Burst. Pop it sooner",
+  "shakeWellGap": "Hold to glide",
+  "shakeWellLid": "Landed on the lid",
+  "shakeWellSoft": "Pop breaks those",
+  "shakeWellRock": "Rock wins",
+  "shakeWellClean": "Clean landing",
+  "shakeWellAgain": "Another roll",
+  "shakeWellGate": "Gate",
+  "shakeWellSmash": "Smash",
+  "shakeWellNear": "Close",
+  "shakeWellCanOriginal": "Energy Drink",
+  "shakeWellCanOriginalTaste": "The original",
+  "shakeWellCanOriginalLine": "The one everybody knows.",
+  "shakeWellCanZero": "Zero",
+  "shakeWellCanZeroTaste": "Zero sugar, low calories",
+  "shakeWellCanZeroLine": "Nothing in it but speed.",
+  "shakeWellCanSugarfree": "Sugarfree",
+  "shakeWellCanSugarfreeTaste": "No sugar",
+  "shakeWellCanSugarfreeLine": "No sugar, no excuses.",
+  "shakeWellCanWinter": "Winter Edition",
+  "shakeWellCanWinterTaste": "Pomelo",
+  "shakeWellCanWinterLine": "Best served with snow.",
+  "shakeWellCanSeablue": "Sea Blue Edition",
+  "shakeWellCanSeablueTaste": "Cherry and wild berries",
+  "shakeWellCanSeablueLine": "No sea in sight.",
+  "shakeWellCanWhite": "White Edition",
+  "shakeWellCanWhiteTaste": "Coconut and berry",
+  "shakeWellCanWhiteLine": "Hard to find in a snowstorm.",
+  "shakeWellCanPurple": "Purple Edition",
+  "shakeWellCanPurpleTaste": "Açai berry",
+  "shakeWellCanPurpleLine": "Looks fast standing still.",
+  "shakeWellModeDescent": "Descent",
+  "shakeWellModeDescentText": "No finish line. It gets faster, three dents end it.",
+  "shakeWellModeDaily": "Daily: Low Gravity",
+  "shakeWellModeDailyText": "A new course every day, the same for everybody. Things fall three quarters as fast.",
+  "shakeWellModeTrial": "Trial: First Light",
+  "shakeWellModeTrialText": "1,500 m against the clock. Gold under 46 s, silver under 49 s, bronze under 53 s."
+}

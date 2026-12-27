@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- 2026-08-12c — NO aps-environment / Push Notifications key here, on
+	     purpose. Widget extensions never register with APNs: for ActivityKit
+	     push updates the MAIN APP holds the token (activity.pushTokenUpdates),
+	     so that capability belongs on App ID com.fwz only. This file used to
+	     carry a straight copy-paste of Runner.entitlements, which made
+	     exportArchive demand a Push Notifications capability on App ID
+	     com.fwz.FwzQueueWidget that the extension has no reason to need, and
+	     failed the IPA export. Do NOT re-add. See DECISIONS.md 2026-08-12c. -->
+	<key>com.apple.security.application-groups</key>
+	<array>
+		<!-- REQUIRED — FwzQueueLiveActivity.swift force-unwraps
+		     UserDefaults(suiteName: "group.com.fwz.liveactivity")! and reads 6
+		     keys from it. Missing entitlement = widget crash, not a soft
+		     degrade. App ID com.fwz.FwzQueueWidget must have App Groups
+		     enabled and be assigned to this group in the Portal. -->
+		<string>group.com.fwz.liveactivity</string>
+	</array>
+</dict>
+</plist>

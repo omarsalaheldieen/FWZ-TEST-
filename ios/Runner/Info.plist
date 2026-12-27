@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CADisableMinimumFrameDurationOnPhone</key>
+	<true/>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>FWZ</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>fwz</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(FLUTTER_BUILD_NAME)</string>
+	<key>CFBundleSignature</key>
+	<string>????</string>
+	<key>CFBundleVersion</key>
+	<string>$(FLUTTER_BUILD_NUMBER)</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>NSCalendarsUsageDescription</key>
+	<string>FWZ needs calendar access to save esports events to your calendar.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>FWZ needs camera access to let you update your profile photo or scan ticket QR codes.</string>
+	<key>NSContactsUsageDescription</key>
+	<string>FWZ needs contacts access for event location suggestions.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>FWZ needs permission to save photos to your library.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>FWZ needs photo library access to let you choose a profile photo.</string>
+	<key>NSUserTrackingUsageDescription</key>
+	<string>FWZ uses this to measure which ads bring fans to our events, so we can show you more relevant offers.</string>
+	<!-- PostHog — PER-USER product analytics, alongside Firebase Analytics.
+	     This app initializes PostHog MANUALLY via Posthog().setup(config) in
+	     AnalyticsService.init() (lib/core/services/analytics/analytics_service
+	     .dart), with the real project key + host living in AppConfig (same
+	     dev/prod pattern as AppConfig.base) — NOT here. AUTO_INIT=false is
+	     REQUIRED for that: without it the native SDK self-initializes with an
+	     EMPTY config before Dart's setup() call ever runs, which is also a
+	     hard prerequisite for Session Replay per PostHog's own docs (not
+	     enabled yet — see analytics_service.dart's header). Do NOT add
+	     com.posthog.posthog.PROJECT_TOKEN/POSTHOG_HOST here — that's
+	     PostHog's OTHER ("automatic") setup mode, mutually exclusive with the
+	     Dart-side one this app already uses. See DECISIONS.md 2026-09-09i/j. -->
+	<key>com.posthog.posthog.AUTO_INIT</key>
+	<false/>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>fb2318596778884155</string>
+			</array>
+		</dict>
+	</array>
+	<key>FacebookAppID</key>
+	<string>2318596778884155</string>
+	<key>FacebookClientToken</key>
+	<string>0470fc59ec95896a4930c02509bd64e1</string>
+	<key>FacebookDisplayName</key>
+	<string>FWZ</string>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+		<key>UISceneConfigurations</key>
+		<dict>
+			<key>UIWindowSceneSessionRoleApplication</key>
+			<array>
+				<dict>
+					<key>UISceneClassName</key>
+					<string>UIWindowScene</string>
+					<key>UISceneConfigurationName</key>
+					<string>flutter</string>
+					<key>UISceneDelegateClassName</key>
+					<string>$(PRODUCT_MODULE_NAME).SceneDelegate</string>
+					<key>UISceneStoryboardFile</key>
+					<string>Main</string>
+				</dict>
+			</array>
+		</dict>
+	</dict>
+	<key>UIApplicationSupportsIndirectInputEvents</key>
+	<true/>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>fetch</string>
+		<string>remote-notification</string>
+	</array>
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UIMainStoryboardFile</key>
+	<string>Main</string>
+	<key>UIStatusBarHidden</key>
+	<false/>
+	<key>NSSupportsLiveActivities</key>
+	<true/>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+	</array>
+</dict>
+</plist>

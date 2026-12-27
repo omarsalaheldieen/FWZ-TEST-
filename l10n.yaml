@@ -1,0 +1,20 @@
+# Settings for `flutter gen-l10n` (turns lib/l10n/*.arb into app_localizations*.dart).
+#
+# Why this file exists (added 2026-11-16, see .claude/DECISIONS.md 2026-11-16f):
+# The app ran without it, because gen-l10n uses these same paths by default.
+# It was added only for the `header` line below. Flutter 3.50's gen-l10n still
+# writes the deprecated flutter_localizations delegates
+# (GlobalMaterialLocalizations.delegate, GlobalCupertinoLocalizations.delegate)
+# into AppLocalizations.localizationsDelegates. We don't use that list (app.dart
+# uses GlobalMaterialLocalizations.delegates from material_ui), but it shows up
+# as deprecated_member_use infos in flutter analyze. The header makes the
+# generator put an ignore comment at the top of every file it writes, so the
+# infos stay away after each regeneration.
+#
+# When a Flutter release generates the material_ui delegates instead, remove
+# the header line (or this whole file: the paths below are the defaults).
+
+arb-dir: lib/l10n
+template-arb-file: app_en.arb
+output-localization-file: app_localizations.dart
+header: "// ignore_for_file: deprecated_member_use\n\n"

@@ -1,0 +1,19 @@
+# See https://docs.fastlane.tools/actions/match/
+#
+# ⚠️ git_url below is a PLACEHOLDER. Create a separate, PRIVATE GitHub repo
+# (e.g. fwz-ios-certs) to hold encrypted certificates/profiles — never store
+# these in the main fwz repo. Mora runs `fastlane match appstore` from her
+# Mac ONCE to populate it; CI only ever reads from it (readonly: true below).
+# Full steps: .claude/CICD_SETUP_CHECKLIST.md §4
+
+# ⚠️ Replace the git_url below with the real URL of the NEW private certs repo
+# (e.g. https://github.com/omarsalaheldieen/fwz-ios-certs)
+# This must be a SEPARATE repo from the main fwz app repo — never use the
+# main app repo URL here.
+git_url("https://github.com/omarsalaheldieen/fwz-ios-certs.git")
+storage_mode("git")
+type("appstore")
+app_identifier(["com.fwz", "com.fwz.FwzQueueWidget"]) # confirmed from project.pbxproj — FwzQueueWidgetExtension's real PRODUCT_BUNDLE_IDENTIFIER is com.fwz.FwzQueueWidget, added 2026-08-12 alongside the Fastfile fix that stopped forcing it to "com.fwz" (see Fastfile's sign_runner_and_widget doc comment — the CFBundleIdentifier Collision this caused at TestFlight upload)
+team_id("XZ4877GY8G")       # confirmed from project.pbxproj + Omar
+username("omarsalah56er@gmail.com") # Mora's Apple ID email — used for Apple Developer portal auth
+readonly(true) # CI never creates/revokes certs — only Mora does that locally

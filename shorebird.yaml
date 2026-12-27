@@ -1,0 +1,6 @@
+# Shorebird code push. Bundled as an asset; not a secret.
+# Production app ("FWZ"). CI sets the right id per branch (Fastfile use_shorebird_app).
+app_id: 8ded2434-8e12-4e97-9e51-9549c114bd79
+
+# Patches download only through CodePushService, which picks the track.
+auto_update: false

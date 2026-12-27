@@ -1,0 +1,1 @@
+Leaderboard podium columns on the event home and the leaderboard page now follow each event's corner style.

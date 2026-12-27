@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<!--
+  ios/ExportOptions.plist — added 2026-08-12d
+
+  WHY THIS FILE EXISTS
+  `flutter build ipa` with no explicit export options plist auto-generates a
+  minimal one containing essentially just `method`. It carries NO
+  `signingStyle`, NO `teamID` and, critically, NO `provisioningProfiles`
+  mapping. xcodebuild then re-resolves signing for EVERY bundle in the archive
+  by itself at export time, ignoring what Fastlane wrote into project.pbxproj
+  at ARCHIVE time.
+
+  For the main app that happened to work. For the embedded widget extension it
+  did not: export picked a profile for FwzQueueWidgetExtension.appex with no
+  App Groups entitlement and failed with
+      error: exportArchive "FwzQueueWidgetExtension.appex" requires a
+      provisioning profile with the App Groups feature.
+  even though `match AppStore com.fwz.FwzQueueWidget` DOES grant App Groups.
+  That was verified by decoding the very profile CI installed:
+      security cms -D -i <uuid>.mobileprovision | plutil -extract Entitlements xml1 -o - -
+  which listed com.apple.security.application-groups correctly.
+
+  Pinning both bundle ids to their exact match profiles below makes export
+  deterministic and stops xcodebuild guessing. See DECISIONS.md 2026-08-12d.
+
+  NOTE ON XML COMMENTS: never write a double hyphen inside these comments.
+  XML forbids it and the plist silently becomes malformed, which breaks the
+  build with a confusing parse error.
+
+  KEEP IN LOCKSTEP WITH:
+    - ios/fastlane/Matchfile   (app_identifier list)
+    - ios/fastlane/Fastfile    (sign_runner_and_widget profile names)
+    - ios/Runner.xcodeproj     (PRODUCT_BUNDLE_IDENTIFIER per target)
+  If a new app extension is ever added, it MUST get an entry here too.
+-->
+<dict>
+	<!-- `app-store-connect` is the Xcode 15.3+ name for what used to be called
+	     `app-store`. CI runs on macos-15 and selects the newest Xcode on the
+	     image (16 or later), so the modern spelling is safe. -->
+	<key>method</key>
+	<string>app-store-connect</string>
+
+	<key>teamID</key>
+	<string>XZ4877GY8G</string>
+
+	<!-- manual signing plus explicit profiles means export uses match's
+	     profiles and never an Xcode-managed one. CI has no interactive Xcode
+	     account, so automatic resolution must not be relied on. -->
+	<key>signingStyle</key>
+	<string>manual</string>
+	<key>signingCertificate</key>
+	<string>Apple Distribution</string>
+
+	<key>provisioningProfiles</key>
+	<dict>
+		<key>com.fwz</key>
+		<string>match AppStore com.fwz</string>
+		<key>com.fwz.FwzQueueWidget</key>
+		<string>match AppStore com.fwz.FwzQueueWidget</string>
+	</dict>
+
+	<!-- Build and version numbers come from pubspec.yaml only. Left true,
+	     Xcode 15+ can silently renumber the build during an app store export,
+	     desyncing from what the Fastfile and CI tagging step expect. -->
+	<key>manageAppVersionAndBuildNumber</key>
+	<false/>
+
+	<key>uploadSymbols</key>
+	<true/>
+	<key>stripSwiftSymbols</key>
+	<true/>
+	<key>destination</key>
+	<string>export</string>
+</dict>
+</plist>

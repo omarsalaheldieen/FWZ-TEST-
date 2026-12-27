@@ -1,0 +1,219 @@
+default_platform(:ios)
+
+PROJECT_ROOT = File.expand_path("../..", __dir__)
+IPA_GLOB = "#{PROJECT_ROOT}/build/ios/ipa/*.ipa"
+
+# 2026-08-12d: MUST be passed to every `flutter build ipa` call. Without it
+# Flutter auto-generates a minimal ExportOptions.plist with no
+# provisioningProfiles mapping, so xcodebuild -exportArchive re-resolves
+# signing itself and ignores what sign_runner_and_widget wrote into
+# project.pbxproj — which broke the widget extension's export with
+# "requires a provisioning profile with the App Groups feature" even though
+# its match profile grants App Groups. See ios/ExportOptions.plist's own
+# header comment and DECISIONS.md 2026-08-12d.
+EXPORT_OPTIONS = "#{PROJECT_ROOT}/ios/ExportOptions.plist"
+
+# Shorebird code push: every store build is a `shorebird release` so it can be
+# patched later. App ids are public (they ship inside the app).
+# Same as flutter-version in .github/workflows/_release.yml.
+SHOREBIRD_FLUTTER_VERSION = "3.47.9"
+SHOREBIRD_YAML = File.join(PROJECT_ROOT, "shorebird.yaml")
+SHOREBIRD_APP_IDS = {
+  "dev" => "8ded2434-8e12-4e97-9e51-9549c114bd79", # FWZ Staging
+  "prod" => "14fd1189-b0c4-4f7e-a523-706fb5da4885" # FWZ
+}.freeze
+SHOREBIRD_TRACKS = { "dev" => "staging", "prod" => "production" }.freeze
+
+def use_shorebird_app(env)
+  if ENV["SHOREBIRD_TOKEN"].to_s.empty?
+    UI.user_error!("SHOREBIRD_TOKEN is not set: create an API key at console.shorebird.dev and add it as a GitHub secret")
+  end
+  app_id = SHOREBIRD_APP_IDS.fetch(env)
+  yaml = File.read(SHOREBIRD_YAML)
+  File.write(SHOREBIRD_YAML, yaml.sub(/^app_id:.*$/, "app_id: #{app_id}"))
+  UI.message("Shorebird app for ENV=#{env}: #{app_id}")
+end
+
+# "1.4.1+131" -> "--build-name=1.4.1 --build-number=131"
+def build_flags_for(release_version)
+  name, number = release_version.to_s.split("+")
+  if name.to_s.empty? || number.to_s.empty?
+    UI.user_error!("release_version must look like 1.4.1+131, got '#{release_version}'")
+  end
+  "--build-name=#{name} --build-number=#{number}"
+end
+
+def release_ipa(env, build_number)
+  use_shorebird_app(env)
+  number_flag = build_number ? "--build-number=#{build_number} " : ""
+  sh("shorebird release ios --flutter-version=#{SHOREBIRD_FLUTTER_VERSION} #{number_flag}" \
+     "--export-options-plist=#{EXPORT_OPTIONS} --dart-define=ENV=#{env}", chdir: PROJECT_ROOT)
+end
+
+# altool sometimes drops a multipart chunk: retry a failed binary upload once.
+# Never retry anything after the binary landed (distribution, review): a second
+# upload of the same build number is always rejected as a duplicate.
+def with_upload_retry
+  attempts = 0
+  begin
+    attempts += 1
+    yield
+  rescue StandardError => e
+    upload_failed = e.message.include?("Error uploading ipa file")
+    duplicate = e.message.match?(/already been used|DUPLICATE/)
+    raise if attempts >= 2 || !upload_failed || duplicate
+    UI.important("Upload failed (#{e.message}); retrying in 30s")
+    sleep 30
+    retry
+  end
+end
+
+# Reads ios/fastlane/metadata/ios/{locale}/changelogs/default.txt.
+# Returns an empty string if the file doesn't exist so the upload never fails.
+def read_changelog(locale)
+  path = File.join(__dir__, "metadata/ios/#{locale}/changelogs/default.txt")
+  File.exist?(path) ? File.read(path).strip : ""
+end
+
+# 2026-08-12 fix: update_code_signing_settings with NO `targets:` scope
+# applies its single bundle_identifier/profile_name to EVERY target in the
+# project (Runner, RunnerTests, FwzQueueWidgetExtension) — previously this
+# forced the widget extension to bundle id "com.fwz" (same as Runner) and
+# the SAME "match AppStore com.fwz" profile, instead of its own real
+# "com.fwz.FwzQueueWidget" (confirmed in project.pbxproj's own
+# PRODUCT_BUNDLE_IDENTIFIER setting). The archive itself still built
+# (both bundles happened to satisfy the App Groups entitlement against
+# the one profile that has it), but App Store Connect correctly rejected
+# the upload with a CFBundleIdentifier Collision — two bundles inside one
+# .ipa can never share an identifier. Scoping each call to its own
+# `targets:` fixes this. Requires Matchfile's app_identifier to also list
+# "com.fwz.FwzQueueWidget" and a matching "match AppStore com.fwz.
+# FwzQueueWidget" profile to exist — see Matchfile's own comment.
+def sign_runner_and_widget(path)
+  update_code_signing_settings(
+    use_automatic_signing: false,
+    path: path,
+    targets: ["Runner"],
+    code_sign_identity: "Apple Distribution",
+    profile_name: "match AppStore com.fwz",
+    bundle_identifier: "com.fwz"
+  )
+  update_code_signing_settings(
+    use_automatic_signing: false,
+    path: path,
+    targets: ["FwzQueueWidgetExtension"],
+    code_sign_identity: "Apple Distribution",
+    profile_name: "match AppStore com.fwz.FwzQueueWidget",
+    bundle_identifier: "com.fwz.FwzQueueWidget"
+  )
+end
+
+platform :ios do
+  # Patches build unsigned and talk only to Shorebird: no keychain, no ASC key.
+  before_all do |lane|
+    next if lane == :patch
+
+    setup_ci
+    app_store_connect_api_key(
+      key_id: ENV["ASC_KEY_ID"],
+      issuer_id: ENV["ASC_ISSUER_ID"],
+      key_content: ENV["ASC_KEY_CONTENT"],
+      is_key_content_base64: true,
+      in_house: false
+    )
+  end
+
+  desc "Sync signing certs/profiles from the private match repo. CI is always readonly — see Matchfile."
+  lane :sync_signing do
+    match(type: "appstore", readonly: true)
+  end
+
+  desc "Build once (ENV=dev) and upload to TestFlight Internal group."
+  lane :internal do |options|
+    sync_signing
+    sign_runner_and_widget("#{PROJECT_ROOT}/ios/Runner.xcodeproj")
+    release_ipa("dev", options[:build_number])
+    # Internal TestFlight distribution requires NO Apple review — builds are
+    # available to internal testers immediately after processing.
+    # IMPORTANT: localized_build_info does NOT work for internal builds.
+    # Fastlane sets whatsNew by patching existing BuildLocalization records via
+    # the App Store Connect API. Apple only creates these records when a build is
+    # submitted for EXTERNAL beta review. Internal builds never trigger that
+    # creation, so build.build_localizations returns [], the loop in pilot's
+    # set_build_info skips every entry, and the field stays blank.
+    # Fix: use `changelog` (single string) with both languages concatenated.
+    # TestFlight shows it to all testers regardless of device locale, but both
+    # languages are visible. External lane uses localized_build_info which works
+    # because external review does create the BuildLocalization records.
+    with_upload_retry do
+      upload_to_testflight(
+        ipa: Dir.glob(IPA_GLOB).first || UI.user_error!("No IPA found matching #{IPA_GLOB}"),
+        groups: ["Internal"],
+        distribute_external: false,
+        # Internal testers need no Apple review; submitting one blocks the next
+        # build of the same version ("another build is in beta review").
+        submit_beta_review: false,
+        changelog: "#{read_changelog('en-US')}\n\n---\n\n#{read_changelog('ar')}"
+      )
+    end
+  end
+
+  desc "Build once (ENV=prod) and upload to TestFlight External group."
+  lane :external do |options|
+    sync_signing
+    sign_runner_and_widget("#{PROJECT_ROOT}/ios/Runner.xcodeproj")
+    release_ipa("prod", options[:build_number])
+    # External distribution requires Apple's TestFlight beta review.
+    # localized_build_info sets per-locale "What to Test" notes for external testers.
+    # reject_build_waiting_for_review automatically rejects any build currently
+    # stuck in review before submitting the new one — prevents the "another build
+    # is in review" lock from blocking CI.
+    # Edit: ios/fastlane/metadata/ios/en-US/changelogs/default.txt (English)
+    #        ios/fastlane/metadata/ios/ar/changelogs/default.txt    (Arabic)
+    with_upload_retry do
+      upload_to_testflight(
+        ipa: Dir.glob(IPA_GLOB).first || UI.user_error!("No IPA found matching #{IPA_GLOB}"),
+        groups: ["External"],
+        distribute_external: true,
+        notify_external_testers: true,
+        reject_build_waiting_for_review: true,
+        localized_build_info: {
+          "en-US" => { whats_new: read_changelog("en-US") },
+          "ar-SA" => { whats_new: read_changelog("ar") }
+        }
+      )
+    end
+  end
+
+  desc "Publish a Shorebird OTA patch to an existing release (unsigned build). Called by patch.yml."
+  lane :patch do |options|
+    env = options[:env] # "dev" or "prod"
+    release = options[:release_version]
+    use_shorebird_app(env)
+    sh("shorebird patch --platforms=ios --release-version=#{release} " \
+       "--track=#{SHOREBIRD_TRACKS.fetch(env)} --no-codesign " \
+       "--dart-define=ENV=#{env} #{build_flags_for(release)}", chdir: PROJECT_ROOT)
+  end
+
+  desc "Submit one production build (app_version + build_number from the v* tag) for App Store review."
+  lane :submit_app_store do |options|
+    app_version = options[:app_version].to_s
+    build_number = options[:build_number].to_s
+    # Staging builds share this TestFlight app; never fall back to "latest".
+    if app_version.empty? || build_number.empty?
+      UI.user_error!("submit_app_store needs app_version and build_number (the production v<version>+<build> tag)")
+    end
+    deliver(
+      app_identifier: "com.fwz",
+      app_apple_id: "6782873966",
+      app_version: app_version,
+      build_number: build_number,
+      submit_for_review: true,
+      automatic_release: false,
+      force: true,
+      skip_screenshots: true,
+      skip_metadata: true,
+      skip_binary_upload: true
+    )
+  end
+end

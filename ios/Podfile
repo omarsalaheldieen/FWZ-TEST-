@@ -1,0 +1,95 @@
+# Uncomment this line to define a global platform for your project
+ platform :ios, '16.0'
+
+# CocoaPods analytics sends network stats synchronously affecting flutter build latency.
+ENV['COCOAPODS_DISABLE_STATS'] = 'true'
+
+project 'Runner', {
+  'Debug' => :debug,
+  'Profile' => :release,
+  'Release' => :release,
+}
+
+def flutter_root
+  generated_xcode_build_settings_path = File.expand_path(File.join('..', 'Flutter', 'Generated.xcconfig'), __FILE__)
+  unless File.exist?(generated_xcode_build_settings_path)
+    raise "#{generated_xcode_build_settings_path} must exist. If you're running pod install manually, make sure flutter pub get is executed first"
+  end
+
+  File.foreach(generated_xcode_build_settings_path) do |line|
+    matches = line.match(/FLUTTER_ROOT\=(.*)/)
+    return matches[1].strip if matches
+  end
+  raise "FLUTTER_ROOT not found in #{generated_xcode_build_settings_path}. Try deleting Generated.xcconfig, then run flutter pub get"
+end
+
+require File.expand_path(File.join('packages', 'flutter_tools', 'bin', 'podhelper'), flutter_root)
+
+flutter_ios_podfile_setup
+
+target 'Runner' do
+  use_frameworks!
+
+  flutter_install_all_ios_pods File.dirname(File.realpath(__FILE__))
+  target 'RunnerTests' do
+    inherit! :search_paths
+  end
+end
+
+post_install do |installer|
+  installer.pods_project.targets.each do |target|
+    flutter_additional_ios_build_settings(target)
+  end
+
+  # ── FwzQueueWidget Live Activity extension ────────────────────────────
+  # "Cycle inside Runner" fix. With use_frameworks! (required by Firebase),
+  # CocoaPods embeds dynamic frameworks into Runner via the [CP] Embed Pods
+  # Frameworks script phase; embedding the widget .appex into Runner then
+  # forms a dependency cycle. The extension is UI-only (SwiftUI + ActivityKit)
+  # and needs NONE of the Pods frameworks, so we mark it extension-API-only.
+  # See .claude/MORA_LIVE_ACTIVITY_SETUP.md + DECISIONS.md 2026-08-04h.
+  installer.pods_project.targets.each do |target|
+    if target.name.start_with?('FwzQueueWidget')
+      target.build_configurations.each do |config|
+        config.build_settings['APPLICATION_EXTENSION_API_ONLY'] = 'YES'
+      end
+    end
+  end
+
+  # Belt-and-suspenders: strip the CocoaPods "[CP] Embed Pods Frameworks"
+  # and "[CP] Copy Pods Resources" script phases from the widget extension
+  # target inside the generated Pods project, if CocoaPods attached them.
+  # These phases only make sense for the app target; on the extension they
+  # are what closes the build cycle.
+  installer.pods_project.targets.each do |target|
+    if target.name.start_with?('FwzQueueWidget')
+      target.build_phases.delete_if do |phase|
+        phase.respond_to?(:name) &&
+          phase.name &&
+          (phase.name.include?('[CP] Embed Pods Frameworks') ||
+           phase.name.include?('[CP] Copy Pods Resources'))
+      end
+    end
+  end
+
+  # "Cycle inside Runner" — durable fix. Flutter's "Thin Binary" phase
+  # declares ${INFOPLIST_PATH} as an inputPath; combined with the widget
+  # .appex embed, that forms the cycle (Copy .appex → Thin Binary →
+  # Info.plist → Copy .appex). The phase is alwaysOutOfDate so the input
+  # declaration buys no caching — we strip it here so the fix survives
+  # `flutter run` regenerating project.pbxproj. See DECISIONS.md 2026-08-04h.
+  require 'xcodeproj'
+  runner_project_path = File.join(__dir__, 'Runner.xcodeproj')
+  if File.exist?(runner_project_path)
+    runner_project = Xcodeproj::Project.open(runner_project_path)
+    runner_project.targets.each do |target|
+      next unless target.name == 'Runner'
+      target.build_phases.each do |phase|
+        if phase.respond_to?(:name) && phase.name == 'Thin Binary'
+          phase.input_paths = [] if phase.respond_to?(:input_paths=)
+        end
+      end
+    end
+    runner_project.save
+  end
+end
